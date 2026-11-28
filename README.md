@@ -2,9 +2,9 @@
 
 **A curved four-dimensional space found by Don Page in 1978, one of the special shapes that enter the quantum sum over universes with a positive cosmological constant, is proved to have exactly one way to slide downhill. Earlier work proved "at least one" and computed "exactly one"; the missing half, that there is no second, is a computer-assisted proof here, with two independent certificates (the second covers the four hardest cells) that anyone can re-run in minutes.**
 
-Moki & Julio (AI-assisted) · 2026 · version 1.0 · code MIT, everything else CC BY 4.0 (LICENSE-CODE, LICENSE)
+Moki & Julio (AI-assisted) · 2026 · version 1.0 · DOI [10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248) · code MIT, everything else CC BY 4.0 (LICENSE-CODE, LICENSE)
 
-![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
+[![DOI 10.5281/zenodo.24638248](brand/doi.svg)](https://doi.org/10.5281/zenodo.24638248) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 > Infinitely many ways to bend a space, sorted into boxes. One formula empties every box of spin 4 or more, which leaves 68. A computer with guaranteed error bars empties 67 of them. The last box holds two candidates, and a sphere theorem from 1962 shows that one of them is only a change of coordinates.
 
@@ -140,7 +140,7 @@ What this work leaves open, and what we noticed along the way but did not follow
 
 ## How to cite
 
-Moki & Julio, "The Page instanton has exactly one unstable direction", version 1.0, 2026. See [CITATION.cff](CITATION.cff).
+Moki & Julio, "The Page instanton has exactly one unstable direction", version 1.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24638248 (all versions; version 1.0: https://doi.org/10.5281/zenodo.24638249). See [CITATION.cff](CITATION.cff).
 
 ## Related projects
 

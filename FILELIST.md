@@ -6,7 +6,7 @@ Moki & Julio (AI-assisted) · version 1.0 (staged)
 
 Every file in this package: what it is for, where it came from in the working folder of the lab (paths relative to the project folder), and whether it was changed on the way ("yes": see PATCHES.md), copied byte for byte ("no"), or written or assembled for this release ("new"). `MANIFEST.sha256` holds the checksum of every file listed here.
 
-395 files listed here (329 copied from the working folder, 66 new), plus `MANIFEST.sha256` itself.
+396 files listed here (329 copied from the working folder, 67 new), plus `MANIFEST.sha256` itself.
 
 Folders: `paper.md`, `README.md` and `SCORECARD.md` are the documents to read. `proofs/` holds the proof notes, `referees/` the reports of the checking seats and their programs, `bars/` the sealed tests (each written and hashed before its run) with their scoring scripts, `code/` the programs, `certificates/` the outputs of the certificate runs, `results/` the scored result files, `lean/` four Lean 4 files (two checks and their controls that must fail), `figures/` the figures and their script, `notes/` the prior-art summary, `tools/` the checking tools.
 
@@ -55,6 +55,7 @@ Folders: `paper.md`, `README.md` and `SCORECARD.md` are the documents to read. `
 | `bars/verdict_T0.py` | sealed bar or scorer (cell (0,0) control) | `vectors/v3_control/verdict_T0.py` | no |
 | `bars/verdict_Y.py` | sealed scorer of BAR-Y | `vectors/v4_tension/verdict_Y.py` | no |
 | `bars/verdict_sat.py` | sealed bar, amendment, scorer or seal record (saturation) | `vectors/v18_saturation/verdict_sat.py` | no |
+| `brand/doi.svg` | DOI badge (added after the Zenodo record was created) | earlier release, DOI changed | new |
 | `brand/lab.svg` | badge | earlier release | new |
 | `brand/licence.svg` | badge | earlier release | new |
 | `certificates/blind/log_batch1_SUPERSEDED_oldbasis.txt` | blind seat: run log | `vectors/v10_blindcert/seat/log_batch1_SUPERSEDED_oldbasis.txt` | no |
