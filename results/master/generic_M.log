@@ -1,0 +1,8 @@
+built 0.24
+div0 = (2*Derivative(C(x), x)/C(x) + Derivative(B(x), x)/B(x))*a(x) + Derivative(a(x), x) - 2*c(x)*Derivative(C(x), x)/C(x) - b(x)*Derivative(B(x), x)/B(x)
+div123 = [0, 0, 0]
+offdiag L zero: True
+L00 contains b',c',b'',c'': [False, False, False, False]
+L00 = (4*Derivative(C(x), x)**2/(A(x)**2*C(x)**2) + 2*Derivative(B(x), x)**2/(A(x)**2*B(x)**2))*a(x) + (2*Derivative(B(x), (x, 2))/(A(x)**2*B(x)) - 2*Derivative(B(x), x)**2/(A(x)**2*B(x)**2) - 2*Derivative(A(x), x)*Derivative(B(x), x)/(A(x)**3*B(x)))*b(x) + (-2*Derivative(C(x), x)/(A(x)**2*C(x)) - Derivative(B(x), x)/(A(x)**2*B(x)) + Derivative(A(x), x)/A(x)**3)*Derivative(a(x), x) + (4*Derivative(C(x), (x, 2))/(A(x)**2*C(x)) - 4*Derivative(C(x), x)**2/(A(x)**2*C(x)**2) - 4*Derivative(A(x), x)*Derivative(C(x), x)/(A(x)**3*C(x)))*c(x) - Derivative(a(x), (x, 2))/A(x)**2
+time 0.28
+memcap: exit 0, peak 0.05 GB of 8.00 GB cap

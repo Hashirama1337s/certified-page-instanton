@@ -1,0 +1,6 @@
+cell u1 j 0 q 0 mp 0 scalar False components ['T1', 'T2', '01'] k [0, 0, 0]
+  nabla h done 1.3s
+  frame components of nabla h: 11 nonzero, 33.7s
+  done 40.0s; Kmat Hermitian: True
+saved u1_j0_q0_m0
+memcap: exit 0, peak 0.06 GB of 6.00 GB cap

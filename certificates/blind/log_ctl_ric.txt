@@ -1,0 +1,25 @@
+== target: mu=2 mu'=3 (expect r=2)
+memcap: exit 0, peak 0.81 GB of 4.00 GB cap
+  restarts left 2 right 0; junction eigenvalues [36.9675 58.9682 60.7331] => predicted r = 2
+  CERTIFIED: lambda_3 >= 2   (restarts 2+0, junction neg 0, 7.6s)
+== sharpness: mu=3.5 mu'=3.55 (expect r=2)
+memcap: exit 0, peak 0.81 GB of 4.00 GB cap
+  restarts left 2 right 0; junction eigenvalues [-1.2683 24.8551 29.435 ] => predicted r = 3
+  CERTIFIED: lambda_4 >= 3.5   (restarts 2+0, junction neg 1, 7.9s)
+== sharpness: mu=3.6 mu'=3.62 (expect r=3)
+memcap: exit 0, peak 0.81 GB of 4.00 GB cap
+  restarts left 2 right 0; junction eigenvalues [-6.9574 11.9745 19.6391] => predicted r = 3
+  CERTIFIED: lambda_4 >= 3.6   (restarts 2+0, junction neg 1, 8.0s)
+== sharpness: mu=-1.65 mu'=-1.64 (expect r=0)
+memcap: exit 0, peak 0.81 GB of 4.00 GB cap
+  restarts left 0 right 0; junction eigenvalues [ 0.4055 96.2849 96.2915] => predicted r = 0
+  CERTIFIED: lambda_1 >= -1.65   (restarts 0+0, junction neg 0, 4.3s)
+== sharpness: mu=-0.13 mu'=-0.12 (expect r=1)
+memcap: exit 0, peak 0.81 GB of 4.00 GB cap
+  restarts left 1 right 0; junction eigenvalues [-0.51   89.0142 89.0181] => predicted r = 2
+  CERTIFIED: lambda_3 >= -0.13   (restarts 1+0, junction neg 1, 6.1s)
+== NEGATIVE control: S built at mu'=3, verified at mu=4 > lambda_3 (must NOT certify)
+memcap: exit 1, peak 0.82 GB of 4.00 GB cap
+  restarts left 2 right 0; junction eigenvalues [33.9803 58.9682 60.5208] => predicted r = 2
+CTL DONE
+== NEGATIVE control rerun with fail-fast (S at mu'=3 verified at mu=4): NOT CERTIFIED (see console 20:xx)

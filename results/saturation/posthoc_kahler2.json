@@ -1,0 +1,92 @@
+{
+ "label": "POST HOC, unsealed",
+ "instrument_sha256": "bb51764ce3ec6f5af4674c896996084a89b8f79f8c5b965c1d54153e10feaf9b",
+ "T_ee_solution_space_dim": 2,
+ "T_ee_coefficients_mod_p": [
+  [
+   2,
+   33554429,
+   33554429,
+   33554429,
+   67108858,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1
+  ]
+ ],
+ "T_ee_coefficients_rational_guess": [
+  [
+   "2",
+   "-1/2",
+   "-1/2",
+   "-1/2",
+   "-1",
+   "1",
+   "0"
+  ],
+  [
+   "0",
+   "0",
+   "0",
+   "1",
+   "0",
+   "0",
+   "1"
+  ]
+ ],
+ "checks": {
+  "T_oo_f0": {
+   "nonzero": true,
+   "trace_zero": true,
+   "div_zero": true,
+   "casimir_8Lambda": true
+  },
+  "T_oo_f1": {
+   "nonzero": true,
+   "trace_zero": true,
+   "div_zero": true,
+   "casimir_8Lambda": true
+  },
+  "T_ee_0_f0": {
+   "nonzero": true,
+   "trace_zero": true,
+   "div_zero": true,
+   "casimir_8Lambda": true
+  },
+  "T_ee_0_f1": {
+   "nonzero": true,
+   "trace_zero": true,
+   "div_zero": true,
+   "casimir_8Lambda": true
+  },
+  "T_ee_1_f0": {
+   "nonzero": false,
+   "trace_zero": true,
+   "div_zero": true,
+   "casimir_8Lambda": true
+  },
+  "T_ee_1_f1": {
+   "nonzero": false,
+   "trace_zero": true,
+   "div_zero": true,
+   "casimir_8Lambda": true
+  }
+ },
+ "ranks": {
+  "H": 30,
+  "T_oo": 30,
+  "T_ee_0": 30,
+  "T_ee_1": 0,
+  "H + T_oo": 60,
+  "all": 90
+ },
+ "columns": 160
+}

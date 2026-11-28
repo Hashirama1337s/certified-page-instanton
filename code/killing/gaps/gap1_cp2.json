@@ -1,0 +1,166 @@
+{
+ "metric": "cp2",
+ "jet_order_N": 3,
+ "points": [
+  {
+   "p": [
+    "1/2",
+    "1/3",
+    "-1/5",
+    "2/7"
+   ],
+   "einstein_res": "0",
+   "Lambda": "3",
+   "sign_det": 1,
+   "W_norm": "3357486058846381056000000/1195428150370487227845949",
+   "W1_trace_of_W": "0",
+   "W2_starG_minus_eps": "0",
+   "W4_pair_sym_starW": "0",
+   "W4_pair_sym_starR": "0",
+   "W3_doubledual_minus_sigmaW": "0",
+   "pairs": {
+    "g0,g1": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "39444831123490153620000000/1195428150370487227845949",
+     "alpha_norm": "1123353063387737280000/18281792814853985041",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "0",
+     "Z_zeta_norm": "0",
+     "CTRL_wrong_coeff_half_norm": "581847246074096100000/18281792814853985041",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "0"
+    },
+    "Sa,Sb": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "4018330836800128800000000/1195428150370487227845949",
+     "alpha_norm": "98724401733866580000/18281792814853985041",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "0",
+     "Z_zeta_norm": "0",
+     "CTRL_wrong_coeff_half_norm": "28544533363584000000/18281792814853985041",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "0"
+    },
+    "xi,Sa": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "21124161482478679296000000/1195428150370487227845949",
+     "alpha_norm": "14007904877781360000/794860557167564567",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "0",
+     "Z_zeta_norm": "0",
+     "CTRL_wrong_coeff_half_norm": "150071071098251520000/18281792814853985041",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "0"
+    }
+   }
+  },
+  {
+   "p": [
+    "-3/4",
+    "1/6",
+    "2/3",
+    "-1/9"
+   ],
+   "einstein_res": "0",
+   "Lambda": "3",
+   "sign_det": 1,
+   "W_norm": "197255766209200128/131427500919648493",
+   "W1_trace_of_W": "0",
+   "W2_starG_minus_eps": "0",
+   "W4_pair_sym_starW": "0",
+   "W4_pair_sym_starR": "0",
+   "W3_doubledual_minus_sigmaW": "0",
+   "pairs": {
+    "g0,g1": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "1789364359319224320/131427500919648493",
+     "alpha_norm": "1791077528881152/49539201251281",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "0",
+     "Z_zeta_norm": "0",
+     "CTRL_wrong_coeff_half_norm": "515941935213312/49539201251281",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "0"
+    },
+    "Sa,Sb": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "263792583746519040/131427500919648493",
+     "alpha_norm": "148059883763712/49539201251281",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "0",
+     "Z_zeta_norm": "0",
+     "CTRL_wrong_coeff_half_norm": "55238028558336/49539201251281",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "0"
+    },
+    "xi,Sa": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "1467533432956649472/131427500919648493",
+     "alpha_norm": "579516961176576/49539201251281",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "0",
+     "Z_zeta_norm": "0",
+     "CTRL_wrong_coeff_half_norm": "145984425942528/49539201251281",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "0"
+    }
+   }
+  }
+ ],
+ "verdict": "PASS",
+ "secs": 30.2
+}

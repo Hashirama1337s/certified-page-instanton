@@ -1,0 +1,15 @@
+[PAGE] Einstein violations (Ric - g, mod quartic): []
+structure constant c = -2 ([Z_a,Z_b] = c eps_abc Z_c), [xi, Z_a] = 0, Lambda = 1
+QB: cell j = 2; 8 cubic terms, 4 beta terms; homogenised to 3 Z-factors
+PAGE j=2: n=5 Dq=10 trees built in 9.4s
+  cubic part projected (794s)
+  beta part projected (903s)
+  support (nonzero mod quartic): Hhat [0, 2, 4, 6, 7, 8]; tf H alone [0, 2, 4, 6, 7, 8]; beta part []
+   u0: num deg 3, den 2*nu*(nu**2 + 3)**2*(x - 1)*(x + 1)*(nu**4*x**2 + nu**2*x**2 + nu**2 - 3)
+   u2: num deg 4, den nu*(nu**2 + 3)**3*(nu*x - 1)*(nu*x + 1)
+   u4: num deg 9, den 2*nu*(nu**2 + 3)**4*(nu*x - 1)**2*(nu*x + 1)**2
+   u6: num deg 9, den nu*(nu**2 + 3)**4*(nu*x - 1)**2*(nu*x + 1)**2
+   u7: num deg 5, den 2*nu**2*(nu**2 + 3)**3
+   u8: num deg 5, den nu**2*(nu**2 + 3)**3
+done QB (905s)
+memcap: exit 0, peak 0.09 GB of 8.00 GB cap

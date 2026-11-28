@@ -1,0 +1,367 @@
+{
+ "instrument_sha256": "bb51764ce3ec6f5af4674c896996084a89b8f79f8c5b965c1d54153e10feaf9b",
+ "resume_tested": "n/a - no checkpoint path",
+ "primes": [
+  67108859,
+  67108837
+ ],
+ "expected_false": [
+  "every key starting with null_ (nulls that must fail)"
+ ],
+ "checks": {
+  "S3": {
+   "Lambda=1": {
+    "n": 3,
+    "m": 1,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "def_vs_(0.1)_all": true
+   },
+   "Lambda=3/7": {
+    "n": 3,
+    "m": 1,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "def_vs_(0.1)_all": true
+   }
+  },
+  "S4": {
+   "Lambda=1": {
+    "n": 4,
+    "m": 2,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "def_vs_(0.1)_all": true,
+    "null_noncommuting": {
+     "tuple_commutes": false,
+     "null_casimir_2nLambda": false,
+     "null_div_zero": false
+    },
+    "triples": {
+     "bracket_sign_-1": {
+      "nonzero": true,
+      "trace_zero": true,
+      "div_zero": true,
+      "casimir_8Lambda": true
+     },
+     "bracket_sign_+1": {
+      "nonzero": true,
+      "trace_zero": true,
+      "div_zero": false,
+      "casimir_8Lambda": false
+     },
+     "passing_signs": [
+      -1
+     ]
+    }
+   },
+   "Lambda=3/7": {
+    "n": 4,
+    "m": 2,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "def_vs_(0.1)_all": true,
+    "null_noncommuting": {
+     "tuple_commutes": false,
+     "null_casimir_2nLambda": false,
+     "null_div_zero": false
+    },
+    "triples": {
+     "bracket_sign_-1": {
+      "nonzero": true,
+      "trace_zero": true,
+      "div_zero": true,
+      "casimir_8Lambda": true
+     },
+     "bracket_sign_+1": {
+      "nonzero": true,
+      "trace_zero": true,
+      "div_zero": false,
+      "casimir_8Lambda": false
+     },
+     "passing_signs": [
+      -1
+     ]
+    }
+   }
+  },
+  "S5": {
+   "Lambda=1": {
+    "n": 5,
+    "m": 3,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "def_vs_(0.1)_all": true,
+    "null_noncommuting": {
+     "tuple_commutes": false,
+     "null_casimir_2nLambda": false,
+     "null_div_zero": false
+    }
+   },
+   "Lambda=3/7": {
+    "n": 5,
+    "m": 3,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "def_vs_(0.1)_all": true,
+    "null_noncommuting": {
+     "tuple_commutes": false,
+     "null_casimir_2nLambda": false,
+     "null_div_zero": false
+    }
+   }
+  },
+  "CP2": {
+   "Lambda=1": {
+    "n": 4,
+    "m": 2,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "def_vs_(0.1)_all": true,
+    "null_noncommuting": {
+     "tuple_commutes": false,
+     "null_casimir_2nLambda": false,
+     "null_div_zero": false
+    },
+    "triples": {
+     "bracket_sign_-1": {
+      "nonzero": true,
+      "trace_zero": true,
+      "div_zero": true,
+      "casimir_8Lambda": true
+     },
+     "bracket_sign_+1": {
+      "nonzero": true,
+      "trace_zero": true,
+      "div_zero": false,
+      "casimir_8Lambda": false
+     },
+     "passing_signs": [
+      -1
+     ]
+    }
+   },
+   "Lambda=3/7": {
+    "n": 4,
+    "m": 2,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "def_vs_(0.1)_all": true,
+    "null_noncommuting": {
+     "tuple_commutes": false,
+     "null_casimir_2nLambda": false,
+     "null_div_zero": false
+    },
+    "triples": {
+     "bracket_sign_-1": {
+      "nonzero": true,
+      "trace_zero": true,
+      "div_zero": true,
+      "casimir_8Lambda": true
+     },
+     "bracket_sign_+1": {
+      "nonzero": true,
+      "trace_zero": true,
+      "div_zero": false,
+      "casimir_8Lambda": false
+     },
+     "passing_signs": [
+      -1
+     ]
+    }
+   }
+  },
+  "S2xS2": {
+   "Lambda=1": {
+    "n": 4,
+    "m": 2,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "def_vs_(0.1)_all": true,
+    "null_noncommuting": {
+     "tuple_commutes": true,
+     "null_casimir_2nLambda": true,
+     "null_div_zero": true
+    },
+    "triples": {
+     "bracket_sign_-1": {
+      "nonzero": true,
+      "trace_zero": true,
+      "div_zero": true,
+      "casimir_8Lambda": true
+     },
+     "bracket_sign_+1": {
+      "nonzero": true,
+      "trace_zero": true,
+      "div_zero": false,
+      "casimir_8Lambda": false
+     },
+     "passing_signs": [
+      -1
+     ]
+    }
+   },
+   "Lambda=3/7": {
+    "n": 4,
+    "m": 2,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "def_vs_(0.1)_all": true,
+    "null_noncommuting": {
+     "tuple_commutes": true,
+     "null_casimir_2nLambda": true,
+     "null_div_zero": true
+    },
+    "triples": {
+     "bracket_sign_-1": {
+      "nonzero": true,
+      "trace_zero": true,
+      "div_zero": true,
+      "casimir_8Lambda": true
+     },
+     "bracket_sign_+1": {
+      "nonzero": true,
+      "trace_zero": true,
+      "div_zero": false,
+      "casimir_8Lambda": false
+     },
+     "passing_signs": [
+      -1
+     ]
+    }
+   }
+  },
+  "S2xS3": {
+   "Lambda=1": {
+    "n": 5,
+    "m": 3,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "def_vs_(0.1)_all": true,
+    "null_noncommuting": {
+     "tuple_commutes": true,
+     "null_casimir_2nLambda": false,
+     "null_div_zero": false
+    }
+   },
+   "Lambda=3/7": {
+    "n": 5,
+    "m": 3,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "def_vs_(0.1)_all": true,
+    "null_noncommuting": {
+     "tuple_commutes": true,
+     "null_casimir_2nLambda": false,
+     "null_div_zero": false
+    }
+   }
+  },
+  "S3xS3": {
+   "Lambda=1": {
+    "n": 6,
+    "m": 4,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "null_noncommuting": {
+     "tuple_commutes": true,
+     "null_casimir_2nLambda": false,
+     "null_div_zero": false
+    }
+   },
+   "Lambda=3/7": {
+    "n": 6,
+    "m": 4,
+    "H_nonzero_all": true,
+    "trace_zero_all": true,
+    "div_zero_all": true,
+    "casimir_2nLambda_all": true,
+    "null_casimir_(2n-1)Lambda": false,
+    "null_noncommuting": {
+     "tuple_commutes": true,
+     "null_casimir_2nLambda": false,
+     "null_div_zero": false
+    }
+   }
+  }
+ },
+ "squashed_S2xS2": {
+  "Lambda=1": {
+   "scale": "1, 3/2",
+   "null_casimir_8Lambda1": false,
+   "div_zero_all": true,
+   "trace_zero_all": true,
+   "eig_H(K1)_is_6/q1+2/q2": true,
+   "eig_H(K2)_is_2/q1+6/q2": true
+  },
+  "Lambda=3/7": {
+   "scale": "1, 3/2",
+   "null_casimir_8Lambda1": false,
+   "div_zero_all": true,
+   "trace_zero_all": true,
+   "eig_H(K1)_is_6/q1+2/q2": true,
+   "eig_H(K2)_is_2/q1+6/q2": true
+  }
+ },
+ "toy_S3_ranks": {
+  "H_run0": {
+   "prime": 67108859,
+   "seed": 11,
+   "fields": 36,
+   "columns": 36,
+   "rank": 10
+  },
+  "H_single_generator_l=1": {
+   "prime": 67108859,
+   "fields": 36,
+   "columns": 36,
+   "rank": 10
+  },
+  "H_run1": {
+   "prime": 67108837,
+   "seed": 23,
+   "fields": 45,
+   "columns": 48,
+   "rank": 10
+  }
+ }
+}

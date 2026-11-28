@@ -1,0 +1,4 @@
+     restart at half 0 s=0.533730 (chi=0.980532)
+     restart at half 1 s=0.421740 (chi=2.343381)
+  restarts left 2 right 0; junction eigenvalues [36.9675 58.9682 60.7331] => predicted r = 2
+memcap: exit 1, peak 0.81 GB of 4.00 GB cap

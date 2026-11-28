@@ -1,0 +1,8 @@
+120-bit N=16: [('[-1.6299009178729900 +/- 2.36e-17]', '[-1.6299009178729900 +/- 2.41e-17]'), ('[-0.11699627399421299 +/- 2.59e-18]', '[-0.11699627399421299 +/- 2.93e-18]')]
+     restart at half 0 s=0.564608 (chi=1.027978)
+     restart at half 1 s=0.351876 (chi=2.464903)
+  restarts left 2 right 0; junction eigenvalues [54.7069 76.8341 77.4762] => predicted r = 2
+  panels 226, fails []
+  CERTIFIED: lambda_3 >= 2   (restarts 2+0, junction neg 0, 7.4s)
+{"r": 2, "verified": true, "restarts_left": 2, "restarts_right": 0, "junction_neg": 0, "panels": 226}
+memcap: exit 0, peak 0.85 GB of 4.00 GB cap

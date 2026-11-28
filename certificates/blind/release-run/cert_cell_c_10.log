@@ -1,0 +1,10 @@
+     restart at half 1 s=0.836482 (chi=1.748405)
+  restarts left 1 right 0; junction eigenvalues [ 1.1039  1.2794  1.705   1.8553  2.2089 15.2021 15.2327] => predicted r = 1
+  panels 137, fails []
+  CERTIFIED: lambda_2 >= 1   (restarts 1+0, junction neg 0, 26.7s)
+N=14 enclosures: [('[0.200866209872391398 +/- 5.05e-20]', '[0.200866209872391562 +/- 2.79e-19]')]
+N=18 enclosures: [('[0.200866209872391399 +/- 1.61e-19]', '[0.200866209872391562 +/- 2.90e-19]')]
+  restarts left 0 right 0; junction eigenvalues [ 0.1472  2.2157  2.3606  2.7571  3.1717 16.3386 16.3388] => predicted r = 0
+  panels 121, fails []
+  CERTIFIED: lambda_1 >= 0.15   (restarts 0+0, junction neg 0, 17.5s)
+wrote c_10 105.1s

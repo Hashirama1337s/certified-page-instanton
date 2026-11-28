@@ -1,0 +1,32 @@
+{
+ "c00_tracefree_count": 2,
+ "c00_enclosures": [
+  [
+   -1.6299009178729902,
+   -1.6299009178729897
+  ],
+  [
+   -0.116996273994213,
+   -0.11699627399421297
+  ]
+ ],
+ "s2s2_count": 1,
+ "s2s2_enclosure": [
+  -2.0000000000000004,
+  -1.9999999999999998
+ ],
+ "c_half_plus": {
+  "count": 0,
+  "lower_bound": 0.4577063946911597
+ },
+ "c_half_minus": {
+  "count": 0,
+  "lower_bound": 0.4577063946911597
+ },
+ "c_10": {
+  "count": 0,
+  "lower_bound": 0.20086620987239137
+ },
+ "method": "Coordinate-basis cell operators built exactly (sympy coordinate Christoffels/Riemann, exact Wigner orbit integrals; flint exact rational functions in t=tan(chi/2) and nu modulo its quartic).  Index (a-priori spectral parameter rho <= lambda_{r+1}): Legendre-Riccati/Jacobi certificate with rank-one restarts, W >= 0 verified on every panel in arb (Taylor model of the Riccati defect + Cauchy tail; scaled Lipschitz check on bolt end-panels); jump inertias exact.  Enclosures: rigorous Rayleigh-Ritz (upper) and Lehmann-Maehly (lower, operator-domain trial functions p_A(chi) T_k(cos chi) = smooth tensors) with Gauss-Legendre quadrature enclosed by arb (flint GL nodes, Bernstein-ellipse error bound, analyticity certified by ball covering).  S2xS2 through the same Riccati/Lehmann code (mirror half + exact basis change at the junction; exact eigenfunction g1-g2).",
+ "assumptions": [
+  "Page metric = eqs. 12-13 of arXiv:0912.4922 with Lambda=1, psi of period 4pi (S^3 orbits, Page p.5): metric formula transcribed (Bianch

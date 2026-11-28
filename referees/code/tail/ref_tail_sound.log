@@ -1,0 +1,13 @@
+alpha=0.5357883180941 gamma=3.803942882471 c0=8.698550677737 f_tail(4)=2.017215684  f_tail(7/2)=-0.2598846678
+gamma > alpha: True   b_max^2 = K/nu = 3.732817481   a1^2 <= K (U<=1): True
+tail chain violations (g_q > pointwise min, or f_tail > g_q): []
+smallest margin pointwise - g_q: j=4.0 q=+0.0 10.3583
+f_tail(j) for j=4,4.5,5: [2.0172, 4.5622, 7.3751]  increasing since alpha > 0
+min_t h(t) numeric -5.6129491852 vs closed form -5.6130136957
+soundness vs kappa=0 Ritz + lowest_tt: violations []  tightest gaps [(0.5288, (1.0, 0.0)), (0.5511, (2.0, 0.0)), (0.7132, (1.5, 0.5)), (0.7132, (1.5, -0.5))]
+cells with a k0 target: 81 of 81
+NULL N1 (cross term rho_i Gam_i dropped): cells where the corrupted bound exceeds a B4 eigenvalue: 5  e.g. [((2.0, 0.0), np.float64(4.2863), 3.5909), ((3.0, 0.0), np.float64(10.7158), 9.2612), ((3.5, -0.5), np.float64(14.3974), 13.7553), ((3.5, 0.5), np.float64(14.3974), 13.7553)]
+NULL N2 (Casimir 4C/b^2, the -k^2 forgotten): cells where the corrupted bound exceeds a B4 eigenvalue: 38  e.g. [((2.0, 0.0), np.float64(3.8729), 3.5909), ((2.5, -0.5), np.float64(7.2853), 7.0481), ((2.5, 0.5), np.float64(7.2853), 7.0481), ((3.0, -5.0), np.float64(104.5527), 104.125)]
+NULL N3 (curvature sign flipped, seat extra null): cells where the corrupted bound exceeds a B4 eigenvalue: 1  e.g. [((0.0, 0.0), np.float64(-1.583), -1.6299)]
+DONE
+memcap: exit 0, peak 0.45 GB of 6.00 GB cap

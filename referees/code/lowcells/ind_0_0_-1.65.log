@@ -1,0 +1,51 @@
+half +1 fitted, resid 4.17e-07
+half -1 fitted, resid 4.17e-07
+half +1: float min eig of G/w - mu0 = 0.01385 at chi 0.0000  (27s)
+half -1: float min eig of G/w - mu0 = 0.01385 at chi 3.1416  (29s)
+   ... 100 leaves, chi 1.5452, depth 7, 31s
+   ... 200 leaves, chi 1.5197, depth 7, 34s
+   ... 300 leaves, chi 1.4736, depth 6, 37s
+   ... 400 leaves, chi 1.3980, depth 5, 39s
+   ... 500 leaves, chi 1.2957, depth 5, 42s
+   ... 600 leaves, chi 1.1934, depth 5, 44s
+   ... 700 leaves, chi 1.0912, depth 5, 47s
+   ... 800 leaves, chi 0.9889, depth 5, 49s
+   ... 900 leaves, chi 0.8866, depth 5, 52s
+   ... 1000 leaves, chi 0.8099, depth 6, 54s
+   ... 1100 leaves, chi 0.7588, depth 6, 57s
+   ... 1200 leaves, chi 0.7077, depth 6, 59s
+   ... 1300 leaves, chi 0.6565, depth 6, 61s
+   ... 1400 leaves, chi 0.5676, depth 5, 64s
+   ... 1500 leaves, chi 0.4653, depth 5, 66s
+   ... 1600 leaves, chi 0.3630, depth 5, 69s
+   ... 1700 leaves, chi 0.2608, depth 5, 71s
+   ... 1800 leaves, chi 0.1473, depth 5, 74s
+   ... 1900 leaves, chi 0.0808, depth 6, 77s
+   ... 2000 leaves, chi 0.0297, depth 6, 79s
+   ... 2100 leaves, chi 0.0003, depth 7, 82s
+half +1: G/w - mu0 PD on cover: True (2101 leaves) 82s
+   ... 100 leaves, chi 3.1124, depth 6, 84s
+   ... 200 leaves, chi 3.0613, depth 6, 87s
+   ... 300 leaves, chi 2.9954, depth 5, 89s
+   ... 400 leaves, chi 2.8818, depth 5, 92s
+   ... 500 leaves, chi 2.7796, depth 5, 95s
+   ... 600 leaves, chi 2.6773, depth 5, 97s
+   ... 700 leaves, chi 2.5750, depth 5, 100s
+   ... 800 leaves, chi 2.4856, depth 6, 103s
+   ... 900 leaves, chi 2.4344, depth 6, 105s
+   ... 1000 leaves, chi 2.3833, depth 6, 108s
+   ... 1100 leaves, chi 2.3322, depth 6, 110s
+   ... 1200 leaves, chi 2.2560, depth 5, 113s
+   ... 1300 leaves, chi 2.1537, depth 5, 116s
+   ... 1400 leaves, chi 2.0514, depth 5, 118s
+   ... 1500 leaves, chi 1.9492, depth 5, 120s
+   ... 1600 leaves, chi 1.8469, depth 5, 123s
+   ... 1700 leaves, chi 1.7446, depth 5, 126s
+   ... 1800 leaves, chi 1.6685, depth 6, 128s
+   ... 1900 leaves, chi 1.6222, depth 7, 130s
+   ... 2000 leaves, chi 1.5966, depth 7, 133s
+   ... 2100 leaves, chi 1.5711, depth 7, 136s
+half -1: G/w - mu0 PD on cover: True (2101 leaves) 136s
+jump at pi/2: float eig [ 0.056  13.9007 13.9162] => at most 0 eigenvalues <= 0, certified: True
+RESULT cell (0,0): CERTIFIED  #eig(L|trace-free) <= -1.65 is at most 0   (mu_prime -1.636, deg 28, 136s)
+memcap: exit 0, peak 0.82 GB of 6.00 GB cap

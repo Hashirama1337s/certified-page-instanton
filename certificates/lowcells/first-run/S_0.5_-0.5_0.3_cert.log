@@ -1,0 +1,5 @@
+cell (0.5, -0.5) mu0 0.3 mu_prime 0.4 file S_0.5_-0.5_0.3.pkl
+  end 0 piece [0.000000, 1.570796] PD leaves 284 info 4 7s
+  end 1 piece [1.570796, 3.141593] PD leaves 284 info 4 7s
+  jump at pi/2 float eig [ 0.5467  1.9067  5.1051 12.809  12.8595] => at most 0 eigs <= 0: CERT
+RESULT cell (0.5, -0.5) certified: #eig(L|trace-free, cell) <= mu0 = 0.3 is at most 0  time 15s

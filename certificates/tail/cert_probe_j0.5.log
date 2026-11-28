@@ -1,0 +1,24 @@
+BAR-T cert: nu ball [0.2817015579087740059233427 +/- 4.89e-26]  prec 128  initial pieces 96
+cell j=0.0 q=-2.0  f_num=  13.89946 @x=-0.0000  certified f_tt=13.898073 (delta 0.0013899462703669302, 580 leaves)   null(2x curv) 15.6132   null(+2Rm) 10.4721
+cell j=0.0 q=-1.0  f_num=   1.77001 @x=-0.6374  certified f_tt=1.769831 (delta 0.00017700075399232126, 2342 leaves)   null(2x curv) 0.7532   null(+2Rm) 2.8677
+cell j=0.0 q=+0.0  f_num=  -2.65577 @x=+1.0000  certified f_tt=-2.656035 (delta 0.0002655769348144531, 104 leaves)   null(2x curv) -5.3115   null(+2Rm) -1.5830
+cell j=0.0 q=+1.0  f_num=   1.77001 @x=-0.6374  certified f_tt=1.769831 (delta 0.00017700075399232126, 2342 leaves)   null(2x curv) 0.7532   null(+2Rm) 2.8677
+cell j=0.0 q=+2.0  f_num=  13.89946 @x=-0.0000  certified f_tt=13.898073 (delta 0.0013899462703669302, 580 leaves)   null(2x curv) 15.6132   null(+2Rm) 10.4721
+cell j=0.5 q=-2.5  f_num=  22.38765 @x=-0.0000  certified f_tt=22.385407 (delta 0.0022387645872100907, 574 leaves)   null(2x curv) 24.1013   null(+2Rm) 18.9603
+cell j=0.5 q=-1.5  f_num=   7.08115 @x=+0.3827  certified f_tt=7.080444 (delta 0.0007081151629386828, 1682 leaves)   null(2x curv) 6.6050   null(+2Rm) 4.9670
+cell j=0.5 q=-0.5  f_num=  -1.32788 @x=-1.0000  certified f_tt=-1.328018 (delta 0.00013278847755864264, 106 leaves)   null(2x curv) -3.2377   null(+2Rm) -1.2827
+cell j=0.5 q=+0.5  f_num=  -1.32788 @x=+1.0000  certified f_tt=-1.328018 (delta 0.00013278847755864264, 106 leaves)   null(2x curv) -3.2377   null(+2Rm) -1.2827
+cell j=0.5 q=+1.5  f_num=   7.08115 @x=+0.3827  certified f_tt=7.080444 (delta 0.0007081151629386828, 1682 leaves)   null(2x curv) 6.6050   null(+2Rm) 4.9670
+cell j=0.5 q=+2.5  f_num=  22.38765 @x=-0.0000  certified f_tt=22.385407 (delta 0.0022387645872100907, 574 leaves)   null(2x curv) 24.1013   null(+2Rm) 18.9603
+tail float sups: beta 2.000000 sigma 0.429460 p 2.655769
+certified beta <= 2.000200002 (96 leaves)
+certified sigma23 <= 0.429502765 (748 leaves)
+certified p <= 2.656034217 (102 leaves)
+tail: f_tail(j) = alpha j(j+1) - c0, alpha = 2nu/K = [0.535788318094 +/- 9.97e-14]  c0 = [8.69855067678 +/- 3.20e-12]  J_an = 4.0
+       f_tail(J_an) = [2.017215685 +/- 1.06e-10]
+Legendre constants: m1 <= inf b^2 U : 3.4353929311037063598632812500000000000  m2 <= inf b^2/U : 3.4364856556057929992675781250000000000
+scalar j=0.0 q=+0.0  pointwise -1.0000003385357559e-06   Legendre 0.000000
+scalar j=0.5 q=-0.5  pointwise 1.5384502781444098   Legendre 2.286631
+scalar j=0.5 q=+0.5  pointwise 1.5384502781444098   Legendre 2.286631
+scalar all-j: f_S(j,q) >= 4 nu j(j+1)/K, 4nu/K = [1.07157663619 +/- 1.81e-12]  at j=1: [2.143153272 +/- 3.77e-10]
+DONE 168.1s

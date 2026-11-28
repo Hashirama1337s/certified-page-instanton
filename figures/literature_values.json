@@ -1,0 +1,8 @@
+{
+ "note": "Values printed by other authors that figure two-edits.svg shows for comparison. Each was read by us in the cited source; none is our result.",
+ "master": [
+  {"key": "hksw_table2", "value": "-6.44142027579817", "label": "lowest tensor eigenvalue as printed", "source": "Hennigar, Kunduri, Sievers, Wang, arXiv:2412.19879, Table 2 (opened: TeX source and published text)"},
+  {"key": "young_low", "value": "-5.75", "label": "lower end of the range attributed to Young", "source": "arXiv:2412.19879, Section 3, quoting Young, Phys. Rev. D 28 (1983) 2436 (Young's paper itself was not opened)"},
+  {"key": "young_high", "value": "-5.74", "label": "upper end of the range attributed to Young", "source": "arXiv:2412.19879, Section 3, quoting Young, Phys. Rev. D 28 (1983) 2436 (Young's paper itself was not opened)"}
+ ]
+}

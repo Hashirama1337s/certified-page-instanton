@@ -1,0 +1,7 @@
+     restart at half 0 s=0.533730 (chi=0.980532)
+     restart at half 1 s=0.421740 (chi=2.343381)
+  restarts left 2 right 0; junction eigenvalues [36.9675 58.9682 60.7331] => predicted r = 2
+  panels 140, fails []
+  CERTIFIED: lambda_3 >= 2   (restarts 2+0, junction neg 0, 7.6s)
+{"mu": 2.0, "mup": 3.0, "sJ": 0.3, "s0": 0.05, "theta": 0.6, "margin": 0.3, "width": 0.02, "m": 12, "Smax": 3000.0, "korder": 14, "restarts_left": 2, "restarts_right": 0, "junction_eigs": [36.96747721456906, 58.96824263563285, 60.733138612722605], "junction_neg": 0, "junction_certain": true, "r": 2, "verified": true, "panels": 140, "fails": [], "seconds": 7.552253484725952}
+memcap: exit 0, peak 0.81 GB of 4.00 GB cap

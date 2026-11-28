@@ -1,0 +1,10 @@
+S = 3.2380673031846910641
+both mu = lt/S = -1.62990091787298
+F_fixed mu = lt/S = -1.77493370162979
+D_fixed mu = lt/S = -1.85325685050090
+printed mu = lt/S = -1.98927930542485
+both_fixed lt=-5.2777288695956 mu=-1.629900917873 component (1, 1) relative residual ['4.6e-14', '1.0e-13', '2.4e-14', '7.0e-14']
+both_fixed lt=-5.2777288695956 mu=-1.629900917873 component (2, 2) relative residual ['6.0e-14', '1.7e-13', '1.3e-14', '1.0e-13']
+printed lt=-6.4414202757981 mu=-1.989279305425 component (1, 1) relative residual ['2.8e-01', '8.8e-01', '1.1e+00', '5.3e-01']
+printed lt=-6.4414202757981 mu=-1.989279305425 component (2, 2) relative residual ['2.6e+00', '6.3e+00', '9.2e+00', '3.4e+00']
+memcap: exit 0, peak 0.45 GB of 6.00 GB cap

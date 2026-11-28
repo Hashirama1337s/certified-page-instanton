@@ -1,0 +1,9 @@
+cell (0.0, 0.0) EXACT mu0 = 0 ball 0 built at float 0.0 mu_prime 0.5 file S_0_0_0.pkl
+  end 0 piece [0.000000, 1.259814] PD leaves 315 info 7 5s
+  end 0 piece [1.259814, 1.570796] PD leaves 275 info 5 4s
+  end 1 piece [1.881778, 3.141593] PD leaves 316 info 8 5s
+  end 1 piece [1.570796, 1.881778] PD leaves 275 info 5 4s
+  jump end 0 at 1.259814 float eig [-6.43971e+01  5.00000e-02  5.00000e-02] => at most 1 eigs <= 0: CERT
+  jump end 1 at 1.881778 float eig [-6.43971e+01  5.00000e-02  5.00000e-02] => at most 1 eigs <= 0: CERT
+  jump at pi/2 float eig [ 9.532   9.5342 14.7793] => at most 0 eigs <= 0: CERT
+RESULT cell (0.0, 0.0) certified: #eig(L|trace-free, cell) <= mu0 = 0 is at most 2  time 17s

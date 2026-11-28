@@ -1,0 +1,12 @@
+(1) c(a,a') = (A0*AH(x)*Derivative(BH(x), x) + A0*BH(x)*Derivative(AH(x), x) + A1*AH(x)*BH(x))/(AH(x)*Derivative(BH(x), x) - BH(x)*Derivative(AH(x), x))    [expected -(a' + E a)/F]: True
+(1) mu-term coefficient = S/AH(x)   (expected S/AH)
+(1) C_ours - closed form = 0
+(1) D_ours - closed form = 0
+(2) om*F - (-2F' - (A'/A + 3B'/B)F) with F = A'/A - B'/B: 0
+(2) C_pr(F_true) - C_ours = 0
+(2) D_pr(F_true) - D_ours = 3*(-AH(x)*Derivative(BH(x), x) - BH(x)*Derivative(AH(x), x))*Derivative(BH(x), x)/(2*AH(x)*BH(x)**2)    [-(3/2) E B'/B = -3*(AH(x)*Derivative(BH(x), x) + BH(x)*Derivative(AH(x), x))*Derivative(BH(x), x)/(2*AH(x)*BH(x)**2) ]
+(3) W - A B = 0
+(3) F_printed (3+nu^2+x^2) / F_true = (nu**2 + x**2 + 3)/(nu**2*x**2 + 3)
+(3) F_fixed (3+nu^2 x^2) / F_true = 1
+(3) F_true = 2*x*(nu - 1)**2*(nu + 1)**2*(nu**2*x**2 + 3)/((x - 1)*(x + 1)*(nu*x - 1)*(nu*x + 1)*(nu**4*x**2 + nu**2*x**2 + nu**2 - 3))
+memcap: exit 0, peak 0.06 GB of 8.00 GB cap

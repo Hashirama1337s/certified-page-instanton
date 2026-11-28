@@ -1,0 +1,136 @@
+BAR-T cert: nu ball [0.2817015579087740059233427 +/- 4.89e-26]  prec 128  initial pieces 96
+cell j=0.0 q=-2.0  f_num=  13.89946 @x=-0.0000  certified f_tt=13.898073 (delta 0.0013899462703669302, 580 leaves)   null(2x curv) 15.6132   null(+2Rm) 10.4721
+cell j=0.0 q=-1.0  f_num=   1.77001 @x=-0.6374  certified f_tt=1.769831 (delta 0.00017700075399232126, 2342 leaves)   null(2x curv) 0.7532   null(+2Rm) 2.8677
+cell j=0.0 q=+0.0  f_num=  -2.65577 @x=+1.0000  certified f_tt=-2.656035 (delta 0.0002655769348144531, 104 leaves)   null(2x curv) -5.3115   null(+2Rm) -1.5830
+cell j=0.0 q=+1.0  f_num=   1.77001 @x=-0.6374  certified f_tt=1.769831 (delta 0.00017700075399232126, 2342 leaves)   null(2x curv) 0.7532   null(+2Rm) 2.8677
+cell j=0.0 q=+2.0  f_num=  13.89946 @x=-0.0000  certified f_tt=13.898073 (delta 0.0013899462703669302, 580 leaves)   null(2x curv) 15.6132   null(+2Rm) 10.4721
+cell j=0.5 q=-2.5  f_num=  22.38765 @x=-0.0000  certified f_tt=22.385407 (delta 0.0022387645872100907, 574 leaves)   null(2x curv) 24.1013   null(+2Rm) 18.9603
+cell j=0.5 q=-1.5  f_num=   7.08115 @x=+0.3827  certified f_tt=7.080444 (delta 0.0007081151629386828, 1682 leaves)   null(2x curv) 6.6050   null(+2Rm) 4.9670
+cell j=0.5 q=-0.5  f_num=  -1.32788 @x=-1.0000  certified f_tt=-1.328018 (delta 0.00013278847755864264, 106 leaves)   null(2x curv) -3.2377   null(+2Rm) -1.2827
+cell j=0.5 q=+0.5  f_num=  -1.32788 @x=+1.0000  certified f_tt=-1.328018 (delta 0.00013278847755864264, 106 leaves)   null(2x curv) -3.2377   null(+2Rm) -1.2827
+cell j=0.5 q=+1.5  f_num=   7.08115 @x=+0.3827  certified f_tt=7.080444 (delta 0.0007081151629386828, 1682 leaves)   null(2x curv) 6.6050   null(+2Rm) 4.9670
+cell j=0.5 q=+2.5  f_num=  22.38765 @x=-0.0000  certified f_tt=22.385407 (delta 0.0022387645872100907, 574 leaves)   null(2x curv) 24.1013   null(+2Rm) 18.9603
+cell j=1.0 q=-3.0  f_num=  32.88116 @x=-0.0000  certified f_tt=32.877868 (delta 0.003288115603753823, 570 leaves)   null(2x curv) 34.5948   null(+2Rm) 29.4538
+cell j=1.0 q=-2.0  f_num=  14.17755 @x=+0.2639  certified f_tt=14.176135 (delta 0.001417755320909767, 1436 leaves)   null(2x curv) 13.9393   null(+2Rm) 12.4005
+cell j=1.0 q=-1.0  f_num=   3.48513 @x=-0.6374  certified f_tt=3.484778 (delta 0.00034851263069734346, 2742 leaves)   null(2x curv) 2.3288   null(+2Rm) -1.1639
+cell j=1.0 q=+0.0  f_num=  -0.32788 @x=+1.0000  certified f_tt=-0.327984 (delta 0.0001, 108 leaves)   null(2x curv) -2.9837   null(+2Rm) 0.0000
+cell j=1.0 q=+1.0  f_num=   3.48513 @x=-0.6374  certified f_tt=3.484778 (delta 0.0003485126306973434, 2742 leaves)   null(2x curv) 2.3288   null(+2Rm) -1.1639
+cell j=1.0 q=+2.0  f_num=  14.17755 @x=+0.2639  certified f_tt=14.176135 (delta 0.0014177553209097668, 1436 leaves)   null(2x curv) 13.9393   null(+2Rm) 12.4005
+cell j=1.0 q=+3.0  f_num=  32.88116 @x=-0.0000  certified f_tt=32.877868 (delta 0.003288115603753823, 570 leaves)   null(2x curv) 34.5948   null(+2Rm) 29.4538
+cell j=1.5 q=-3.5  f_num=  45.37999 @x=-0.0000  certified f_tt=45.375455 (delta 0.004537999319998125, 566 leaves)   null(2x curv) 47.0937   null(+2Rm) 41.9526
+cell j=1.5 q=-2.5  f_num=  23.23129 @x=-0.2028  certified f_tt=23.228968 (delta 0.0023231291112959128, 1292 leaves)   null(2x curv) 23.1104   null(+2Rm) 21.8035
+cell j=1.5 q=-1.5  f_num=   8.88213 @x=-0.6004  certified f_tt=8.881238 (delta 0.000888212589233051, 2927 leaves)   null(2x curv) 7.8230   null(+2Rm) 5.1077
+cell j=1.5 q=-0.5  f_num=   2.16394 @x=-1.0000  certified f_tt=2.163726 (delta 0.00021639421912158962, 277 leaves)   null(2x curv) 0.2541   null(+2Rm) 0.0283
+cell j=1.5 q=+0.5  f_num=   2.16394 @x=+1.0000  certified f_tt=2.163727 (delta 0.000216394314489024, 277 leaves)   null(2x curv) 0.2541   null(+2Rm) 0.0283
+cell j=1.5 q=+1.5  f_num=   8.88213 @x=-0.6004  certified f_tt=8.881238 (delta 0.0008882125892330512, 2927 leaves)   null(2x curv) 7.8230   null(+2Rm) 5.1077
+cell j=1.5 q=+2.5  f_num=  23.23129 @x=-0.2028  certified f_tt=23.228968 (delta 0.002323129111295913, 1292 leaves)   null(2x curv) 23.1104   null(+2Rm) 21.8035
+cell j=1.5 q=+3.5  f_num=  45.37999 @x=-0.0000  certified f_tt=45.375455 (delta 0.004537999319998125, 566 leaves)   null(2x curv) 47.0937   null(+2Rm) 41.9526
+cell j=2.0 q=-4.0  f_num=  59.88416 @x=-0.0000  certified f_tt=59.878169 (delta 0.0059884157359430005, 562 leaves)   null(2x curv) 61.5979   null(+2Rm) 56.4568
+cell j=2.0 q=-3.0  f_num=  34.27521 @x=-0.1681  certified f_tt=34.271783 (delta 0.003427521099572024, 1244 leaves)   null(2x curv) 34.2214   null(+2Rm) 33.1675
+cell j=2.0 q=-2.0  f_num=  16.39874 @x=+0.4540  certified f_tt=16.397104 (delta 0.001639874410164216, 2228 leaves)   null(2x curv) 15.3360   null(+2Rm) 12.8699
+cell j=2.0 q=-1.0  f_num=   6.40889 @x=+0.2639  certified f_tt=6.408252 (delta 0.0006408892905744307, 4564 leaves)   null(2x curv) 5.7416   null(+2Rm) 3.4918
+cell j=2.0 q=+0.0  f_num=   3.04010 @x=-0.0000  certified f_tt=3.039795 (delta 0.0003040098632215771, 2264 leaves)   null(2x curv) 1.6721   null(+2Rm) -0.0000
+cell j=2.0 q=+1.0  f_num=   6.40889 @x=-0.2639  certified f_tt=6.408252 (delta 0.0006408892905744308, 4564 leaves)   null(2x curv) 5.7416   null(+2Rm) 3.4918
+cell j=2.0 q=+2.0  f_num=  16.39874 @x=+0.4540  certified f_tt=16.397104 (delta 0.0016398744101642157, 2228 leaves)   null(2x curv) 15.3360   null(+2Rm) 12.8699
+cell j=2.0 q=+3.0  f_num=  34.27521 @x=-0.1681  certified f_tt=34.271783 (delta 0.0034275210995720223, 1244 leaves)   null(2x curv) 34.2214   null(+2Rm) 33.1675
+cell j=2.0 q=+4.0  f_num=  59.88416 @x=-0.0000  certified f_tt=59.878169 (delta 0.0059884157359430005, 562 leaves)   null(2x curv) 61.5979   null(+2Rm) 56.4568
+cell j=2.5 q=-4.5  f_num=  76.39365 @x=-0.0000  certified f_tt=76.386009 (delta 0.007639364851588446, 562 leaves)   null(2x curv) 78.1073   null(+2Rm) 72.9663
+cell j=2.5 q=-3.5  f_num=  47.31801 @x=+0.1409  certified f_tt=47.313281 (delta 0.0047318012353289975, 1202 leaves)   null(2x curv) 47.3069   null(+2Rm) 46.4856
+cell j=2.5 q=-2.5  f_num=  25.94284 @x=-0.3645  certified f_tt=25.940249 (delta 0.002594284309835087, 1924 leaves)   null(2x curv) 24.8634   null(+2Rm) 22.5037
+cell j=2.5 q=-1.5  f_num=  12.47089 @x=+0.2411  certified f_tt=12.469643 (delta 0.0012470890479083518, 2913 leaves)   null(2x curv) 12.0548   null(+2Rm) 10.4498
+cell j=2.5 q=-0.5  f_num=   5.96524 @x=-0.0000  certified f_tt=5.964641 (delta 0.0005965237384064964, 2010 leaves)   null(2x curv) 5.8512   null(+2Rm) 3.1665
+cell j=2.5 q=+0.5  f_num=   5.96524 @x=-0.0000  certified f_tt=5.964641 (delta 0.0005965237384064966, 2010 leaves)   null(2x curv) 5.8512   null(+2Rm) 3.1665
+cell j=2.5 q=+1.5  f_num=  12.47089 @x=+0.2411  certified f_tt=12.469643 (delta 0.0012470890479083518, 2913 leaves)   null(2x curv) 12.0548   null(+2Rm) 10.4498
+cell j=2.5 q=+2.5  f_num=  25.94284 @x=-0.3645  certified f_tt=25.940249 (delta 0.002594284309835088, 1924 leaves)   null(2x curv) 24.8634   null(+2Rm) 22.5037
+cell j=2.5 q=+3.5  f_num=  47.31801 @x=-0.1409  certified f_tt=47.313281 (delta 0.0047318012353289975, 1202 leaves)   null(2x curv) 47.3069   null(+2Rm) 46.4856
+cell j=2.5 q=+4.5  f_num=  76.39365 @x=-0.0000  certified f_tt=76.386009 (delta 0.007639364851588446, 562 leaves)   null(2x curv) 78.1073   null(+2Rm) 72.9663
+cell j=3.0 q=-5.0  f_num=  94.90847 @x=-0.0000  certified f_tt=94.898976 (delta 0.009490846666934463, 560 leaves)   null(2x curv) 96.6222   null(+2Rm) 91.4811
+cell j=3.0 q=-4.0  f_num=  62.36315 @x=+0.1214  certified f_tt=62.356914 (delta 0.006236314989542754, 1178 leaves)   null(2x curv) 62.3810   null(+2Rm) 61.7562
+cell j=3.0 q=-3.0  f_num=  37.49857 @x=+0.3053  certified f_tt=37.494824 (delta 0.0037498573374275005, 1682 leaves)   null(2x curv) 36.4025   null(+2Rm) 34.0996
+cell j=3.0 q=-2.0  f_num=  20.53326 @x=-0.1989  certified f_tt=20.531206 (delta 0.0020533259777743714, 2215 leaves)   null(2x curv) 20.3424   null(+2Rm) 18.9524
+cell j=3.0 q=-1.0  f_num=  10.69978 @x=-0.0000  certified f_tt=10.698706 (delta 0.0010699776208721566, 1542 leaves)   null(2x curv) 11.0446   null(+2Rm) 7.7554
+cell j=3.0 q=+0.0  f_num=   8.36849 @x=-0.0000  certified f_tt=8.367648 (delta 0.000836848528150774, 1976 leaves)   null(2x curv) 8.0993   null(+2Rm) 6.5086
+cell j=3.0 q=+1.0  f_num=  10.69978 @x=-0.0000  certified f_tt=10.698706 (delta 0.0010699776208721562, 1542 leaves)   null(2x curv) 11.0446   null(+2Rm) 7.7554
+cell j=3.0 q=+2.0  f_num=  20.53326 @x=+0.1989  certified f_tt=20.531206 (delta 0.0020533259777743714, 2215 leaves)   null(2x curv) 20.3424   null(+2Rm) 18.9524
+cell j=3.0 q=+3.0  f_num=  37.49857 @x=+0.3053  certified f_tt=37.494824 (delta 0.0037498573374275005, 1682 leaves)   null(2x curv) 36.4025   null(+2Rm) 34.0996
+cell j=3.0 q=+4.0  f_num=  62.36315 @x=-0.1214  certified f_tt=62.356914 (delta 0.006236314989542754, 1178 leaves)   null(2x curv) 62.3810   null(+2Rm) 61.7562
+cell j=3.0 q=+5.0  f_num=  94.90847 @x=-0.0000  certified f_tt=94.898976 (delta 0.009490846666934463, 560 leaves)   null(2x curv) 96.6222   null(+2Rm) 91.4811
+cell j=3.5 q=-5.5  f_num= 115.42861 @x=-0.0000  certified f_tt=115.417069 (delta 0.011542861181981052, 560 leaves)   null(2x curv) 117.1423   null(+2Rm) 112.0012
+cell j=3.5 q=-4.5  f_num=  79.41214 @x=+0.1058  certified f_tt=79.404201 (delta 0.007941214230982515, 1160 leaves)   null(2x curv) 79.4505   null(+2Rm) 78.9630
+cell j=3.5 q=-3.5  f_num=  51.06253 @x=+0.2639  certified f_tt=51.057422 (delta 0.005106252822937737, 1484 leaves)   null(2x curv) 49.9516   null(+2Rm) 47.6834
+cell j=3.5 q=-2.5  f_num=  30.60784 @x=+0.1642  certified f_tt=30.604784 (delta 0.0030607844684627304, 1780 leaves)   null(2x curv) 30.5994   null(+2Rm) 29.3414
+cell j=3.5 q=-1.5  f_num=  17.37883 @x=-0.0000  certified f_tt=17.377097 (delta 0.001737883462635046, 1134 leaves)   null(2x curv) 18.1289   null(+2Rm) 14.3544
+cell j=3.5 q=-0.5  f_num=  12.43642 @x=-0.0000  certified f_tt=12.435178 (delta 0.001243642155990964, 2184 leaves)   null(2x curv) 12.3443   null(+2Rm) 10.2337
+cell j=3.5 q=+0.5  f_num=  12.43642 @x=-0.0000  certified f_tt=12.435178 (delta 0.0012436421559909635, 2184 leaves)   null(2x curv) 12.3443   null(+2Rm) 10.2337
+cell j=3.5 q=+1.5  f_num=  17.37883 @x=-0.0000  certified f_tt=17.377097 (delta 0.0017378834626350476, 1134 leaves)   null(2x curv) 18.1289   null(+2Rm) 14.3544
+cell j=3.5 q=+2.5  f_num=  30.60784 @x=-0.1642  certified f_tt=30.604784 (delta 0.0030607844684627304, 1780 leaves)   null(2x curv) 30.5994   null(+2Rm) 29.3414
+cell j=3.5 q=+3.5  f_num=  51.06253 @x=-0.2639  certified f_tt=51.057422 (delta 0.0051062528229377365, 1484 leaves)   null(2x curv) 49.9516   null(+2Rm) 47.6834
+cell j=3.5 q=+4.5  f_num=  79.41214 @x=+0.1058  certified f_tt=79.404201 (delta 0.007941214230982515, 1160 leaves)   null(2x curv) 79.4505   null(+2Rm) 78.9630
+cell j=3.5 q=+5.5  f_num= 115.42861 @x=-0.0000  certified f_tt=115.417069 (delta 0.011542861181981052, 560 leaves)   null(2x curv) 117.1423   null(+2Rm) 112.0012
+cell j=4.0 q=-6.0  f_num= 137.95408 @x=-0.0000  certified f_tt=137.940289 (delta 0.01379540839672821, 560 leaves)   null(2x curv) 139.6678   null(+2Rm) 134.5267
+cell j=4.0 q=-5.0  f_num=  98.46515 @x=-0.0980  certified f_tt=98.455301 (delta 0.009846514794164865, 1140 leaves)   null(2x curv) 98.5190   null(+2Rm) 98.0866
+cell j=4.0 q=-4.0  f_num=  66.63347 @x=-0.2296  certified f_tt=66.626804 (delta 0.00666334674887048, 1436 leaves)   null(2x curv) 65.5095   null(+2Rm) 63.2646
+cell j=4.0 q=-3.0  f_num=  42.69302 @x=-0.1409  certified f_tt=42.688749 (delta 0.004269301804098696, 1516 leaves)   null(2x curv) 42.7863   null(+2Rm) 41.6453
+cell j=4.0 q=-2.0  f_num=  26.03945 @x=-0.0000  certified f_tt=26.036850 (delta 0.002603945377636262, 884 leaves)   null(2x curv) 27.0745   null(+2Rm) 22.9622
+cell j=4.0 q=-1.0  f_num=  18.33337 @x=-0.0000  certified f_tt=18.331539 (delta 0.0018333372720316932, 1992 leaves)   null(2x curv) 18.5343   null(+2Rm) 15.8852
+cell j=4.0 q=+0.0  f_num=  15.84534 @x=-0.0000  certified f_tt=15.843760 (delta 0.0015845344680490076, 1854 leaves)   null(2x curv) 15.6622   null(+2Rm) 14.4028
+cell j=4.0 q=+1.0  f_num=  18.33337 @x=-0.0000  certified f_tt=18.331539 (delta 0.0018333372720316932, 1992 leaves)   null(2x curv) 18.5343   null(+2Rm) 15.8852
+cell j=4.0 q=+2.0  f_num=  26.03945 @x=-0.0000  certified f_tt=26.036850 (delta 0.0026039453776362633, 884 leaves)   null(2x curv) 27.0745   null(+2Rm) 22.9622
+cell j=4.0 q=+3.0  f_num=  42.69302 @x=-0.1409  certified f_tt=42.688749 (delta 0.004269301804098698, 1516 leaves)   null(2x curv) 42.7863   null(+2Rm) 41.6453
+cell j=4.0 q=+4.0  f_num=  66.63347 @x=+0.2296  certified f_tt=66.626804 (delta 0.006663346748870485, 1436 leaves)   null(2x curv) 65.5095   null(+2Rm) 63.2646
+cell j=4.0 q=+5.0  f_num=  98.46515 @x=+0.0980  certified f_tt=98.455301 (delta 0.009846514794164865, 1140 leaves)   null(2x curv) 98.5190   null(+2Rm) 98.0866
+cell j=4.0 q=+6.0  f_num= 137.95408 @x=-0.0000  certified f_tt=137.940289 (delta 0.01379540839672821, 560 leaves)   null(2x curv) 139.6678   null(+2Rm) 134.5267
+tail float sups: beta 2.000000 sigma 0.429460 p 2.655769
+certified beta <= 2.000200002 (96 leaves)
+certified sigma23 <= 0.429502765 (748 leaves)
+certified p <= 2.656034217 (102 leaves)
+tail: f_tail(j) = alpha j(j+1) - c0, alpha = 2nu/K = [0.535788318094 +/- 9.97e-14]  c0 = [8.69855067678 +/- 3.20e-12]  J_an = 4.0
+       f_tail(J_an) = [2.017215685 +/- 1.06e-10]
+Legendre constants: m1 <= inf b^2 U : 3.4353929311037063598632812500000000000  m2 <= inf b^2/U : 3.4364856556057929992675781250000000000
+scalar j=0.0 q=+0.0  pointwise -1.0000003385357559e-06   Legendre 0.000000
+scalar j=0.5 q=-0.5  pointwise 1.5384502781444098   Legendre 2.286631
+scalar j=0.5 q=+0.5  pointwise 1.5384502781444098   Legendre 2.286631
+scalar j=1.0 q=-1.0  pointwise 5.0822255479688465   Legendre 6.324245
+scalar j=1.0 q=+0.0  pointwise 2.1431511292230425   Legendre 2.143153
+scalar j=1.0 q=+1.0  pointwise 5.0822255479688465   Legendre 6.324245
+scalar j=1.5 q=-1.5  pointwise 10.631325809471491   Legendre 12.112842
+scalar j=1.5 q=-0.5  pointwise 4.753176971978974   Legendre 5.501361
+scalar j=1.5 q=+0.5  pointwise 4.753176971978974   Legendre 5.501361
+scalar j=1.5 q=+1.5  pointwise 10.631325809471491   Legendre 12.112842
+scalar j=2.0 q=-2.0  pointwise 18.185751062652344   Legendre 19.652420
+scalar j=2.0 q=-1.0  pointwise 9.368527806414932   Legendre 10.610552
+scalar j=2.0 q=+0.0  pointwise 6.4294533876691276   Legendre 6.429460
+scalar j=2.0 q=+1.0  pointwise 9.368527806414932   Legendre 10.610552
+scalar j=2.0 q=+2.0  pointwise 18.185751062652344   Legendre 19.652420
+scalar j=2.5 q=-2.5  pointwise 27.745501307512313   Legendre 28.942981
+scalar j=2.5 q=-1.5  pointwise 15.989203632529097   Legendre 17.470725
+scalar j=2.5 q=-0.5  pointwise 10.11105479503749   Legendre 10.859245
+scalar j=2.5 q=+0.5  pointwise 10.11105479503749   Legendre 10.859245
+scalar j=2.5 q=+1.5  pointwise 15.989203632529097   Legendre 17.470725
+scalar j=2.5 q=+2.5  pointwise 27.745501307512313   Legendre 28.942981
+scalar j=3.0 q=-3.0  pointwise 39.3105765440514   Legendre 39.984524
+scalar j=3.0 q=-2.0  pointwise 24.61520445032147   Legendre 26.081880
+scalar j=3.0 q=-1.0  pointwise 15.797981194084059   Legendre 17.040012
+scalar j=3.0 q=+0.0  pointwise 12.858906775338255   Legendre 12.858920
+scalar j=3.0 q=+1.0  pointwise 15.797981194084059   Legendre 17.040012
+scalar j=3.0 q=+2.0  pointwise 24.61520445032147   Legendre 26.081880
+scalar j=3.0 q=+3.0  pointwise 39.3105765440514   Legendre 39.984524
+scalar j=3.5 q=-3.5  pointwise 52.880976772268696   Legendre 52.777050
+scalar j=3.5 q=-2.5  pointwise 35.24653025979296   Legendre 36.444017
+scalar j=3.5 q=-1.5  pointwise 23.490232584809746   Legendre 24.971761
+scalar j=3.5 q=-0.5  pointwise 17.612083747318138   Legendre 18.360281
+scalar j=3.5 q=+0.5  pointwise 17.612083747318138   Legendre 18.360281
+scalar j=3.5 q=+1.5  pointwise 23.490232584809746   Legendre 24.971761
+scalar j=3.5 q=+2.5  pointwise 35.24653025979296   Legendre 36.444017
+scalar j=3.5 q=+3.5  pointwise 52.880976772268696   Legendre 52.777050
+scalar j=4.0 q=-4.0  pointwise 68.45670199216511   Legendre 67.320558
+scalar j=4.0 q=-3.0  pointwise 47.88318106094357   Legendre 48.557137
+scalar j=4.0 q=-2.0  pointwise 33.18780896721455   Legendre 34.654493
+scalar j=4.0 q=-1.0  pointwise 24.37058571097623   Legendre 25.612625
+scalar j=4.0 q=+0.0  pointwise 21.431511292230425   Legendre 21.431533
+scalar j=4.0 q=+1.0  pointwise 24.37058571097623   Legendre 25.612625
+scalar j=4.0 q=+2.0  pointwise 33.18780896721455   Legendre 34.654493
+scalar j=4.0 q=+3.0  pointwise 47.88318106094357   Legendre 48.557137
+scalar j=4.0 q=+4.0  pointwise 68.45670199216511   Legendre 67.320558
+scalar all-j: f_S(j,q) >= 4 nu j(j+1)/K, 4nu/K = [1.07157663619 +/- 1.81e-12]  at j=1: [2.143153272 +/- 3.77e-10]
+DONE 784.8s

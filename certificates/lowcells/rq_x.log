@@ -1,0 +1,9 @@
+nu in (5634031/20000000, 7042539/25000000)
+RQ(x) in [1.883019097571877, 1.883019252274041]  (exact rational bounds)
+certified RQ(x) < 2 : True ;  RQ(x) < 189/100 : True
+symbolic == hand formula: True
+RQ(nu) closed form: 2*(nu**4 + 6*nu**2 - 15)/(3*(nu**2 + 1)*(3*nu**2 - 5))
+Arb on nu ball: RQ(x) = [1.883019172698916993094627 +/- 1.19e-25]
+control RQ >= BAR-C lambda_1 upper end: True 1.5371559629076945e-05
+null (density without b^2): 1.822635147377175
+memcap: exit 0, peak 0.06 GB of 4.00 GB cap

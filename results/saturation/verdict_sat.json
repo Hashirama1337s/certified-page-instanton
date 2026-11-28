@@ -1,0 +1,29 @@
+{
+ "items": {
+  "C-L": "HOLD",
+  "C-S": "HOLD",
+  "C-D": "HOLD",
+  "N1": "FAILED",
+  "N2": "HOLD",
+  "N3": "HOLD",
+  "N4": "HOLD",
+  "N5": "HOLD",
+  "P1": "HOLD",
+  "P2": "HOLD",
+  "P3": "HOLD",
+  "P4": "HOLD",
+  "P5": "HOLD",
+  "P6": "HOLD",
+  "P7": "HOLD",
+  "INSTR": "HOLD"
+ },
+ "notes": {
+  "S4": "level 105, H rank 105/105, single 105, T 105, H+T 105",
+  "S5": "level 729, H rank 729/729, single 729",
+  "CP2": "level 70, H rank 70/70, single 70, T 70, H+T 70",
+  "S2xS2": "level 90, H rank 30/30, single 15, T 30, H+T 30",
+  "S2xS3": "level 315, H rank 135/135, single 45",
+  "S3xS3": "level 1102, H rank 540/540, single 270"
+ },
+ "all_items_hold": false
+}

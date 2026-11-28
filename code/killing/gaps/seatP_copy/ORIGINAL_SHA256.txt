@@ -1,0 +1,6 @@
+7c9ec38a4b8fac198b61998f0737bc695d34496781abb85fc91f5851601d066b *../../vectors/v15_partners/seatP/core.py
+679198399c28e16a508da9e806e85021b5695162b9c7cc4722a49c21800fb3dc *../../vectors/v15_partners/seatP/cell.py
+e793e0b70fea197e060c83f1516c4fb6776a4035a45b69073bb08e0539d1f8bb *../../vectors/v15_partners/seatP/cand.py
+bff25dd8977d7724cf37803c6a981bcb24a50a7085d283bfdc8857e55c4ad9c5 *../../vectors/v15_partners/seatP/pipe.py
+6415bba78c42dd06fcb19508e89a74cb5da69a9efd996c89a1eb700126ed8b69 *../../vectors/v15_partners/seatP/natsearch.py
+cf7d28545bf7cda6ecc144ce883e4836630ccf0a5b65c553a860a4ae10166952 *../../vectors/v15_partners/seatP/verify.py

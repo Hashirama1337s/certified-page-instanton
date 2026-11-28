@@ -1,0 +1,13 @@
+nu = 0.2817015579087740059233426511170073196572
+max |Ric - g|/|g_bb| at true nu      : [5.931085678245642e-41, 6.203863119411266e-41, 6.341074303551515e-41]
+NULL nu*1.01                         : [0.008448939968491623]
+int x dvol (must be 0)               : 0.0
+RQ(x) raw quadrature                 : 1.883019172698916993094627
+closed form                          : 1.883019172698916993094627  diff 4.59e-41
+F*a1 - K at x=0.3 (must be 0)        : 0.0
+Galerkin N= 6 invariant eigenvalues: [ 0.          1.88300373  5.57874358 11.13103844]
+Galerkin N=10 invariant eigenvalues: [ 0.          1.88300373  5.57874358 11.13103844]
+Galerkin N=16 invariant eigenvalues: [ 0.          1.88300373  5.57874358 11.13103844]
+Galerkin N=24 invariant eigenvalues: [ 0.          1.88300373  5.57874358 11.13103844]
+Lichnerowicz floor 4/3 = 1.3333; doc lambda_1 = 1.883003726 (mu_b = -0.116996274)
+memcap: exit 0, peak 0.45 GB of 4.00 GB cap

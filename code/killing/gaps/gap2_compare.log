@@ -1,0 +1,27 @@
+support[TA] => [1, 3, 5]
+support[TB] => [0, 2, 4, 6, 7]
+support[TD] => [1, 3, 5]
+support[S0] => []
+support[S0ctl] => [1]
+support[QA] => [1, 3, 5, 9]
+support[QB] => [0, 2, 4, 6, 7, 8]
+support[closed H1] => [1, 3, 5]
+support[closed P1] => [0, 2, 4, 6, 7]
+support[closed H2] => [1, 3, 5, 9]
+support[closed P2] => [0, 2, 4, 6, 7, 8]
+cell bases identical to the closed-form files => True
+TA = Hhat(xi;xi,Z0)  vs closed H1 => [True, '1', 'constant ratio']
+TB = Hhat(xi;Z1,Z2)  vs closed P1 => [True, '-735619*nu**3/375 + 5901311*nu**2/2000 - 223549*nu/50 + 427673/400', 'constant ratio']
+TD = sum_a Hhat(Za;Z0,Za) vs TA => [True, '-nu**3/10 - 3*nu**2/5 + 9*nu/10 - 2/5', 'constant ratio']
+cell (1,0): TA, TB nonzero with disjoint supports (rank 2) => True
+S0 = sum_a Hhat(Za;xi,Za) is identically zero => True
+CONTROL S0ctl (one piece of S0) nonzero => True
+QA = Hhat(Z0;xi,Z1)+Hhat(Z1;xi,Z0) vs closed H2 => [True, '-2', 'constant ratio']
+QB = Hhat(Z0;Z2,Z0)+Hhat(Z1;Z1,Z2) vs closed P2 => [True, '3885*nu**3/4 - 116873*nu**2/80 + 221361*nu/100 - 211743/400', 'constant ratio']
+cell (2,0): QA, QB nonzero with disjoint supports (rank 2) => True
+CONTROL tf H(xi;Z1,Z2) without beta term vs closed P1 (must fail) => [False, 'cross-ratio fails in components [2, 4, 6, 7]']
+CONTROL TD without beta term vs TA (must fail) => [False, 'cross-ratio fails in components [3, 5]']
+CONTROL TB vs closed H1 (must fail) => [False, 'supports differ [0, 2, 4, 6, 7] vs [1, 3, 5]']
+rank count => spin-1: 3 families (TA,TB,TD) -> rank 2, x3 = 6 ; spin-2: 2 families (QA,QB) -> rank 2, x5 = 10 ; spin-0: 0 ; total 16
+VERDICT => PASS
+memcap: exit 0, peak 0.07 GB of 8.00 GB cap

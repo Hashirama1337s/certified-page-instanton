@@ -1,0 +1,21 @@
+half +1 fitted, resid 7.07e-07
+half -1 fitted, resid 7.07e-07
+half +1: float min eig of G/w - mu0 = 0.09974 at chi 0.0000  (47s)
+half -1: float min eig of G/w - mu0 = 0.09974 at chi 3.1416  (48s)
+   ... 100 leaves, chi 1.5197, depth 6, 52s
+   ... 200 leaves, chi 1.3990, depth 4, 55s
+   ... 300 leaves, chi 1.0104, depth 3, 57s
+   ... 400 leaves, chi 0.6013, depth 3, 60s
+   ... 500 leaves, chi 0.1595, depth 4, 63s
+   ... 600 leaves, chi 0.0337, depth 5, 66s
+half +1: G/w - mu0 PD on cover: True (650 leaves) 68s
+   ... 100 leaves, chi 3.0567, depth 5, 71s
+   ... 200 leaves, chi 2.7448, depth 3, 74s
+   ... 300 leaves, chi 2.3357, depth 3, 77s
+   ... 400 leaves, chi 1.9267, depth 3, 79s
+   ... 500 leaves, chi 1.6679, depth 5, 82s
+   ... 600 leaves, chi 1.5964, depth 6, 85s
+half -1: G/w - mu0 PD on cover: True (650 leaves) 87s
+jump at pi/2: float eig [ 0.5467  1.9067  5.1051 12.809  12.8595] => at most 0 eigenvalues <= 0, certified: True
+RESULT cell (0.5,0.5): CERTIFIED  #eig(L|trace-free) <= 0.3 is at most 0   (mu_prime 0.4, deg 28, 87s)
+memcap: exit 0, peak 0.82 GB of 6.00 GB cap

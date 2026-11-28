@@ -1,0 +1,237 @@
+{
+ "instrument_sha256": "bb51764ce3ec6f5af4674c896996084a89b8f79f8c5b965c1d54153e10feaf9b",
+ "primes": [
+  67108859,
+  67108837
+ ],
+ "objects": {
+  "S4": {
+   "H_run0": {
+    "prime": 67108859,
+    "seed": 11,
+    "fields": 150,
+    "columns": 150,
+    "rank": 105
+   },
+   "H_single_generator_l=1": {
+    "prime": 67108859,
+    "fields": 150,
+    "columns": 150,
+    "rank": 105
+   },
+   "T_run0": {
+    "prime": 67108859,
+    "seed": 11,
+    "fields": 450,
+    "columns": 150,
+    "rank": 105
+   },
+   "combined_run0": {
+    "prime": 67108859,
+    "rank_H": 105,
+    "rank_T": 105,
+    "rank_H_and_T": 105,
+    "fields": 600,
+    "columns": 150
+   },
+   "H_run1": {
+    "prime": 67108837,
+    "seed": 23,
+    "fields": 188,
+    "columns": 190,
+    "rank": 105
+   },
+   "T_run1": {
+    "prime": 67108837,
+    "seed": 23,
+    "fields": 450,
+    "columns": 190,
+    "rank": 105
+   },
+   "combined_run1": {
+    "prime": 67108837,
+    "rank_H": 105,
+    "rank_T": 105,
+    "rank_H_and_T": 105,
+    "fields": 638,
+    "columns": 190
+   },
+   "seconds": 17.4
+  },
+  "CP2": {
+   "H_run0": {
+    "prime": 67108859,
+    "seed": 11,
+    "fields": 108,
+    "columns": 110,
+    "rank": 70
+   },
+   "H_single_generator_l=1": {
+    "prime": 67108859,
+    "fields": 108,
+    "columns": 110,
+    "rank": 70
+   },
+   "T_run0": {
+    "prime": 67108859,
+    "seed": 11,
+    "fields": 224,
+    "columns": 110,
+    "rank": 70
+   },
+   "combined_run0": {
+    "prime": 67108859,
+    "rank_H": 70,
+    "rank_T": 70,
+    "rank_H_and_T": 70,
+    "fields": 332,
+    "columns": 110
+   },
+   "H_run1": {
+    "prime": 67108837,
+    "seed": 23,
+    "fields": 136,
+    "columns": 140,
+    "rank": 70
+   },
+   "T_run1": {
+    "prime": 67108837,
+    "seed": 23,
+    "fields": 224,
+    "columns": 140,
+    "rank": 70
+   },
+   "combined_run1": {
+    "prime": 67108837,
+    "rank_H": 70,
+    "rank_T": 70,
+    "rank_H_and_T": 70,
+    "fields": 360,
+    "columns": 140
+   },
+   "seconds": 7.7
+  },
+  "S2xS2": {
+   "H_run0": {
+    "prime": 67108859,
+    "seed": 11,
+    "fields": 132,
+    "columns": 140,
+    "rank": 30
+   },
+   "H_single_generator_l=1": {
+    "prime": 67108859,
+    "fields": 132,
+    "columns": 140,
+    "rank": 15
+   },
+   "T_run0": {
+    "prime": 67108859,
+    "seed": 11,
+    "fields": 90,
+    "columns": 140,
+    "rank": 30
+   },
+   "combined_run0": {
+    "prime": 67108859,
+    "rank_H": 30,
+    "rank_T": 30,
+    "rank_H_and_T": 30,
+    "fields": 222,
+    "columns": 140
+   },
+   "H_run1": {
+    "prime": 67108837,
+    "seed": 23,
+    "fields": 166,
+    "columns": 170,
+    "rank": 30
+   },
+   "T_run1": {
+    "prime": 67108837,
+    "seed": 23,
+    "fields": 90,
+    "columns": 170,
+    "rank": 30
+   },
+   "combined_run1": {
+    "prime": 67108837,
+    "rank_H": 30,
+    "rank_T": 30,
+    "rank_H_and_T": 30,
+    "fields": 256,
+    "columns": 170
+   },
+   "seconds": 5.0
+  },
+  "S2xS3": {
+   "H_run0": {
+    "prime": 67108859,
+    "seed": 11,
+    "fields": 402,
+    "columns": 405,
+    "rank": 135
+   },
+   "H_single_generator_l=1": {
+    "prime": 67108859,
+    "fields": 402,
+    "columns": 405,
+    "rank": 45
+   },
+   "H_run1": {
+    "prime": 67108837,
+    "seed": 23,
+    "fields": 504,
+    "columns": 510,
+    "rank": 135
+   },
+   "seconds": 10.9
+  },
+  "S5": {
+   "H_run0": {
+    "prime": 67108859,
+    "seed": 11,
+    "fields": 900,
+    "columns": 900,
+    "rank": 729
+   },
+   "H_single_generator_l=1": {
+    "prime": 67108859,
+    "fields": 898,
+    "columns": 900,
+    "rank": 729
+   },
+   "H_run1": {
+    "prime": 67108837,
+    "seed": 23,
+    "fields": 1122,
+    "columns": 1125,
+    "rank": 729
+   },
+   "seconds": 66.1
+  },
+  "S3xS3": {
+   "H_run0": {
+    "prime": 67108859,
+    "seed": 11,
+    "fields": 1348,
+    "columns": 1365,
+    "rank": 540
+   },
+   "H_single_generator_l=1": {
+    "prime": 67108859,
+    "fields": 1346,
+    "columns": 1365,
+    "rank": 270
+   },
+   "H_run1": {
+    "prime": 67108837,
+    "seed": 23,
+    "fields": 1684,
+    "columns": 1701,
+    "rank": 540
+   },
+   "seconds": 155.4
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "instrument_sha256": "acce4c8bc0604b46443a3ed9dba5909addf42353bb308b9f77ecc73ee8e42894",
+ "resume_tested": "n/a - no checkpoint path",
+ "CL1_sphere_levels": [
+  {
+   "n": 4,
+   "k": 2,
+   "eig_over_Lambda": "16/3",
+   "engine": 35,
+   "closed": 35,
+   "pieces": [
+    "(2,2)"
+   ]
+  },
+  {
+   "n": 4,
+   "k": 3,
+   "eig_over_Lambda": "8",
+   "engine": 105,
+   "closed": 105,
+   "pieces": [
+    "(3,2)"
+   ]
+  },
+  {
+   "n": 4,
+   "k": 4,
+   "eig_over_Lambda": "34/3",
+   "engine": 220,
+   "closed": 220,
+   "pieces": [
+    "(4,2)"
+   ]
+  },
+  {
+   "n": 4,
+   "k": 5,
+   "eig_over_Lambda": "46/3",
+   "engine": 390,
+   "closed": 390,
+   "pieces": [
+    "(5,2)"
+   ]
+  },
+  {
+   "n": 5,
+   "k": 2,
+   "eig_over_Lambda": "5",
+   "engine": 84,
+   "closed": 84,
+   "pieces": [
+    "(2,2,0)"
+   ]
+  },
+  {
+   "n": 5,
+   "k": 3,
+   "eig_over_Lambda": "29/4",
+   "engine": 300,
+   "closed": 300,
+   "pieces": [
+    "(3,2,0)"
+   ]
+  },
+  {
+   "n": 5,
+   "k": 4,
+   "eig_over_Lambda": "10",
+   "engine": 729,
+   "closed": 729,
+   "pieces": [
+    "(4,2,0)"
+   ]
+  },
+  {
+   "n": 5,
+   "k": 5,
+   "eig_over_Lambda": "53/4",
+   "engine": 1470,
+   "closed": 1470,
+   "pieces": [
+    "(5,2,0)"
+   ]
+  }
+ ],
+ "CL2_toy_S3_level6": {
+  "engine": 10,
+  "expected": 10,
+  "pieces": [
+   {
+    "irrep": "(2,-2)",
+    "dim": 5,
+    "m_TT": 1,
+    "m_Sym2": 1,
+    "m_p": 0,
+    "m_1": 0
+   },
+   {
+    "irrep": "(2,2)",
+    "dim": 5,
+    "m_TT": 1,
+    "m_Sym2": 1,
+    "m_p": 0,
+    "m_1": 0
+   }
+  ]
+ },
+ "CL3_S2_no_TT": {
+  "engine_total": 0,
+  "expected": 0
+ },
+ "controls_all": true
+}

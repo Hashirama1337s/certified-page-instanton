@@ -1,0 +1,106 @@
+{
+ "instrument_sha256": "bb51764ce3ec6f5af4674c896996084a89b8f79f8c5b965c1d54153e10feaf9b",
+ "runner_sha256": "ac8da6fba12be3664e83b1f5127aff45e6d465f29dcf8293c07e2a2df5981865",
+ "expected_false": [
+  "every key starting with null_"
+ ],
+ "objects": {
+  "S4": {
+   "Lambda=1": {
+    "honest_casimir_2nLambda_all": true,
+    "bad_tuple_all_pairs_commute": false,
+    "null_casimir_2nLambda_any": false,
+    "null_casimir_2nLambda_all": false,
+    "null_div_zero_all": false
+   },
+   "Lambda=3/7": {
+    "honest_casimir_2nLambda_all": true,
+    "bad_tuple_all_pairs_commute": false,
+    "null_casimir_2nLambda_any": false,
+    "null_casimir_2nLambda_all": false,
+    "null_div_zero_all": false
+   }
+  },
+  "S5": {
+   "Lambda=1": {
+    "honest_casimir_2nLambda_all": true,
+    "bad_tuple_all_pairs_commute": false,
+    "null_casimir_2nLambda_any": false,
+    "null_casimir_2nLambda_all": false,
+    "null_div_zero_all": false
+   },
+   "Lambda=3/7": {
+    "honest_casimir_2nLambda_all": true,
+    "bad_tuple_all_pairs_commute": false,
+    "null_casimir_2nLambda_any": false,
+    "null_casimir_2nLambda_all": false,
+    "null_div_zero_all": false
+   }
+  },
+  "CP2": {
+   "Lambda=1": {
+    "honest_casimir_2nLambda_all": true,
+    "bad_tuple_all_pairs_commute": false,
+    "null_casimir_2nLambda_any": false,
+    "null_casimir_2nLambda_all": false,
+    "null_div_zero_all": false
+   },
+   "Lambda=3/7": {
+    "honest_casimir_2nLambda_all": true,
+    "bad_tuple_all_pairs_commute": false,
+    "null_casimir_2nLambda_any": false,
+    "null_casimir_2nLambda_all": false,
+    "null_div_zero_all": false
+   }
+  },
+  "S2xS2": {
+   "Lambda=1": {
+    "honest_casimir_2nLambda_all": true,
+    "bad_tuple_all_pairs_commute": false,
+    "null_casimir_2nLambda_any": true,
+    "null_casimir_2nLambda_all": false,
+    "null_div_zero_all": false
+   },
+   "Lambda=3/7": {
+    "honest_casimir_2nLambda_all": true,
+    "bad_tuple_all_pairs_commute": false,
+    "null_casimir_2nLambda_any": true,
+    "null_casimir_2nLambda_all": false,
+    "null_div_zero_all": false
+   }
+  },
+  "S2xS3": {
+   "Lambda=1": {
+    "honest_casimir_2nLambda_all": true,
+    "bad_tuple_all_pairs_commute": false,
+    "null_casimir_2nLambda_any": false,
+    "null_casimir_2nLambda_all": false,
+    "null_div_zero_all": false
+   },
+   "Lambda=3/7": {
+    "honest_casimir_2nLambda_all": true,
+    "bad_tuple_all_pairs_commute": false,
+    "null_casimir_2nLambda_any": false,
+    "null_casimir_2nLambda_all": false,
+    "null_div_zero_all": false
+   }
+  },
+  "S3xS3": {
+   "Lambda=1": {
+    "honest_casimir_2nLambda_all": true,
+    "bad_tuple_all_pairs_commute": false,
+    "null_casimir_2nLambda_any": false,
+    "null_casimir_2nLambda_all": false,
+    "null_div_zero_all": false
+   },
+   "Lambda=3/7": {
+    "honest_casimir_2nLambda_all": true,
+    "bad_tuple_all_pairs_commute": false,
+    "null_casimir_2nLambda_any": false,
+    "null_casimir_2nLambda_all": false,
+    "null_div_zero_all": false
+   }
+  }
+ },
+ "N1b": "HOLD"
+}

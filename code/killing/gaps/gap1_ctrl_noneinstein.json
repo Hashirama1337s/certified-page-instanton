@@ -1,0 +1,126 @@
+{
+ "metric": "ctrl_noneinstein",
+ "jet_order_N": 3,
+ "points": [
+  {
+   "p": [
+    "2",
+    "atan(4/3)",
+    "atan(3/4)",
+    "atan(5/12)"
+   ],
+   "einstein_res": "913/3750",
+   "Lambda": "-1/900",
+   "sign_det": 1,
+   "W_norm": "2809/9000",
+   "W1_trace_of_W": "913/3750",
+   "W2_starG_minus_eps": "0",
+   "W4_pair_sym_starW": "11/75",
+   "W4_pair_sym_starR": "11/75",
+   "W3_doubledual_minus_sigmaW": "451/1500",
+   "pairs": {
+    "xi,Z1": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "11/25",
+     "alpha_norm": "32/25",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "22/225",
+     "Z_zeta_norm": "11/225",
+     "CTRL_wrong_coeff_half_norm": "11/25",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "121/1125"
+    },
+    "Z1,Z2": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "2/25",
+     "alpha_norm": "142/75",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "22/75",
+     "Z_zeta_norm": "11/75",
+     "CTRL_wrong_coeff_half_norm": "16/75",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "77/375"
+    }
+   }
+  },
+  {
+   "p": [
+    "1/2",
+    "atan(12/5)",
+    "-atan(4/3)",
+    "atan(8/15)"
+   ],
+   "einstein_res": "218624/91125",
+   "Lambda": "-256/2025",
+   "sign_det": 1,
+   "W_norm": "547/2106",
+   "W1_trace_of_W": "218624/91125",
+   "W2_starG_minus_eps": "0",
+   "W4_pair_sym_starW": "833/1755",
+   "W4_pair_sym_starR": "833/1755",
+   "W3_doubledual_minus_sigmaW": "672/845",
+   "pairs": {
+    "xi,Z1": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "86/325",
+     "alpha_norm": "72/65",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "112/585",
+     "Z_zeta_norm": "56/585",
+     "CTRL_wrong_coeff_half_norm": "1334/2925",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "784/2925"
+    },
+    "Z1,Z2": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "18/65",
+     "alpha_norm": "10/13",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "56/65",
+     "Z_zeta_norm": "28/65",
+     "CTRL_wrong_coeff_half_norm": "38/65",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "308/585"
+    }
+   }
+  }
+ ],
+ "verdict": "PASS (control: Einstein-dependent identities FAIL as required, the rest hold)",
+ "secs": 7.1
+}

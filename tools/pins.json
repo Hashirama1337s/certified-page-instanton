@@ -1,0 +1,1629 @@
+{
+ "note": "sha256 of the lab file each shipped copy was made from. For a path-patched file (PATCHES.md) the pin is the sha256 of the restored original. tools/check_pins.py verifies every pin.",
+ "pins": [
+  {
+   "path": "code/lowcells/cellop.py",
+   "sha256": "f1456e7f848a1c5f1e81a9ece204626e968b68e703d8c6eb74ad0ec561ff690b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/sym.py",
+   "sha256": "699fc7995e217040c7ccb429719ecad41e4da3399466f5b874038b9adc9d52c2",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/sym.pkl",
+   "sha256": "02f87bbeffe4345101b92ad6378728f63104f6b043573c79c6e24386b6553431",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/nuball.py",
+   "sha256": "b10d159fd4184fb88d8b2a4c8cb0982365bae00064ab90a2b0717489f02b4590",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/geom.py",
+   "sha256": "0189aa80a72b8c312acc930a4282ac0ede953b7582329b2a2955b2d5cf7f7ecf",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/spec.py",
+   "sha256": "8ed83c2913c6872501d65b1a6be3c4e1373585ee9a5a7b573294a42756fa86db",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/halfdata.py",
+   "sha256": "dfc7972294bb6ea6171f566eff0fa19242c22719adf029bfa54f72088d828bc1",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/cert_core.py",
+   "sha256": "cbd0e926d4ba2c0a33e87772c65573b6f22809364e7ff220dc15a03bbe2bdb13",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/cert_run.py",
+   "sha256": "88ad001642a7ce187918a31347bf0ce3f53a3d13b7d155019fcf0bc219b74d63",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/cert_exact.py",
+   "sha256": "06c63c21402e33ac6dd327afc858b3173108be3ca36234e194501b84f2ba15ad",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/rr.py",
+   "sha256": "2494aee244e45b47a4002e214ceda62a69215c97c7753e2b76042b6e976a095c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/rr_exact.py",
+   "sha256": "3d34c8d950dfd36e61046a5674805e534cac456b2bf99832970ad0d06f4cf2d0",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/rq_x.py",
+   "sha256": "6756e67867c1fbdc38f4146975c6a288f611d3c7579b1eff2659f7613bd6bd92",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/fl.py",
+   "sha256": "a7685fbe6b7c5ab69464153ff7c4b020868ede4bc2f3f88e8186fc424d281467",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/ric.py",
+   "sha256": "667803e6ff3ba4b42426f63455c3a7301c90a554529edfd810a4e16df8feea5b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/build.py",
+   "sha256": "1a287d57a09cf30e7be1eaa32635bdc77df71d213576a4cbea2d0f1ec5a9cea2",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/make_L.py",
+   "sha256": "2d8d8ee25defecd4c4f8a55cb671087886f8cd7fac800e01bd7426c161280940",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/chk_ghat.py",
+   "sha256": "b060bdf71100f53299602df986541b924e9590289da9c78cacb81697389f7919",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/chk_mdm.py",
+   "sha256": "5dedadaa6dde7206d5e127a3260873278f0512e3e83a0b78206966da77ff2d33",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/s2s2.py",
+   "sha256": "1971fc1a1eb7d088aea791d8ca1795db39d0cadf45dfa3d88a138c430e958056",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/s2_run.py",
+   "sha256": "57657a932bda9fdf8ba00acf863853c1ff43a201d14c0b15ad12ff19aa2f3d3c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/s2_clean.py",
+   "sha256": "24d72e5b250728f837a203a2dda88dfa0bc9fe413d7400fea612c3046b34f8f2",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/s2s2_sym.pkl",
+   "sha256": "4f287ae3f731d084292ce8bf8804344f3ac0fc790bcdf8a63b88068ec7511549",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/s2s2_sym_clean.pkl",
+   "sha256": "e01911ad07dcd5208fbc1fbbc3874f6e2f022f31b6161c1951580321dd64a290",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/s2_result.json",
+   "sha256": "4778bd25b51189eba8356b8e5c0f1f304b234fe647d71dd3b3442fb30d73e2c7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/assumptions.json",
+   "sha256": "94c458ad6097e8e519a1362595e78238b1d426c5b3fddf3fe8b2d479bb2429f0",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/rr_00.json",
+   "sha256": "f00367b0ac6f9db3e01f47c980a9c44e3760e4207a45eaf2a9d7b8f887998da7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/run_all_exact.sh",
+   "sha256": "17c6e00badc0c0b04f67f5f66d13d2372a7af06698d3748c502e997d1346ffd7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/SHA256SUMS.txt",
+   "sha256": "973ba1297859a8a089b0c38a052909167f46e8518bc889f1a03542797e6eb76d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/SHA256SUMS-v11.txt",
+   "sha256": "5b3f98ddbb5dcd0ae40805f082d4df89959051edc53fa8a50501a2fd7ce0b05c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/S_0.5_-0.5_0.3.pkl",
+   "sha256": "d0d8dd3258806c90679870d3352f6bedfbfed4efc66c0bf77223eb8792f7fdfb",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/S_0.5_0.5_0.3.pkl",
+   "sha256": "0581efac76fd54d788807d56e748706705233830605f753d92c937630de0360f",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/S_0_0_-0.35.pkl",
+   "sha256": "66f53f3b4a93aa8b65a6c05d824aef3e2697d9c2930e94094966c9f0a4fdfead",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/S_0_0_-1.65.pkl",
+   "sha256": "b88855a8f50d92f558e8c24cc43db930af4486e511e3aef55bc5c0756bfd2822",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/S_0_0_0.pkl",
+   "sha256": "c47690f73b570c11bfd09689277e65682e8534014c1afbb8e9dcd7670f51bbb6",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/lowcells/S_1_0_0.1.pkl",
+   "sha256": "651aa973cb7b91758463ae4bf324641d1d6560ab75809e03620dfbcfe8c1cfce",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_0.5_-0.5_0.3_exact_3_10_cert.json",
+   "sha256": "aa839df83e4f3642da4be83af57b72db0f159c55f46aa1ce858e839c79c54880",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_0.5_-0.5_0.3_exact_3_10_cert.log",
+   "sha256": "7ced03791bcf62012282ab12663c743c9d95910e32b64befdc575fa4d6100f5c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_0.5_0.5_0.3_exact_1_2_cert.json",
+   "sha256": "d65f80854ffd43bba7014fee489d1e4f5d970fdbe7bc85999473190e99f471a9",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_0.5_0.5_0.3_exact_1_2_cert.log",
+   "sha256": "fdd2065de65e5f8ca9dc186fe6403df2e55f0f8f08eaa22a865afb78b9793da7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_0.5_0.5_0.3_exact_3_10_cert.json",
+   "sha256": "a7cf158f36e3aaaab6741214efc303184f16006cf78fa3e7daa4d9b4c9081e54",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_0.5_0.5_0.3_exact_3_10_cert.log",
+   "sha256": "a8f16ddb06d1d7cf433ad5cdbcb2730329e1f16d4b960bf8b6bb682d457cddf4",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_0_0_-0.35_exact_-7_20_cert.json",
+   "sha256": "3e549e2876dffd6a8bc6ec7feafa57f6d3064d7e66b4caddc623899bd08302a1",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_0_0_-0.35_exact_-7_20_cert.log",
+   "sha256": "b397f81430f0d35a7f223f4839d5f6aa7c5c2d009f26c600c0ccf808f33b20b9",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_0_0_-1.65_exact_-33_20_cert.json",
+   "sha256": "5f717ecdb7b073615b07b7de77bde21698752985db19cd50cc92600caf50e9db",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_0_0_-1.65_exact_-33_20_cert.log",
+   "sha256": "8cc1255b7fd7d3480c1208d2f82be02121bba1a0f35adc87f72cade6e5f267f4",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_0_0_0_exact_0_1_cert.json",
+   "sha256": "ae0b29150f84e88668135f5ff3c877530738134c22569fe748e24d981a820582",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_0_0_0_exact_0_1_cert.log",
+   "sha256": "c47e5af3f94ba37f931de7b632d9185f86fb713c2b76b68d19250d4b9ca9aa8e",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_1_0_0.1_exact_1_10_cert.json",
+   "sha256": "c7e95c020328d3add235e38782e7b97a6f8eba9e22f94f1d72f4b9cd4bf74044",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_1_0_0.1_exact_1_10_cert.log",
+   "sha256": "4d220cfd53f9d6eff2bc02bd52122123eec74c9fba6ef9972b4e4ed20df90b2b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_1_0_0.1_exact_1_4_cert.json",
+   "sha256": "cd28323ea4a29d577606b79f3fd060e55cd54fcea6323ace654819f3c59b54a9",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/S_1_0_0.1_exact_1_4_cert.log",
+   "sha256": "9be859737e8a8b94516c97bcd61bd7a5b82a22ed721d3be0bdaf2bacd49a4aad",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/rq_x.log",
+   "sha256": "566dacf69b41ddb3ff7fe3bc125e7f7192ea2c9a0a9df0f3b342635020486e2d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/rr_exact.json",
+   "sha256": "3f6ba0156419490cc2023ec5ae3eee9be1af541fb1078f42793ade4a93730e93",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/run_all_exact.log",
+   "sha256": "0662770dc33737f3399583dc976ee096bb7deec46cd914d9a791358dbc25afb7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/first-run/S_0.5_-0.5_0.3_cert.json",
+   "sha256": "d56cff6afe0bc6b59fcf1e3618d6e4bb50247e9392a3cb79295418aafb1f4ba5",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/first-run/S_0.5_-0.5_0.3_cert.log",
+   "sha256": "4df0c1cc15eec44889fac14f2815c597c8c0e3455cbe1e6572eab3d6a8aae4bb",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/first-run/S_0.5_0.5_0.3_cert.json",
+   "sha256": "6349dca1c8bd26cd215a208074995817d2b57833e54086601d5b0ac680f63204",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/first-run/S_0.5_0.5_0.3_cert.log",
+   "sha256": "28e5ad706738b788140a130c031eb0dce921a205dc0340166fcd56417c8afd6b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/first-run/S_0_0_-0.35_cert.json",
+   "sha256": "8a1b1cd3f43097b29efd4a29ac4c737194aa899be389d435d083fea7508adf53",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/first-run/S_0_0_-0.35_cert.log",
+   "sha256": "23a0c24a1eed926051844d7723802e65b52ac174d8a2d40cd8391832e746ff9d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/first-run/S_0_0_-1.65_cert.json",
+   "sha256": "7f95a6f96e2047a7fc9f9ae04b8686e51ef7fb45fb6a8ebaf1f130dc15616b77",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/first-run/S_0_0_-1.65_cert.log",
+   "sha256": "2fb0a8568c44cdd5b149fd55ad9d0b5e45b0c512f1881d76ad73aaf4956066a1",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/first-run/S_0_0_0_cert.json",
+   "sha256": "91a61b2e594c7cc9e972fa314ad6210f4d3d61e7e555a02bcec3323bbe277c7c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/first-run/S_0_0_0_cert.log",
+   "sha256": "8ada00448f42d731c37193559aee737f1bccc30e5c9de3ab889412d8efe099a3",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/first-run/S_1_0_0.1_cert.json",
+   "sha256": "17317fd231ef3472d08ff84202cbde29fa9067bca69b0b823b86c73a3858c018",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/lowcells/first-run/S_1_0_0.1_cert.log",
+   "sha256": "d4fe4067f0ec5d4fc529ce4b877d15a3209782eaae7d22ed772a6baca49c2906",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/lowcells/L.json",
+   "sha256": "af21967ea48d2ec20fc47318868c34d2a8ccb0b29f7b396aec0096e60d0bb45f",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/RESULT-L.md",
+   "sha256": "f958d2574edd4102d18ee2e2cde4eed4c5f91fe132adf99f522ff569b6f5fa11",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/REFEREE-L.md",
+   "sha256": "2f3af0178de475fe7db1e567d8ea349dd58a79df7e89c8232f3b639784532dd7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/lowcells/ind_0.5_0.5_0.3.log",
+   "sha256": "4593f87dfc246591838d1b375e41b743cd7cbc7bf4dac1ec0acd4569e30e7566",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/lowcells/ind_0_0_-1.62.log",
+   "sha256": "eb865b7dd71ed9438c274ac0fa8531b4969194cf671dea2a76789c4f63b2fcc2",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/lowcells/ind_0_0_-1.65.log",
+   "sha256": "f57cbfa7bd2eb9b267eb34a6dc53525d52050f3fdc20d65b53d90bf84bc91c19",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/lowcells/ind_10_0.1.log",
+   "sha256": "1f7e38cb6d92ae77a74fccbfcbfda9391ff6092014d419c655a38f120d7ca923",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/lowcells/ind_1_0_0.22.log",
+   "sha256": "ecddf39d56dbb9eb7b881a042b0a45da4a0fb81fa3d72299134e6a1633dfecb2",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/lowcells/ref_indep_10.py",
+   "sha256": "06c3fb9a00731002be33d09be16974fd0a7c38daa67e299712b4f9dd649e85a9",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/lowcells/ref_struct.log",
+   "sha256": "0dae935564b19594fe90eae49604ef0b545b2fbea5e3a6e0c92abb5a89318d89",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/lowcells/ref_struct.py",
+   "sha256": "01d2b087393a46ffdc1e648052f02eb58b0596a4888aeb304aed3d3747f8910b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/lowcells/ref_teeth.py",
+   "sha256": "12836c0c9b6311d5f91b8bb6dd671b9890a07acfdee890c898d4d1d7e3ea50b3",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/lowcells/ref_teeth_N2.log",
+   "sha256": "1239a1a6c4243f066d05c0d8d76132458652cab8c59544de1405a1287220678a",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-L.md",
+   "sha256": "c3d82347b92b6a0eb2338955118ed6bbfe1cdbb15fde7b1a075832323e6e9619",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/verdict_L.py",
+   "sha256": "5e1f4df35ae34508d799fe163cf38462d15d6c873f37d8fe477599223b3cfebe",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/tail/cellop.py",
+   "sha256": "f1456e7f848a1c5f1e81a9ece204626e968b68e703d8c6eb74ad0ec561ff690b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/tail/sym.py",
+   "sha256": "699fc7995e217040c7ccb429719ecad41e4da3399466f5b874038b9adc9d52c2",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/tail/sym.pkl",
+   "sha256": "02f87bbeffe4345101b92ad6378728f63104f6b043573c79c6e24386b6553431",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/tail/nuball.py",
+   "sha256": "b10d159fd4184fb88d8b2a4c8cb0982365bae00064ab90a2b0717489f02b4590",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/tail/geom.py",
+   "sha256": "0189aa80a72b8c312acc930a4282ac0ede953b7582329b2a2955b2d5cf7f7ecf",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/tail/spec.py",
+   "sha256": "8ed83c2913c6872501d65b1a6be3c4e1373585ee9a5a7b573294a42756fa86db",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/tail/check1.py",
+   "sha256": "80660865d292e9ad68cc44c40a4ff33cffe60df9a2ec60bdb777f238932b983a",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/tail/tailconst.py",
+   "sha256": "2c62b0f23076b3008bc3f01cabc688040e7c2ca75d222846e35701b846971e83",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/tail/make_T.py",
+   "sha256": "4ed4805ff428aeccbf35071043d01e36e1d4119b32fcc9c615128f62079d10d2",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/tail/explore.py",
+   "sha256": "4a3a40e4294f4cca0a1d56210cf30272f3c25a9e64927e59917d567ce144d03b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/tail/SHA256SUMS.txt",
+   "sha256": "c2f25f0bd67f93a6aa4f3af10d0e35c760acedcfe5464ea9d34a93509d2fb944",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/tail/cert.log",
+   "sha256": "55aa5885011016c01e67d442541faca95aafffc1b840138ff70e64fb3a42d3f4",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/tail/cert_out.json",
+   "sha256": "27c40f223c2568b60b70a4d5494b863e61f9ade209644b8413420ca47943d293",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/tail/cert_run.out",
+   "sha256": "4570074804a0c2be890c0dc282eac4f1e991a5e62e9802ce3e1a045cafb3267c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/tail/cert_probe_j0.5.log",
+   "sha256": "ea279571e2df45048505d425ab2c3c1442477bd1a342f9e64ada39c0521a119d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/tail/cert_out_probe_j0.5.json",
+   "sha256": "aa1cb034278329f4861e287f75fb11274ba79ce838f0713a6114b7d47d688485",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/tail/verdict_run.log",
+   "sha256": "80a5e942b440685b78cfd36e2c801e56dc25b3e8065ff3ee4ad47b99ec4bb8f5",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/tail/T.json",
+   "sha256": "10057bf8fef812407d76270001e0ac6c75dfa3004849d6f635849eec7162e728",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/RESULT-T.md",
+   "sha256": "9d60a08d7a09b8851c720059fde68dfb093727ae245a92697e1f3347dd542411",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/REFEREE-T.md",
+   "sha256": "82d06c15238d9fd5bc079e4d527c06331faab9681798ffb050fd5420b656bd6c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/tail/ref_indep.py",
+   "sha256": "c60d6b1872447b39cea8f5c14eb47dcd628f8ff091cb29b5b0fd978a562f08f7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/tail/ref_tail_sound.log",
+   "sha256": "1070c921477d5519ef857a6af624af5bdb3b10146b0ba574bd887fbf5cbd4532",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/tail/ref_tail_sound.py",
+   "sha256": "c40a85c0667f315440d448cb25bc93a366ae7df108433565cc605da67698efd6",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-T.md",
+   "sha256": "77ee1952a231684c693a54a59813092ce0e72a181c105dae8f9d6d68d5ed332b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/verdict_T.py",
+   "sha256": "1b59b6a0ae01375a669faab5f7e58abc7e971a5c778d483920981214041cdbb1",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cellbuild.py",
+   "sha256": "beb64528642eae87f7eead920eec05271b813f5c36c91c3f3e6810e6d438b08c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cellbuild_slow.py",
+   "sha256": "9e23edcb92b5239b4357a32faadd034af0f53306f6bc2cc77776d98eb566aaf1",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cellsym.py",
+   "sha256": "b6b00626437a0614d8bc8b7ed739293502bdd39d0715a90909217aa409421ba5",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/check_geom.py",
+   "sha256": "1c48ebe83891b10ed29fda5d8efb222363be3e6bb8188e46612c6ecb15fa812e",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cmpfast.py",
+   "sha256": "c08ec91af52f81d2d152e1bebf7ea5dd890770a861d59edc20e9c1979ac251f5",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/evalr.py",
+   "sha256": "bfaee1f6e2664f7acd1a2d9bb25141f51576a9ceb592b191ffb37db7c4434041",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/explore.py",
+   "sha256": "eab4cf7cd6451482d0fd4cc08a74bd76cc4af0f907787cb2b78a6e0654617dd7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/galf.py",
+   "sha256": "1c57a66fcd6c574d0dca60704a01c767a6e77cb2fb296cd805e004517dadb516",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/metrics.py",
+   "sha256": "70a9f2eb86dd54506bce3e676802bc7f66be71a7c847e80090598a412bf65d34",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/nu.py",
+   "sha256": "675b7ebce4ae3a8ba96f5453784b91f1dfe23225ac2d6aea6928efe3ccdb7815",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/patch_s2s2.py",
+   "sha256": "72a3c98150404e7dd2fc23d3253071525bec5e691eaecc7bb689d64e852247dd",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/patch_s2s2b.py",
+   "sha256": "b66013c20aadf84113b886667d1b9f1116c237f7da0acad9c76cd2f30af5998d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/patch_s2s2c.py",
+   "sha256": "25cbec330c0edfd8c0e7eda05cc3d9ceff8cb12f481c147be9ff30d397cf31df",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/prec2.py",
+   "sha256": "316eadd181d8e04b552afed4f12929067df408f52d447d4fbbbb724f128acd54",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/prep.py",
+   "sha256": "57e1875d6ff1939de40ed2b1acfd3e44485ded91d1266bd234dec60a803e192d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/prep2.py",
+   "sha256": "39301aef7c6ef2a6091ff895bc92fec383d32ff56bdeea0c21460305a66d84cd",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/prep_s2s2.py",
+   "sha256": "dcedb46bf0a3b873ed12954856ce4ab4d94adad168be0fe5d6be5cbeaa6c3645",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/radial.py",
+   "sha256": "c794370423b99da5a44d41b0784765d4f14f2149629b1b52ed36b0f30be7ec06",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/ratfun.py",
+   "sha256": "c5788b3dc3b16c28307199fc5c1899bfdd757b13ba0b6de7f046a3cd6ac54348",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/ric2.py",
+   "sha256": "e4adf6e44444fa50eb3019a3c9d4b42dfc3b40c577ac65ad98ecc670584e681b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/ric2_pre_s2s2.py",
+   "sha256": "179f7ab150128fcca0df23bc10ef913d8b93c903511a680b1c64d4272ef3db3a",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/ric3_pre_s2s2.py",
+   "sha256": "0d457f3cc2fa3319536969b3425e584027ef919703bc5dc7f85db61a16f6e22e",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/riccati.py",
+   "sha256": "4e26d2af7d16de3df55db838de751440663e0ea2c056bc9b172c4082e16aa6e8",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/riccati_pre_s2s2.py",
+   "sha256": "1f99dffd63e540a19152cfbe54e98622c5cdca53fad93af4d7d46fe7ed4d5c9d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/riccati_verify.py",
+   "sha256": "c1756594d45eb724a6e164d3af21108554b309e60078af76f79bd4a15d023cfd",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/s2s2_run.py",
+   "sha256": "94cebdb100762f93b361806c083aa8e977146f6eefdf4e0eed26a1a39c07c5d2",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/sweep.py",
+   "sha256": "98e2c1a5c74932cab360cf01912a7d7b0d445896a76b504ee3062f1c0b6bfc93",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/sweep2.py",
+   "sha256": "41a008726f12d9f66f03d5768886213eb1f8972d901b3a13301035fee7a9df1f",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/batch1.sh",
+   "sha256": "247394d4b1412bf4ffd8d928d7d844c8212c1826357d793fb31571381982ce70",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/batchA.sh",
+   "sha256": "aa7274c8b7f32b5d4bae03df64d0fde9d2beab09e92c97859cf2c2086b952f6f",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/batchB.sh",
+   "sha256": "a8100b039dbf53e1330e20e22a67185ebc265e60fca73053a934d8fa5a5b7b66",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/batchC.sh",
+   "sha256": "a576a5d25a7d21df12a04e1c088b7497b1b97e31d6f3c3af1017a0d09fdec9fa",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/ctl_ric.sh",
+   "sha256": "c7154da8371949c1f87c11e56953befb9d23698960117ab86bac723ff8499d8a",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/prepall.sh",
+   "sha256": "18a010484426188996c53616c59f47548b79f224b08a2198adf086eee01950d0",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/runcells.sh",
+   "sha256": "27b528c5187ab38e78d9cf5394f65d05c149350785149acb46e771f22ac44ae1",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/prep_tri2_S2S2.pkl",
+   "sha256": "c1f6cf011584ea4c0dd94c8344db86122ce69f097eace0dda1729b04c368140d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/prep_tri_j0_qNone_m0_S2S2.pkl",
+   "sha256": "35fa1c019e5d5aa6a27ccb339a8ddfdc484f7544793cd7b5f0519cc23608caa8",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/prep_u1_j0_q0_m0_Page.pkl",
+   "sha256": "33fd60433b83f3ecc729fe3b4311876d962dbc3af2a9f6709873d75677bac5d5",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/prep_u1_j0_q0_m0_s_Page.pkl",
+   "sha256": "93543a34ca45e6409066ce7b0483582de4217714b65faa9d592aa13d72b38876",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/prep_u1_j1_2_q1_2_m1_2_Page.pkl",
+   "sha256": "c19944e3bf57202d568541e29ccf4d9a8dcea9de7c161bea59a13340e3dfda10",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/prep_u1_j1_2_q1_2_mm1_2_Page.pkl",
+   "sha256": "03dcdc2403ecb0b3989fedf02ee1267255842290613a2b1afc7d4d2eb95572fb",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/prep_u1_j1_2_qm1_2_m1_2_Page.pkl",
+   "sha256": "42b4edea99253147b051c9ff1364d31cb89113c401fce465cf270ecb4a444e6e",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/prep_u1_j1_q0_m0_Page.pkl",
+   "sha256": "e37c1efd1f19109c34e9f451a93812469de67ad1f5cc41acc3a12941dd50bd47",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/prep_u1_j1_q0_m1_Page.pkl",
+   "sha256": "3a46fea699bde0e5c4220de7963d9402e9f96854a0f9dfcbe59e4742c553127b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/riem_tri.pkl",
+   "sha256": "0d2be9d4452f7fdc0a4c32eb6d05cfd196b322048f78d17fd287ab35d66095b3",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/riem_u1.pkl",
+   "sha256": "a6c543b1ff41b83a0f54b2c0b2739a2d9d455793f0001ee18fb82dcfba007d17",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/tri2_j0_qNone_m0.pkl",
+   "sha256": "71ff1298af69b4426a8398760c24ce2cffdeb4fa9cba19e1b084c8afeb62cea5",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/tri_j0_qNone_m0.pkl",
+   "sha256": "ae5304e643dab38ad4d619f51f43cf0c3efdd9edc1899dbd43bd5586b7db83f3",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/u1_j0_q0_m0.pkl",
+   "sha256": "cd711c4de764f5af1f2f806250f33ad04a0f478501944d0b96d2a6101fe5bc01",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/u1_j0_q0_m0_s.pkl",
+   "sha256": "194b9c1c166f61f032eb9eb2c9a293885743991b8b6f77ae1357349231db54e8",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/u1_j1_2_q1_2_m1_2.pkl",
+   "sha256": "792076aa6cdda1671ee0cc9098ed2c06da4923ffd5ff2147b4c198f02753c3d0",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/u1_j1_2_q1_2_mm1_2.pkl",
+   "sha256": "873f3ffe02dd27ed27a4b8f211a4f8bc41b2dc16f86fda016602721d585a2185",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/u1_j1_2_qm1_2_m1_2.pkl",
+   "sha256": "501f9f281f3b58269b4e9fd93e21f026f389ba94214ea922f234c09fdb24481c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/u1_j1_q0_m0.pkl",
+   "sha256": "9d9ab40eeeb27b712ce20eeea8af3763c6904dde28970241100f94bf3f32bab6",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/blind/cells/u1_j1_q0_m1.pkl",
+   "sha256": "791b6cf8db74cf57f0a8035da2e9a8e2b2b8b11e9d4052ab161d08fb4de59218",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_batch1_SUPERSEDED_oldbasis.txt",
+   "sha256": "d9d21e0e4bca42e42d186613f394587ec0b869486fb081e46413db56540ff786",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_batchA_SUPERSEDED_slow.txt",
+   "sha256": "266a0388d6b2f5bf9f81d99e0ed630590863b8e41eb2f5ea0beae3dd2aa59e25",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_batchB_SUPERSEDED_slow.txt",
+   "sha256": "ff1ac6fee2b574ec26d819bc57653cbe2e103c151103ce60f602ac55bea9f006",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_batchC.txt",
+   "sha256": "3d92672f098913a84a738a65cebc99e5d9dbd04b4d6d120e7a39ecf579034bac",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_build_00.txt",
+   "sha256": "a86e6b5eae66e713be1988fbb8408bbdd74b4cd03706794d2cdcce0731895829",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_build_tri.txt",
+   "sha256": "392feb336fbd048d5c98fb24121e72430b18126e362e08db2ea1ef31e8c2f562",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_check_geom.txt",
+   "sha256": "1aa32b4235c0d9e4fe8a510c502e98e34a607fb291806653147608a54dba40f0",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_check_geom2.txt",
+   "sha256": "cab5f700cc80dfc525b776c5609031b550702b61b1b3e56420ca59ba4dcf8d00",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_ctl_ric.txt",
+   "sha256": "0acef6610c706aa6e4bc107f349c288be1c60b1c56d21c35273fb8ae0d7d06e2",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_prec2.txt",
+   "sha256": "c78e04256c832e124e980091de82ce40a992d0dee97c7cb9c8824fa49cfd9f76",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_prep_00_SUPERSEDED_slow.txt",
+   "sha256": "17b346dcc0a53d6bdda1dae9e92edc6cf345a3aa635cc78efbf7282931f80056",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_prepall.txt",
+   "sha256": "ebc48a318e51219f3590205f1027a1e4ea4c9e98e34183ed2587bcbe6e2c37db",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_ric2_00_SUPERSEDED_lipschitz.txt",
+   "sha256": "b93bac347079b47c58d5e8d19faaedbd84f613891b7fa4184f2d474ae5704d5a",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_ric3_00.txt",
+   "sha256": "2000192859d8ba0e499fe9b73464b808ccd2b96551104015486dc0ed50948cd7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_ric_00.txt",
+   "sha256": "cc47ecdb06d6a04a38bcd0458041dcc1e90f9525524d4198b57c22ebd049615e",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_runcells.txt",
+   "sha256": "c20993bdf12a153a426c3c362f155f93ed7854843ba48b46f98addf0a64359ab",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_runcells_prepatch.txt",
+   "sha256": "b72e69f2b07d989ad35cb99a6bb01a63c079c57d587e09227b046975d56b918d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "certificates/blind/log_s2s2_cert.txt",
+   "sha256": "b44f495bf59595da708ffe0b7c24f84e6c7b8bd97ec02ce5b40fdb223eac7ba2",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/blind/lab-run/BL.json",
+   "sha256": "d9adaeca5e5be00ccb8c34eafdb10c7674c79eaf1d5d95edf6541f8452d459df",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/blind/lab-run/cell_c00_scalar.json",
+   "sha256": "634c7b1a7458f62ed3853e98b76becfe4097a5f1daec6f500a9e4e61875d041d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/blind/lab-run/cell_c00_tracefree.json",
+   "sha256": "c4e1662f275c5ca4ce66d3a751402899534264cc61c5210392d1bcda2f688839",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/blind/lab-run/cell_c_10.json",
+   "sha256": "1031c742582c15af7a61ea2a4edf30146209a0b658411a45a3347c933c240200",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/blind/lab-run/cell_c_half_minus.json",
+   "sha256": "452aa48d2b7cc1eebf588c9e16fa9c630dde598c62f0959bfcbb665d2c76e775",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/blind/lab-run/cell_c_half_plus.json",
+   "sha256": "0bb356f643e92e97db2b34745eec80524f425efc0473eddd6287a8cb14dc4786",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/blind/lab-run/s2s2_control.json",
+   "sha256": "6a05966ad1c4d9f175f801f8c02c60bf03f7ae6b0aa54b0069f1dc7deb03e114",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/RESULT-BL.md",
+   "sha256": "549c978264b29d8e2cca3b8ae172fc3428ef11174b670adb8e8130763c2cfb5a",
+   "source": "sha256 of the lab file the copy was made from",
+   "redacted": true,
+   "note": "shipped with a short passage removed (PATCHES.md, Redacted); pin verifiable against the lab copy only"
+  },
+  {
+   "path": "referees/REFEREE-RELEASE-1.md",
+   "sha256": "293469ccf1457492fe228001bb333530a0ff9c08c66c981e71f2d607f4474491",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/allsectors/N_A.json",
+   "sha256": "c45232816ce728c84e12aa44d476f16b60deecc819966e1e143f8f7877495855",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/allsectors/N_B.json",
+   "sha256": "d3370a0d81a12bf5d0a9a23137c530169062db4e024ce582156e7de2bc489343",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-N.md",
+   "sha256": "92ca97b53155a0416775d54d6007c7f0ba02e23e0c44c043bdc3351094ea6c49",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/verdict_N.py",
+   "sha256": "d6e18e34188b38df00eb388ab641ce201efabed5c8da03127ab234cc2de68a12",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-C.md",
+   "sha256": "037c712e6cb6419ae15779bf3ea1b72f9a7a6da2c3e096f5a9eefda5f2079cdf",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-T0.md",
+   "sha256": "815f4e67ccd2e785cd6e239671de96f841f58d60fca6a3782ea9baf823b783ad",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/TARGETS-C.md",
+   "sha256": "7b5fc60a6c8bcdaa5c2c203d1a87efec49acaa8122b60970b53543918fe1740c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/AMENDMENT-C-format1.md",
+   "sha256": "b729cafe0c430d4720ccfbdad7a82e9cd5e012da0485cc3b70797be345e56d0c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/AMENDMENT-C-format2.md",
+   "sha256": "af288948dcc309ef8871e95f3c37c80d0c030493e498de32bdf335b1a475dc14",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/verdict_C.py",
+   "sha256": "44e0838eb3cbffd4ab58b416951203c55255b742644d4104a3193d0887c5b1f2",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/verdict_T0.py",
+   "sha256": "85dad1f15d1785f6a42543d1ddc899567d69d683d05207d19b6fc7e2c45a40ce",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-Y.md",
+   "sha256": "84d79fcbfa895d0adfa861727b98363ce64dd8ae1765ca905c3f58167fe72582",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/verdict_Y.py",
+   "sha256": "2b91e94108ac7bda3dc0605cdc832b8cc73509119c6d98135ecf3e8ba5758331",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "proofs/PROOF-PAGE.md",
+   "sha256": "e9b41581edc95c22ec7725d47cc99b4d7f7e4af37e08b5176b6ef092c09c3503",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/REFEREE-PROOF.md",
+   "sha256": "51b39436d25a857abc78911fad179faf8fb66c1e4d751d41ec98c0452d546898",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/proof/ref_lemmaS_einstein.log",
+   "sha256": "8cde2fdefa9c15c5674d8bc8bbc9a52edc0359dbe502ec6b1b640568d91349f4",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/proof/ref_lemmaS_einstein.py",
+   "sha256": "211c0d79b2f3fc6119ab9e750a089fca9da2cb8ad2b099f5302d5776acacae0c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/proof/teeth_restart.log",
+   "sha256": "c03494bb71036d12948aff28ba362c7baa970e0ec80a5e399fba039a59b7f2c5",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-M.md",
+   "sha256": "6457c5ddd18c7f841cbcd467f0829f7b1c363f40568cf84911110dc6e8243bee",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/RESULT-M.md",
+   "sha256": "856883aea77e5dffc0002aafa3f4d25f59b789e5db745023871399246e6e4041",
+   "source": "sha256 of the lab file the copy was made from",
+   "redacted": true,
+   "note": "shipped with a short passage removed (PATCHES.md, Redacted); pin verifiable against the lab copy only"
+  },
+  {
+   "path": "referees/REFEREE-M.md",
+   "sha256": "d79d8a4f7cb2668559a028e99ff4a9087ae97e53ed4419f2cd6f913395314217",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/LEAD-NOTES-M.md",
+   "sha256": "050387e83ca2482177aa66b5e4ab5219d75d33a95d038ea11ded5b8f541a2bde",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/master/geom.py",
+   "sha256": "e8f2d8ae4b9d574937b8696470b5122cc8a6d8a31e05febcf09a02eeca058708",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/master/generic_M.py",
+   "sha256": "add9a3cb003efeb1d1821393dcc293bf5e681fd8b83ed72398c5c03b47d0d191",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/master/verify_M.py",
+   "sha256": "b1517b4372a234f79e9f98837a56d5384f8758592860effc9e48e1a533de765a",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/master/spectrum_M.py",
+   "sha256": "9e1d135f7d410bc6eb9d658ad22e6a5e3879437ff6214134a38f0397a7022211",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/master/run_M.py",
+   "sha256": "d2aab8dde5dd1912ade4c91394e0438812eb06f62d8e04637b65e1baa848c932",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/master/m4_M.py",
+   "sha256": "95aba984a3dadedd1fccd9bd177c0c77ed01b92dfb792b587b26090a42462dbf",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/master/derive_M.log",
+   "sha256": "742a6e7eb09235d7065908848dd454ed502258e744bafa19de741fa5a3f775cc",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/master/generic_M.log",
+   "sha256": "d062b2fb067466e46b3233bd4e27b9bf116c8be2bcae4908effba2a9b8e726c3",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/master/m4_M.log",
+   "sha256": "7c1987ab1cb42af67e11eb02991f0230bfe83e1ba8ee19f8e46ac5f4400bf879",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/master/run_M.log",
+   "sha256": "e6ae2865d76aa16df7bdfafa6eb31ce60be12b1f438acc0560a955be2f45a829",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/master/verify_M.log",
+   "sha256": "98a036d3a043ebebf85405696b7d3a623bcbebb34783d0994187460ad85dc4db",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/master/run_M.json",
+   "sha256": "cc25ea41e24e4953e0c6d837b75cbdef89785b4ef725873d9fd78c3c9d4b6623",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/master/check_R.py",
+   "sha256": "37e87f23443490e5d21c56af57274e83bbc17038fa6d7fa2eb4ccd031b00f9d7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/master/derive_R.py",
+   "sha256": "b19f93e29f596b4d85b8b61fb987369183efed620c9f2b61a0b6210310897acb",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/master/reduce_R.py",
+   "sha256": "b4e1b7b98db92a4c9ee6f163872d463b869c54fad11345de45bea7ab527f27ea",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/master/solver_R.py",
+   "sha256": "4bdc235d6f8a175aad571d05743a29fdfdb72c5db2ceea95f4bb65a64886d5fc",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/master/spec_R.py",
+   "sha256": "3c8200b8499feeeb2ebfd217d73f722e4c0b4a922aeb640bd585d64da56becdc",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/master/check_R.log",
+   "sha256": "8f75a8fc5ce0e87848b69f787bd97c76c5e2b13738c96577916364f289b50f2e",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/master/reduce_R.log",
+   "sha256": "1f8ffb88b756c5c14547b723984011590ddcc592fedc2a344d15664d0815f8bc",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/master/spec_R.log",
+   "sha256": "b79191ba5bc5ce3c02786c0c843422e992ca2d6205151645fda2d8338d951ab0",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/code/master/spec_R.json",
+   "sha256": "5f9170c0b115f391fa3fc20cf59b0756c3539f96f638e4db205269a0e92914d6",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-K.md",
+   "sha256": "6e345f732a44f7abdcf42ac6ead3bd48e79303d0f02fc6b500797474324354ff",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-S6.md",
+   "sha256": "4bd84d00a444122f772a79cfa59eebc496f5d21adeaae72f114bf85d058ded05",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-S7.md",
+   "sha256": "217833095f5f407293a0818f73bff049b26004d68bfad632d763d138a54c640a",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-K8.md",
+   "sha256": "abf5a04a48df64255aba256177a6c923166155825b61c17d51d49e7d34f64a61",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/AMENDMENT-K8a.md",
+   "sha256": "a3e45717a61f72e69ef09ca5f86fb60e1d1e5079054045e92b033d4f4f98e77f",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-D1.md",
+   "sha256": "b8763dbf494465906d6b6347cdc7e321ee48044b61c14a1eae1fb46b35d22dd5",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-D1b.md",
+   "sha256": "ca959f4a14638b16252bc8d72614f672aaea1fce674d77ea8e5bc20e387f00dc",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-C1.md",
+   "sha256": "4c14a86593e026e883c6b25b6644ef368d63184a388c07070f477ae8018d7edb",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-H5.md",
+   "sha256": "427eea3c5dcbff89db3ee5bffffafb4c06cd43713b696e871cc60864cd692fc3",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-P1.md",
+   "sha256": "00feed9aee5818b5f579a7d51bb368f111256a787ed823eda0820349c7ad2d38",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-P2.md",
+   "sha256": "c807594008b3fd1e23da26812544d3776907023762a76bd6fa6c5717e3666846",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-P3.md",
+   "sha256": "c39a72df9d488d675c86691e10dde4246bacdf49b523dec3d9d6a4fe33aa533b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "proofs/lab-notes/PROOF-K.md",
+   "sha256": "18f349f74c4b359a52a6b76abf94334bab39017efdb5548bafb90444d729c554",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "proofs/lab-notes/PROOF-K-FIXES.md",
+   "sha256": "b91ad735f0619818ebf30a09611beba668016f162334fba3df5d55e0a31bcabc",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "proofs/lab-notes/PROOF-H.md",
+   "sha256": "b20d7f706f419fd816e42724a4b4f7bf03b5e702528f7efb04b3cbf32712ea3d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "proofs/lab-notes/PROOF-H-FIXES.md",
+   "sha256": "37675be0157d83201c60419e02bdb7d79b219000c843bdc1c4eef4d792c6a645",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "proofs/lab-notes/PROOF-P.md",
+   "sha256": "8b1e5b743521405efb32f5e0c8cbc16e7b5b7b73c5322404adc252bb2a1bd069",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "proofs/lab-notes/PROOF-P-FIXES.md",
+   "sha256": "889bf7334ee033cf11236de662fe81b8ee790e2e8ca7bd9a423d4aaa9b650691",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/REFEREE-K1.md",
+   "sha256": "7c0709c815e7e00c13d74d6c72446df28e17bee1c28616958003ff465140cb37",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/REFEREE-K2.md",
+   "sha256": "09c1771a6080a2c2a1499db35eac4ac946359106cbe88394cccc4c181434cf0b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/REFEREE-H1.md",
+   "sha256": "01da44af6bc86a1292b3ab076c1327046e35cc3d66e0393727977b611e3f1aec",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/REFEREE-H2.md",
+   "sha256": "7c6b61ed2448e29d1ce7f686e1459d12e4f58de96db533545c2f4f8cb696b637",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/REFEREE-P1.md",
+   "sha256": "ff2c9859c22157f9126bd9a19dcab8fc1de129cc00fb712086e5388a3e887a4d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/REFEREE-P2.md",
+   "sha256": "8306298997023d0065da43203a2a7645ff6d824e46b55075e7e6c0f2a160af27",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/eng.py",
+   "sha256": "12fc6b3709c9828cd0c3d3e85fd4d5ed20d9514eb8613f6aafb6a447ccfbd9fe",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap1_check.py",
+   "sha256": "3a3bf6f1c00acc6a1d0dfc07db697b79a978545920fc54effd1dbfc18252b743",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_compare.py",
+   "sha256": "08a732afb64b6a4700b0a643328b3082f46b6203c49fa61ec21419ebcb04a9c9",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_page.py",
+   "sha256": "d7eeb8dab9388786142d8e493c370cab4f48bd53290313cc866c144ac5f04d55",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/mets.py",
+   "sha256": "b223e8395b4b880d80ddc2be907647699c5ba07190cbaa04cc6b3e6e48b46b52",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap1_biax.log",
+   "sha256": "ee8677f94afcfbdd9e062a933be8044385f7f780bf5ffdff92651b61ab984d93",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap1_cp2.log",
+   "sha256": "29bc79a6c246e9493807370833fbf4193c533cdae3a2f58ae47956c395596de9",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap1_ctrl_noneinstein.log",
+   "sha256": "7bb4546eb2b9dda84e4aacca851611375a7abace0c0898a8a6f85155cfbdf083",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap1_kds.log",
+   "sha256": "72c5b3259618e4dd35cc16a5de78304460507c9bdd8f198ce524e50ff8ad786b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap1_s2s2.log",
+   "sha256": "2eeae6e3c88552d661a6309355da9de9483c280ba1c615be41b1ee49423149f1",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_QA.log",
+   "sha256": "77629f09350ca88aff32637a249f0be474b683e94e516eb3ea7c98196bbc189e",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_QB.log",
+   "sha256": "fdfa3564d128b3e4ef02557b26ae7b7aaed03a4a94c1acae498d044b6d354ccc",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_S0.log",
+   "sha256": "a5ea2f777de90dc63719f267a703ff5450865d04946327372cd423c5f4ef6362",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_S0ctl.log",
+   "sha256": "8f5a68d7eef05ececfa005214bd748e989e6b78d0c962b1b38a5e782b34ac9a0",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_TA.log",
+   "sha256": "6420ef4f4248c9e75669b3f1745061f81a5a1f9294ab7c4867a311eac56688e3",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_TB.log",
+   "sha256": "107347e3cf757e8ccde8b5917a6931d9b393bb1d2e639a3fc21ff57004a4cd91",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_TD.log",
+   "sha256": "380bc3e525d840d1ecf8e7b8dabe93a66fbf96f11b1b8ff8957ac51f462eb740",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_compare.log",
+   "sha256": "c4fb0222a971b99f0dc981953e92fae86bc9a79646fe5a95298a00fc315f3408",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap1_biax.json",
+   "sha256": "48a275cf9bf61889c4e69ef70f151400a7d3ca4596dba3fe191a29d31b5a751d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap1_cp2.json",
+   "sha256": "5e5ecfabe187e0b922cc70421384f4fb2e43704e385bcdad536c716b2381e0ad",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap1_ctrl_noneinstein.json",
+   "sha256": "f9c25180512a873ce78b5e573b8f841dab62faf3b8e369be290222c188705d17",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap1_kds.json",
+   "sha256": "4ea81ae2e2725e81c301093379ba63bcb7ab18cb90e1cf43492f944ab3545601",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap1_s2s2.json",
+   "sha256": "494bcc8a28cda5ae73d1aacc32a474d01f4a83660ea3d54548c17028a8625454",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_compare.json",
+   "sha256": "db6b60139f07c3ec0cc47b67c13686e8b66055eb32ccc732833b08ce5178ab9e",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_QA.pkl",
+   "sha256": "4d87b23acce9ced4c0288970819916f5bbc6732be38ba413740d09cdce50320f",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_QB.pkl",
+   "sha256": "0c0e2cf09a28b83ccadeb5c21930f889f6ace30ce468f050865259d04af2a8ea",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_S0.pkl",
+   "sha256": "5891b87677fffbdbf4659b075f33433acbe5e7a1ab195982930e7337b7b4f45b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_S0ctl.pkl",
+   "sha256": "b02e29cb87503728da1522b498b8895dfdf60c925b64f4bb71ab0b2f17a999a7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_TA.pkl",
+   "sha256": "24149da161425f6ce6d2f0102dd944fbfae6a396287d89831fdc684248ca8258",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_TB.pkl",
+   "sha256": "4a16c3a9b757bb8673e7f928052dd15837be2f4fba9f1f74a1cd98cb5fe5d1f8",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/gap2_TD.pkl",
+   "sha256": "f91b85de3db7860d84a6df971ab42f7fed17e4a11980a3000ce137b71666b9df",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/SHA256SUMS.txt",
+   "sha256": "abbd5df5b9a72093fffb078233d91f1511dab860cc50b069b87933fb2f1ee8c0",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/seatP_copy/ORIGINAL_SHA256.txt",
+   "sha256": "a811417b75473b24469738f104d87b69a8d5ff1df7ee418810914fee9965dd3c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/seatP_copy/cand.py",
+   "sha256": "90606839329a2055aa95cd60de25c251f94b25c5f66238e5bdd4ae24f9d3c758",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/seatP_copy/cell.py",
+   "sha256": "5e2d6058fd96177b2c3127ec15e5705c7181f90c9c58d699f5bd0ba9429f25d7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/seatP_copy/core.py",
+   "sha256": "7c9ec38a4b8fac198b61998f0737bc695d34496781abb85fc91f5851601d066b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/seatP_copy/natsearch.py",
+   "sha256": "800554c2547b5ca0cee3dfd69dffa46ceaa45ddf5a4672a31b168e328a9196cf",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/seatP_copy/pipe.py",
+   "sha256": "153323cb124effd792a8c4e935957f9b8fb0757fe5fa25bc81708811594f962a",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/seatP_copy/verify.py",
+   "sha256": "6f5a285866b568f5a1267b2111bbc1da9eb4db021c27e53c5bb5ad2026cce681",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/closed/closed_PAGE_1_H1.pkl",
+   "sha256": "c5bec775ca5317f63891cbd0bb816b5ae3a6426f1008e812368f1e1f4d89e313",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/closed/closed_PAGE_1_P.pkl",
+   "sha256": "e6edb088e55d006089dbc7fcc2f884e4392bd056800e0d6b761068781295fbc0",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/closed/closed_PAGE_2_H2.pkl",
+   "sha256": "89a69be19d5e279d11b7815c2387b12ba507bc253492654a3ff4db3b165faebd",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/killing/gaps/closed/closed_PAGE_2_P.pkl",
+   "sha256": "31aae375f8cf95a5dd65bf98abb6579890e31f12b9bb0fa3fab8c7fd1ad25303",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-SAT.md",
+   "sha256": "eb44d32f5370ee0466758ac44e2bdbf64f9bec4765316a3324e56ca525b34f71",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-SAT-amend1.md",
+   "sha256": "864619cf4171192d5c1da06d4b94c1dee2686624b94d8b1fc2dc0dce98476df5",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/verdict_sat.py",
+   "sha256": "d464eda6ff4dcf797a371cdf07b3caabe7fd3fb803ee5f924ad50febc45dd86b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/SEALS-SAT.txt",
+   "sha256": "7118c0dbde9176105e9041ed943f9c2e923b339e4784a45714ef9c435fb2c16d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/saturation/level_dim.py",
+   "sha256": "acce4c8bc0604b46443a3ed9dba5909addf42353bb308b9f77ecc73ee8e42894",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/saturation/span_rank.py",
+   "sha256": "bb51764ce3ec6f5af4674c896996084a89b8f79f8c5b965c1d54153e10feaf9b",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/saturation/null_n1b.py",
+   "sha256": "ac8da6fba12be3664e83b1f5127aff45e6d465f29dcf8293c07e2a2df5981865",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/saturation/posthoc_kahler.py",
+   "sha256": "e9f6952e46989243100efee083eb3c0f22ce2ea5e7c93ae7b3188ec71300761d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "code/saturation/posthoc_kahler2.py",
+   "sha256": "d3b927a3345c8a6a2a6e2a7d6c977b7e635380ecb19ecf0591b1b7b41527b213",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/saturation/level_result.json",
+   "sha256": "3496f2146cae8a9418cae8e8b4b869186efa5df4648c0d5ed1c1c56a55c1970c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/saturation/span_result.json",
+   "sha256": "dbb9f630f3e7a441b8c0495860480aa7cf458f67f820779ea1b6976d09859bd7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/saturation/controls_level.json",
+   "sha256": "0945361907515f2681e2561c105269d0a25b2a69816aef39e7796a0c24c2c110",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/saturation/controls_span.json",
+   "sha256": "750f8d975a0b5ef1e3d32f2cfe67b82c5bc29e2f6b1980578b904a10907a374f",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/saturation/null_n1b.json",
+   "sha256": "50137f06e60b999828ab9cb9395083e1403d22191698f6fcf7cf2a0809a20ee4",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/saturation/verdict_sat.json",
+   "sha256": "d71f60795ecbd1cd7f7a61b0ab031647a025cab7ced07d9f5d06e27c4098f5c9",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/saturation/posthoc_kahler.json",
+   "sha256": "e14eeb88d6fe1084368d5eb3eb6bea277460d3efa155cacffd6ba9f9782b2156",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "results/saturation/posthoc_kahler2.json",
+   "sha256": "d74f65ffb86107a0c9353dafd7c5d0043df91594970ab4d76c81e0a8d4a23635",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "proofs/PROOF-SAT.md",
+   "sha256": "9411923f14f40ffb7c38fcee806767f1b0cd4bc0747b77ea073b4f11e630f755",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/REFEREE-SAT-1.md",
+   "sha256": "d555450bfa42a0b1a71ca6fb18fe0345d8e30ad6c47edebb05edf557e74e8b3a",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "referees/BLIND-SAT-1.md",
+   "sha256": "7ae18acd723e15c6647af509ec0734207797dbebc11f2d041cd0bfed923460d8",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "lean/SatLevel2.lean",
+   "sha256": "acb2a603bbdccfe1705c5d1225b5d762f81901e84efa49b4d58ae4f5170633e7",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "lean/SatLevel2Teeth.lean",
+   "sha256": "acf9aa745c0f498e38dc9908522e8c81b30a0067db3a4caab10b594f572aa5f3",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "lean/PageArith.lean",
+   "sha256": "eca07ddb9f31b5bda76ef08a5749b089f5c6b0a92ae83bfddecb880a03a1040d",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "lean/PageArithTeeth.lean",
+   "sha256": "70fd85a5e2b1dfa31d312aad9d00f697428ea1a0c006aec0d2c1c3a47f62996c",
+   "source": "sha256 of the lab file the copy was made from"
+  },
+  {
+   "path": "bars/BAR-L3.md",
+   "sha256": "23c0c08435675ede9e9d26e637037a8ca3067216d9ea5c7389b36f5576510afe",
+   "source": "sha256 of the lab file the copy was made from"
+  }
+ ]
+}

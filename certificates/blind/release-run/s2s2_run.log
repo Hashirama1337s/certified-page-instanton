@@ -1,0 +1,7 @@
+exact eigenfunction L F = -2 M F: True ; null (wrong relative sign) fails: True
+     restart at half 1 s=0.431854 (chi=2.326269)
+  restarts left 0 right 1; junction eigenvalues [  29.6231   34.8182   70.2006   93.4229  117.7274  263.1244  267.2391
+ 1088.7982 1093.0844] => predicted r = 1
+  panels 64, fails []
+  CERTIFIED: lambda_2 >= 1   (restarts 0+1, junction neg 0, 16.5s)
+{"exact_eigenfunction": true, "null_sign_fails": true, "riccati": {"mu": 1.0, "mup": 1.5, "sJ": 0.3, "s0": 0.05, "theta": 0.6, "margin": 0.3, "width": 0.02, "m": 12, "Smax": 3000.0, "korder": 14, "restarts_left": 0, "restarts_right": 1, "junction_eigs": [29.62307505982353, 34.81820317324246, 70.20063333313897, 93.42288463555766, 117.72739808320537, 263.1243981383669, 267.23913735028896, 1088.7981577792514, 1093.084439871472], "junction_neg": 0, "junction_certain": true, "r": 1, "verified": true, "panels": 64, "fails": [], "seconds": 16.517292976379395}, "enclosure": [-2.0, -2.0], "enclosure_str": ["[-2.0000000000000000000 +/- 1e-24]", "-2.0000000000000000000"], "seconds": 16.74014115333557}

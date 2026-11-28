@@ -1,0 +1,5 @@
+T-ctrl PASS  violations []  missing cells []
+T-null PASS  doubled-curvature bound caught by the control
+T1     HOLDS  J0 = 2; Certified for ALL j >= 1.5: every cell (j,q) has lowest eigenvalue of L = Delta_L - 2Lambda on trace-free (hence TT) tensors > 0. For j >= 4 by the closed form mu_min(j,q) >= f_tail(j) = alpha j(j+1) 
+T2     HOLDS  J_S = 0; scalar cells below 1.6 by the bound: []
+memcap: exit 0, peak 0.01 GB of 6.00 GB cap

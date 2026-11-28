@@ -1,0 +1,41 @@
+half +1 fitted, resid 4.32e-07
+half -1 fitted, resid 4.32e-07
+half +1: float min eig of G/w - mu0 = 0.01984 at chi 0.0000  (26s)
+half -1: float min eig of G/w - mu0 = 0.01984 at chi 3.1416  (27s)
+   ... 100 leaves, chi 1.5452, depth 7, 30s
+   ... 200 leaves, chi 1.5094, depth 6, 33s
+   ... 300 leaves, chi 1.4532, depth 5, 35s
+   ... 400 leaves, chi 1.3090, depth 4, 38s
+   ... 500 leaves, chi 1.1566, depth 5, 40s
+   ... 600 leaves, chi 1.0544, depth 5, 43s
+   ... 700 leaves, chi 0.9521, depth 5, 45s
+   ... 800 leaves, chi 0.8498, depth 5, 48s
+   ... 900 leaves, chi 0.7476, depth 5, 50s
+   ... 1000 leaves, chi 0.6453, depth 5, 53s
+   ... 1100 leaves, chi 0.5430, depth 5, 55s
+   ... 1200 leaves, chi 0.4408, depth 5, 58s
+   ... 1300 leaves, chi 0.3293, depth 4, 60s
+   ... 1400 leaves, chi 0.1514, depth 5, 63s
+   ... 1500 leaves, chi 0.0731, depth 6, 66s
+   ... 1600 leaves, chi 0.0220, depth 6, 68s
+half +1: G/w - mu0 PD on cover: True (1643 leaves) 69s
+   ... 100 leaves, chi 3.0905, depth 6, 72s
+   ... 200 leaves, chi 3.0342, depth 5, 74s
+   ... 300 leaves, chi 2.9002, depth 4, 77s
+   ... 400 leaves, chi 2.7448, depth 5, 79s
+   ... 500 leaves, chi 2.6425, depth 5, 82s
+   ... 600 leaves, chi 2.5403, depth 5, 84s
+   ... 700 leaves, chi 2.4380, depth 5, 87s
+   ... 800 leaves, chi 2.3357, depth 5, 89s
+   ... 900 leaves, chi 2.2335, depth 5, 92s
+   ... 1000 leaves, chi 2.1312, depth 5, 93s
+   ... 1100 leaves, chi 2.0289, depth 5, 95s
+   ... 1200 leaves, chi 1.9205, depth 4, 97s
+   ... 1300 leaves, chi 1.7324, depth 5, 99s
+   ... 1400 leaves, chi 1.6541, depth 6, 100s
+   ... 1500 leaves, chi 1.6074, depth 7, 102s
+   ... 1600 leaves, chi 1.5818, depth 7, 104s
+half -1: G/w - mu0 PD on cover: True (1643 leaves) 105s
+jump at pi/2: float eig [-0.2798 13.8356 13.8511] => at most 1 eigenvalues <= 0, certified: True
+RESULT cell (0,0): CERTIFIED  #eig(L|trace-free) <= -1.62 is at most 1   (mu_prime -1.6, deg 28, 105s)
+memcap: exit 0, peak 0.82 GB of 6.00 GB cap

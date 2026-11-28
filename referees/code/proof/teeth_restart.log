@@ -1,0 +1,12 @@
+cell (0.0, 0.0) EXACT mu0 = -1/10 ball [-0.100000000000000000000000000000 +/- 3e-35] built at float -0.35 mu_prime -0.3 file S_0_0_-0.35.pkl
+  end 0 piece [0.000000, 1.570796] FAILED leaves 0 info (1.5707963267934681, 1.5707963267948966) 0s
+  end 1 piece [1.570796, 3.141593] FAILED leaves 0 info (3.141592653588365, 3.141592653589793) 0s
+  jump at pi/2 float eig [-82.6247  11.3182  11.3319] => at most 1 eigs <= 0: CERT
+RESULT cell (0.0, 0.0) certified: #eig(L|trace-free, cell) <= mu0 = [-0.10000000000000000000000000000000000000 +/- 6.62e-40] is at most 1 (NOT CERTIFIED) time 1s
+memcap: exit 0, peak 0.44 GB of 4.00 GB cap
+cell (0.0, 0.0) EXACT mu0 = -13/8 ball -1.62500000000000000000000000000 built at float -1.65 mu_prime -1.636 file S_0_0_-1.65.pkl
+  end 0 piece [0.000000, 1.570796] FAILED leaves 0 info (1.5707963267934681, 1.5707963267948966) 0s
+  end 1 piece [1.570796, 3.141593] FAILED leaves 0 info (3.141592653588365, 3.141592653589793) 0s
+  jump at pi/2 float eig [ 0.056  13.9007 13.9162] => at most 0 eigs <= 0: CERT
+RESULT cell (0.0, 0.0) certified: #eig(L|trace-free, cell) <= mu0 = -1.6250000000000000000000000000000000000 is at most 0 (NOT CERTIFIED) time 1s
+memcap: exit 0, peak 0.44 GB of 4.00 GB cap

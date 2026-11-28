@@ -1,0 +1,12 @@
+u1 True riemann built 0.9s
+Page Ric - g exact zero: True  vol^2 identity: True
+S4 Ric - g exact zero: True  vol^2 identity: True
+S4 constant curvature R = (g g - g g)/3 in frame: mismatches 0
+CP2 Ric - g exact zero: True  vol^2 identity: True
+null test max|Ric - g| over frame comps, t in {0.3,0.7,1.4}, nu x 1 : 7.4457e-20
+null test max|Ric - g| over frame comps, t in {0.3,0.7,1.4}, nu x 1.01000000000000000000000000000 : 0.062057
+u1 False riemann built 129.4s
+S2S2 Ric - g exact zero: True  vol^2 identity: True
+Page Ric - g exact zero: True  vol^2 identity: True
+done 145.1s
+memcap: exit 0, peak 0.14 GB of 6.00 GB cap

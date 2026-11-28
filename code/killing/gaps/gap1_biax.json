@@ -1,0 +1,166 @@
+{
+ "metric": "biax",
+ "jet_order_N": 3,
+ "points": [
+  {
+   "p": [
+    "2",
+    "atan(4/3)",
+    "atan(3/4)",
+    "atan(5/12)"
+   ],
+   "einstein_res": "0",
+   "Lambda": "1",
+   "sign_det": 1,
+   "W_norm": "2320/243",
+   "W1_trace_of_W": "0",
+   "W2_starG_minus_eps": "0",
+   "W4_pair_sym_starW": "0",
+   "W4_pair_sym_starR": "0",
+   "W3_doubledual_minus_sigmaW": "0",
+   "pairs": {
+    "xi,Z1": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "38669/6075",
+     "alpha_norm": "16/15",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "0",
+     "Z_zeta_norm": "0",
+     "CTRL_wrong_coeff_half_norm": "169/50",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "0"
+    },
+    "Z1,Z2": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "2884/1215",
+     "alpha_norm": "284/45",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "0",
+     "Z_zeta_norm": "0",
+     "CTRL_wrong_coeff_half_norm": "2042/1215",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "0"
+    },
+    "Z2,Z3": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "23072/10125",
+     "alpha_norm": "1136/225",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "0",
+     "Z_zeta_norm": "0",
+     "CTRL_wrong_coeff_half_norm": "16336/10125",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "0"
+    }
+   }
+  },
+  {
+   "p": [
+    "5/2",
+    "atan(12/5)",
+    "-atan(4/3)",
+    "atan(8/15)"
+   ],
+   "einstein_res": "0",
+   "Lambda": "1",
+   "sign_det": 1,
+   "W_norm": "12832760/4695327",
+   "W1_trace_of_W": "0",
+   "W2_starG_minus_eps": "0",
+   "W4_pair_sym_starW": "0",
+   "W4_pair_sym_starR": "0",
+   "W3_doubledual_minus_sigmaW": "0",
+   "pairs": {
+    "xi,Z1": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "5356294915/2929884048",
+     "alpha_norm": "6/5",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "0",
+     "Z_zeta_norm": "0",
+     "CTRL_wrong_coeff_half_norm": "5356294915/2929884048",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "0"
+    },
+    "Z1,Z2": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "7075/5292",
+     "alpha_norm": "7075/1092",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "0",
+     "Z_zeta_norm": "0",
+     "CTRL_wrong_coeff_half_norm": "7075/5292",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "0"
+    },
+    "Z2,Z3": {
+     "killing_res": [
+      "0",
+      "0"
+     ],
+     "K_transport": "0",
+     "Q_lemma": "0",
+     "beta_norm": "24055/14742",
+     "alpha_norm": "1415/273",
+     "A_nabla_alpha": "0",
+     "S_Lie_equals_sym_nabla": "0",
+     "S_structure_Lag_plus4beta_minus2S": "0",
+     "Z_S_norm": "0",
+     "Z_zeta_norm": "0",
+     "CTRL_wrong_coeff_half_norm": "24055/19656",
+     "D_delta_alpha": "0",
+     "D_alpha_minus_delta_theta": "0",
+     "E_S_plus_2sym_thetaE": "0",
+     "E_thetaE_norm": "0"
+    }
+   }
+  }
+ ],
+ "verdict": "PASS",
+ "secs": 9.8
+}

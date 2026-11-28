@@ -1,0 +1,12 @@
+SEALS-SAT - instruments and scorer pinned by sha256 (written before sealing BAR-SAT, 2026-11-27)
+acce4c8bc0604b46443a3ed9dba5909addf42353bb308b9f77ecc73ee8e42894 *level_dim.py
+bb51764ce3ec6f5af4674c896996084a89b8f79f8c5b965c1d54153e10feaf9b *span_rank.py
+d464eda6ff4dcf797a371cdf07b3caabe7fd3fb803ee5f924ad50febc45dd86b *verdict_sat.py
+3394a6863333c6f1d73ee97710e7b062b7112d236669599c09c82ab3c58e308c *DESIGN-SAT.md
+b6507218af22d60beb15ac505ee836a90277b7606fefeaceb00d0ae393965e9d *AUDIT-USE-SAT.md
+formula sources:
+b20d7f706f419fd816e42724a4b4f7bf03b5e702528f7efb04b3cbf32712ea3d *../v14_hidden/PROOF-H.md
+8b1e5b743521405efb32f5e0c8cbc16e7b5b7b73c5322404adc252bb2a1bd069 *../v15_partners/PROOF-P.md
+37675be0157d83201c60419e02bdb7d79b219000c843bdc1c4eef4d792c6a645 *../v14_hidden/PROOF-H-FIXES.md
+889bf7334ee033cf11236de662fe81b8ee790e2e8ca7bd9a423d4aaa9b650691 *../v15_partners/PROOF-P-FIXES.md
+primes 67108859 67108837; seeds 11 23; Lambda 1, 3/7

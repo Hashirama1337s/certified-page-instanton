@@ -1,0 +1,55 @@
+     restart at half 0 s=0.533730 (chi=0.980532)
+     restart at half 1 s=0.421740 (chi=2.343381)
+  restarts left 2 right 0; junction eigenvalues [36.9675 58.9682 60.7331] => predicted r = 2
+  panels 140, fails []
+  CERTIFIED: lambda_3 >= 2   (restarts 2+0, junction neg 0, 7.7s)
+N=14 enclosures: [('[-1.62990091787298999 +/- 2.03e-18]', '[-1.62990091787298998 +/- 4.31e-18]'), ('[-0.116996273994212992 +/- 4.18e-19]', '[-0.116996273994212987 +/- 3.10e-20]')]
+N=18 enclosures: [('[-1.62990091787298998 +/- 3.54e-18]', '[-1.62990091787298998 +/- 4.09e-18]'), ('[-0.116996273994212987 +/- 4.12e-19]', '[-0.116996273994212987 +/- 7.14e-20]')]
+  restarts left 0 right 0; junction eigenvalues [ 0.4055 96.2849 96.2915] => predicted r = 0
+  panels 121, fails []
+  CERTIFIED: lambda_1 >= -1.65   (restarts 0+0, junction neg 0, 4.4s)
+wrote c00_tracefree 30.9s
+memcap: exit 0, peak 0.85 GB of 4.00 GB cap
+     restart at half 0 s=0.632702 (chi=1.128238)
+     restart at half 1 s=0.312855 (chi=2.535177)
+  restarts left 2 right 0; junction eigenvalues [154.8823] => predicted r = 2
+  panels 157, fails []
+  CERTIFIED: lambda_3 >= 2.5   (restarts 2+0, junction neg 0, 1.0s)
+N=14 enclosures: [('[-5.210843231e-26 +/- 3.59e-36]', '[1.4248313963e-27 +/- 5.65e-38]'), ('[1.88300372600578701 +/- 2.90e-18]', '[1.88300372600578701 +/- 2.90e-18]')]
+N=18 enclosures: [('[-2.2064317213e-25 +/- 5.40e-36]', '[3.3031831579e-27 +/- 6.24e-38]'), ('[1.88300372600578701 +/- 2.90e-18]', '[1.88300372600578701 +/- 2.90e-18]')]
+wrote c00_scalar 5.3s
+memcap: exit 0, peak 0.84 GB of 4.00 GB cap
+     restart at half 1 s=0.849780 (chi=1.732860)
+  restarts left 1 right 0; junction eigenvalues [-6.7257  3.8184 24.9398 27.2677 66.262 ] => predicted r = 2
+  panels 135, fails []
+  CERTIFIED: lambda_3 >= 0.9   (restarts 1+0, junction neg 1, 15.8s)
+N=14 enclosures: [('[0.457706394691160893 +/- 1.24e-19]', '[0.457706394691162472 +/- 3.83e-19]'), ('[0.552683700905993618 +/- 8.95e-20]', '[0.552683700905996428 +/- 4.33e-19]')]
+N=18 enclosures: [('[0.457706394691159752 +/- 2.29e-20]', '[0.457706394691162473 +/- 4.77e-19]'), ('[0.552683700905991615 +/- 7.93e-20]', '[0.552683700905996431 +/- 3.31e-21]')]
+  restarts left 0 right 0; junction eigenvalues [ 0.2483 10.3679 25.5915 27.1919 67.2674] => predicted r = 0
+  panels 121, fails []
+  CERTIFIED: lambda_1 >= 0.4   (restarts 0+0, junction neg 0, 13.5s)
+wrote c_half_plus 87.7s
+memcap: exit 0, peak 0.86 GB of 4.00 GB cap
+     restart at half 1 s=0.849780 (chi=1.732860)
+  restarts left 1 right 0; junction eigenvalues [-6.7257  3.8184 24.9398 27.2677 66.262 ] => predicted r = 2
+  panels 135, fails []
+  CERTIFIED: lambda_3 >= 0.9   (restarts 1+0, junction neg 1, 16.2s)
+N=14 enclosures: [('[0.457706394691160893 +/- 1.27e-19]', '[0.457706394691162472 +/- 3.83e-19]'), ('[0.552683700905993618 +/- 8.47e-20]', '[0.552683700905996428 +/- 4.33e-19]')]
+N=18 enclosures: [('[0.457706394691159752 +/- 1.83e-20]', '[0.457706394691162473 +/- 4.77e-19]'), ('[0.552683700905991615 +/- 7.39e-20]', '[0.552683700905996431 +/- 3.32e-21]')]
+  restarts left 0 right 0; junction eigenvalues [ 0.2483 10.3679 25.5915 27.1919 67.2674] => predicted r = 0
+  panels 121, fails []
+  CERTIFIED: lambda_1 >= 0.4   (restarts 0+0, junction neg 0, 11.1s)
+wrote c_half_minus 69.0s
+memcap: exit 0, peak 0.86 GB of 4.00 GB cap
+     restart at half 1 s=0.836482 (chi=1.748405)
+  restarts left 1 right 0; junction eigenvalues [ 1.1039  1.2794  1.705   1.8553  2.2089 15.2021 15.2327] => predicted r = 1
+  panels 137, fails []
+  CERTIFIED: lambda_2 >= 1   (restarts 1+0, junction neg 0, 29.4s)
+N=14 enclosures: [('[0.200866209872391398 +/- 5.05e-20]', '[0.200866209872391562 +/- 2.79e-19]')]
+N=18 enclosures: [('[0.200866209872391399 +/- 1.61e-19]', '[0.200866209872391562 +/- 2.90e-19]')]
+  restarts left 0 right 0; junction eigenvalues [ 0.1472  2.2157  2.3606  2.7571  3.1717 16.3386 16.3388] => predicted r = 0
+  panels 121, fails []
+  CERTIFIED: lambda_1 >= 0.15   (restarts 0+0, junction neg 0, 21.5s)
+wrote c_10 119.2s
+memcap: exit 0, peak 0.87 GB of 4.00 GB cap
+RUNCELLS DONE

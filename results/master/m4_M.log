@@ -1,0 +1,11 @@
+  pointwise control  x=-0.9  num/den = -1.62990091787299
+  pointwise control  x=-0.3  num/den = -1.62990091787299
+  pointwise control  x=0.05  num/den = -1.62990091787299
+pointwise done
+CONTROL ours: lambda~0 = -5.27772886959525  mu0 = -1.62990091787299  R = -1.62990091787299
+HKSW eigenfunction: lambda~0(printed) = -6.44142027579817  as mu: -1.98927930542
+   true-operator Rayleigh quotient R = -1.27387674793   L2 norm^2 = 2.271281073  radial energy = 0.04457358934
+Young-form (F fixed, D as printed) eigenfunction: lambda~0 = -5.74735478456824  true-operator R = -1.6027068424
+   bolt behaviour (HKSW branch): a ~ (1+x)^0.1373722252, c ~ (1+x)^0.1373722252, |e0 a|^2 vol ~ (1+x)^-0.7252555495
+DONE
+memcap: exit 0, peak 0.45 GB of 8.00 GB cap

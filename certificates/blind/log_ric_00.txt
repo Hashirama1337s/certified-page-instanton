@@ -1,0 +1,11 @@
+     restart at s=0.491093 (chi=0.912994)
+  half 0: 1 restarts
+     restart at s=0.491093 (chi=2.228599)
+  half 1: 1 restarts
+  junction jump eigenvalues [-12.6834  16.5037  17.0082]  => predicted index r = 3
+  half 0: end panel ok True, interior ok True, panels 1339, restarts 1, 4.3s
+  half 1: end panel ok True, interior ok True, panels 1339, restarts 1, 7.2s
+  junction eigenvalues [-12.6834  16.5037  17.0082] neg 1 certain True
+  CERTIFIED : lambda_{4} >= 2
+{"mu": 2.0, "mup": 3.0, "s0": 0.05, "theta": 0.6, "margin": 0.3, "width": 0.02, "m": 10, "junction_eigs": [-12.683448427586967, 16.503701873005202, 17.00824574062299], "junction_neg": 1, "junction_certain": true, "r": 3, "verified": true, "predicted_r": 3, "seconds": 7.167160511016846}
+memcap: exit 0, peak 0.81 GB of 4.00 GB cap

@@ -1,0 +1,340 @@
+{
+ "instrument_sha256": "acce4c8bc0604b46443a3ed9dba5909addf42353bb308b9f77ecc73ee8e42894",
+ "objects": {
+  "S4": {
+   "n": 4,
+   "level_over_Lambda": 8,
+   "dim_TT_level": 105,
+   "pieces": [
+    {
+     "irrep": "(3,2)",
+     "dim": 105,
+     "m_TT": 1,
+     "m_Sym2": 1,
+     "m_p": 0,
+     "m_1": 0
+    }
+   ],
+   "adjacent": {
+    "below": {
+     "eig_over_Lambda": "16/3",
+     "dim": 35
+    },
+    "above": {
+     "eig_over_Lambda": "34/3",
+     "dim": 220
+    }
+   }
+  },
+  "S5": {
+   "n": 5,
+   "level_over_Lambda": 10,
+   "dim_TT_level": 729,
+   "pieces": [
+    {
+     "irrep": "(4,2,0)",
+     "dim": 729,
+     "m_TT": 1,
+     "m_Sym2": 1,
+     "m_p": 0,
+     "m_1": 0
+    }
+   ],
+   "adjacent": {
+    "below": {
+     "eig_over_Lambda": "29/4",
+     "dim": 300
+    },
+    "above": {
+     "eig_over_Lambda": "53/4",
+     "dim": 1470
+    }
+   }
+  },
+  "CP2": {
+   "n": 4,
+   "level_over_Lambda": 8,
+   "dim_TT_level": 70,
+   "pieces": [
+    {
+     "irrep": "(1,4)",
+     "dim": 35,
+     "m_TT": 1,
+     "m_Sym2": 2,
+     "m_p": 1,
+     "m_1": 0
+    },
+    {
+     "irrep": "(4,1)",
+     "dim": 35,
+     "m_TT": 1,
+     "m_Sym2": 2,
+     "m_p": 1,
+     "m_1": 0
+    }
+   ],
+   "adjacent": {
+    "below": {
+     "eig_over_Lambda": "16/3",
+     "dim": 27
+    },
+    "above": {
+     "eig_over_Lambda": "10",
+     "dim": 64
+    }
+   }
+  },
+  "S2xS2": {
+   "n": 4,
+   "level_over_Lambda": 8,
+   "dim_TT_level": 90,
+   "pieces": [
+    {
+     "irrep": "(1) x (2)",
+     "dim": 15,
+     "m_TT": 3,
+     "m_Sym2": 8,
+     "m_p": 4,
+     "m_1": 1
+    },
+    {
+     "irrep": "(2) x (1)",
+     "dim": 15,
+     "m_TT": 3,
+     "m_Sym2": 8,
+     "m_p": 4,
+     "m_1": 1
+    }
+   ],
+   "adjacent": {
+    "below": {
+     "eig_over_Lambda": "6",
+     "dim": 10
+    },
+    "above": {
+     "eig_over_Lambda": "12",
+     "dim": 139
+    }
+   }
+  },
+  "S2xS3": {
+   "n": 5,
+   "level_over_Lambda": 10,
+   "dim_TT_level": 315,
+   "pieces": [
+    {
+     "irrep": "(1) x (3,-1)",
+     "dim": 45,
+     "m_TT": 2,
+     "m_Sym2": 3,
+     "m_p": 1,
+     "m_1": 0
+    },
+    {
+     "irrep": "(1) x (3,1)",
+     "dim": 45,
+     "m_TT": 2,
+     "m_Sym2": 3,
+     "m_p": 1,
+     "m_1": 0
+    },
+    {
+     "irrep": "(2) x (2,0)",
+     "dim": 45,
+     "m_TT": 3,
+     "m_Sym2": 7,
+     "m_p": 3,
+     "m_1": 1
+    }
+   ],
+   "adjacent": {
+    "below": {
+     "eig_over_Lambda": "19/2",
+     "dim": 72
+    },
+    "above": {
+     "eig_over_Lambda": "21/2",
+     "dim": 160
+    }
+   }
+  },
+  "S3xS3": {
+   "n": 6,
+   "level_over_Lambda": 12,
+   "dim_TT_level": 1102,
+   "pieces": [
+    {
+     "irrep": "(0,0) x (4,0)",
+     "dim": 25,
+     "m_TT": 1,
+     "m_Sym2": 3,
+     "m_p": 1,
+     "m_1": 1
+    },
+    {
+     "irrep": "(2,-1) x (3,0)",
+     "dim": 128,
+     "m_TT": 1,
+     "m_Sym2": 2,
+     "m_p": 1,
+     "m_1": 0
+    },
+    {
+     "irrep": "(2,0) x (3,-1)",
+     "dim": 135,
+     "m_TT": 1,
+     "m_Sym2": 2,
+     "m_p": 1,
+     "m_1": 0
+    },
+    {
+     "irrep": "(2,0) x (3,1)",
+     "dim": 135,
+     "m_TT": 1,
+     "m_Sym2": 2,
+     "m_p": 1,
+     "m_1": 0
+    },
+    {
+     "irrep": "(2,1) x (3,0)",
+     "dim": 128,
+     "m_TT": 1,
+     "m_Sym2": 2,
+     "m_p": 1,
+     "m_1": 0
+    },
+    {
+     "irrep": "(3,-1) x (2,0)",
+     "dim": 135,
+     "m_TT": 1,
+     "m_Sym2": 2,
+     "m_p": 1,
+     "m_1": 0
+    },
+    {
+     "irrep": "(3,0) x (2,-1)",
+     "dim": 128,
+     "m_TT": 1,
+     "m_Sym2": 2,
+     "m_p": 1,
+     "m_1": 0
+    },
+    {
+     "irrep": "(3,0) x (2,1)",
+     "dim": 128,
+     "m_TT": 1,
+     "m_Sym2": 2,
+     "m_p": 1,
+     "m_1": 0
+    },
+    {
+     "irrep": "(3,1) x (2,0)",
+     "dim": 135,
+     "m_TT": 1,
+     "m_Sym2": 2,
+     "m_p": 1,
+     "m_1": 0
+    },
+    {
+     "irrep": "(4,0) x (0,0)",
+     "dim": 25,
+     "m_TT": 1,
+     "m_Sym2": 3,
+     "m_p": 1,
+     "m_1": 1
+    }
+   ],
+   "adjacent": {
+    "below": {
+     "eig_over_Lambda": "23/2",
+     "dim": 576
+    },
+    "above": {
+     "eig_over_Lambda": "25/2",
+     "dim": 960
+    }
+   }
+  },
+  "S6": {
+   "n": 6,
+   "level_over_Lambda": 12,
+   "dim_TT_level": 4312,
+   "pieces": [
+    {
+     "irrep": "(5,2,0)",
+     "dim": 4312,
+     "m_TT": 1,
+     "m_Sym2": 1,
+     "m_p": 0,
+     "m_1": 0
+    }
+   ],
+   "adjacent": {}
+  },
+  "S2xS2xS2": {
+   "n": 6,
+   "level_over_Lambda": 12,
+   "dim_TT_level": 492,
+   "pieces": [
+    {
+     "irrep": "(0) x (0) x (3)",
+     "dim": 7,
+     "m_TT": 2,
+     "m_Sym2": 5,
+     "m_p": 2,
+     "m_1": 1
+    },
+    {
+     "irrep": "(0) x (2) x (2)",
+     "dim": 25,
+     "m_TT": 6,
+     "m_Sym2": 11,
+     "m_p": 4,
+     "m_1": 1
+    },
+    {
+     "irrep": "(0) x (3) x (0)",
+     "dim": 7,
+     "m_TT": 2,
+     "m_Sym2": 5,
+     "m_p": 2,
+     "m_1": 1
+    },
+    {
+     "irrep": "(2) x (0) x (2)",
+     "dim": 25,
+     "m_TT": 6,
+     "m_Sym2": 11,
+     "m_p": 4,
+     "m_1": 1
+    },
+    {
+     "irrep": "(2) x (2) x (0)",
+     "dim": 25,
+     "m_TT": 6,
+     "m_Sym2": 11,
+     "m_p": 4,
+     "m_1": 1
+    },
+    {
+     "irrep": "(3) x (0) x (0)",
+     "dim": 7,
+     "m_TT": 2,
+     "m_Sym2": 5,
+     "m_p": 2,
+     "m_1": 1
+    }
+   ],
+   "adjacent": {
+    "below": {
+     "eig_over_Lambda": "10",
+     "dim": 1350
+    },
+    "above": {
+     "eig_over_Lambda": "14",
+     "dim": 3204
+    }
+   }
+  }
+ }
+}

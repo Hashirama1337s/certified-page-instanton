@@ -1,0 +1,28 @@
+{
+ "label": "POST HOC, unsealed",
+ "instrument_sha256": "bb51764ce3ec6f5af4674c896996084a89b8f79f8c5b965c1d54153e10feaf9b",
+ "T_ee_solution_space_dim": 0,
+ "T_ee_coefficients_mod_p": [],
+ "T_ee_coefficients_rational_guess": [],
+ "checks": {
+  "T_oo_f0": {
+   "nonzero": true,
+   "trace_zero": true,
+   "div_zero": true,
+   "casimir_8Lambda": true
+  },
+  "T_oo_f1": {
+   "nonzero": true,
+   "trace_zero": true,
+   "div_zero": true,
+   "casimir_8Lambda": true
+  }
+ },
+ "ranks": {
+  "H": 30,
+  "T_oo": 30,
+  "H + T_oo": 60,
+  "all": 60
+ },
+ "columns": 160
+}

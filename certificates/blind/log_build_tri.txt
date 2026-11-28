@@ -1,0 +1,6 @@
+cell tri j 0 q None mp 0 scalar False components ['T1', 'T2', 'T3', '01', '02', '03', '12', '13', '23'] k [0, 0, 0, 0, 0, 0, 0, 0, 0]
+  nabla h done 32.4s
+  frame components of nabla h: 40 nonzero, 33.7s
+  done 36.3s; Kmat Hermitian: True
+saved tri_j0_qNone_m0
+memcap: exit 0, peak 0.07 GB of 6.00 GB cap
