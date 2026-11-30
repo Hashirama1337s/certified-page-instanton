@@ -12,21 +12,23 @@ Moki & Julio (AI-assisted) · 2026 · version 1.0
 
 ## In plain words
 
-**The big question.** To describe the quantum behaviour of a universe with a positive cosmological constant, like ours, physicists add up contributions from all closed shapes of space and (imaginary) time. A few balance points, called **saddles** or instantons, dominate the sum. The round four-sphere is one; in 1978 Don Page found a lumpier one. For each, the key question is: **in how many independent ways can the shape be deformed so that it slides downhill?**
+**The big question.** To work out the quantum behaviour of a universe like ours, whose empty space carries a built-in outward push (a positive cosmological constant), physicists add up contributions from every possible closed four-dimensional shape. A few balance points, called **saddles**, dominate the sum. In 1978 Don Page found a lumpy one. The key question: **in how many ways can it be bent so that it slides downhill?**
 
-**The picture.** A marble on a horse's saddle: forward and back the leather rises, left and right it falls away. One way off. Page's shape can be bent in infinitely many ways, so we sort the bends into boxes labelled by two symmetry numbers (spins). One formula empties every box of spin 4 or more, which leaves 68. A computer with guaranteed error bars empties 67. The last box holds two candidates, and a 1962 sphere theorem plus one explicit formula show that one of them is the same saddle with its coordinates relabelled. One real way down remains. **Where the picture breaks.** The "saddle" has infinitely many dimensions, relabellings do not count as directions, and "downhill" means a negative eigenvalue of one specific operator ([paper.md](paper.md), Section 2).
+**The picture.** A marble on a horse's saddle: forward and back the leather rises, left and right it falls away. One way off. Page's shape can be bent in infinitely many ways, so we sort the bends into boxes by symmetry. A formula empties all but 68 boxes, and a computer with guaranteed error bars empties 67 of those. The last box holds two candidates, and a 1962 theorem plus one explicit formula show that one of them is the same saddle with its coordinates relabelled: new name tags, not a real bend. **Where the picture breaks.** This saddle has infinitely many directions, and "downhill" has a precise mathematical meaning ([paper.md](paper.md), Section 2).
 
-**The surprise.** The count is more than bookkeeping: in the published formalism of Shi and Turiaci it decides whether the saddle adds a positive, a negative or an imaginary number to the sum, and they conjectured one downhill direction for Page's shape.
+**The surprise.** In Shi and Turiaci's published bookkeeping, the count decides whether the saddle adds a positive, a negative or an imaginary number to the sum. They conjectured: one.
 
-**What was missing.** "One" has been the numerical answer since 1983, and "at least one" was proved in 2011 and 2023. As far as our dated search found (28 November 2026), nobody had proved "at most one"; Liu names it as the open statement. A numerical search cannot settle it, because it only ever samples some of the infinitely many bends.
+**What was missing.** Computers have said "one" since 1983, and "at least one" was proved in 2011 and 2023. As far as our dated search found, nobody had proved "at most one", and no computer search can: it only tries some of the infinitely many bends.
 
-**Where we are.** **We prove it: exactly one** (computer-assisted). Two programs from seats that shared no code agree on the four hardest cells (the second seat had read an earlier seat's notes and geometry file, and its brief stated the target values; disclosed); the tail and the other low cells rest on the first program plus a referee's re-derivation. Of twenty sealed tests, nine held and eleven failed, through wrong predictions or tests we wrote badly, and all stay on the record (one was sealed after its run had been launched). Every referee was a seat of our own AI-assisted lab: nothing here is peer reviewed. As far as our dated search found, this is the first rigorous count for the Page instanton, a search floor, not a clearance; it is **not** the first computer-assisted "exactly one unstable mode" proof in gravity (see Fairness).
+**Where we are.** **Exactly one**, by a computer-assisted proof; two programs agree on the hardest boxes (limits on their independence below). Reviewed only by our own AI-assisted lab, not peer reviewed; "first" is as far as our dated search found, and it is not the first proof of this kind in gravity; full limits below.
 
 ![For each group of cells, a grey bar shows the range certified to contain no eigenvalue; every group is empty below zero except cell (0,0), which holds exactly one eigenvalue in a narrow green window near -1.63 and exactly one gauge eigenvalue in a blue window near -0.12](figures/one-way-down.svg)
 
 *Figure 1. Where the certificates say there is nothing. Every way of deforming the space belongs to one "cell" (a box labelled by two spins). Grey marks the range of the downhill-uphill number (the eigenvalue of the operator, in units of the cosmological constant) that is certified to contain no mode of that cell. All cells are empty below zero, except cell (0,0): it holds exactly one eigenvalue between -33/20 and -13/8 (green; the tick is the tight enclosure near -1.6299 from the second certificate) and exactly one between -7/20 and -11/100 (blue), which is a relabelling of coordinates and does not count. Sources of every number: [figures/CAPTIONS.md](figures/CAPTIONS.md).*
 
-**Why it matters.** The phase formula's input for the Page saddle now has a proof; the phase itself is Shi and Turiaci's consequence, not our result. The same question for the next shape, the Chen-LeBrun-Weber metric, is still open.
+**Why it matters.** The number Shi and Turiaci's formula needs for the Page saddle now has a computer-assisted proof (not peer reviewed); what follows from it is their result. The next shape, the Chen-LeBrun-Weber metric, is still open.
+
+**If you want to build on this.** Re-run the main certificate yourself (about 6 minutes, under 1 GB of memory): `python tools/replay.py lowcells` ends with `PASS`.
 
 **Who can use this.**
 - *People who compute with the de Sitter path integral.* The count that the phase formula takes as input for the Page saddle now has a computer-assisted proof (not peer reviewed). A 2026 partition-function paper already uses "one negative mode" for the Page metric as an input.
@@ -109,6 +111,8 @@ Every test was written before its run and scored afterwards without moving the b
 ## What we do not claim
 
 - **Human peer review.** Every referee was a seat of our own lab. The reports are shipped so that you can judge them.
+- Full independence of the two certificates. They agree on the four hardest cells; the tail and the other low cells rest on the first program plus a referee's re-derivation. The second seat did read an earlier numerical seat's notes and geometry file, and its brief stated the target values (paper.md, Section 4.3).
+- Novelty beyond a dated search. "First rigorous count for the Page instanton" is as far as our search of 28 November 2026 found, a search floor, not a clearance.
 - The phase of the Page saddle as our result, the size of its contribution, or which saddle dominates.
 - A count for any other metric.
 - A proof free of cited inputs. Three standard facts were used without re-opening a source (the Peter-Weyl theorem, elliptic regularity as in Besse's book, the Berger-Ebin decomposition); Page's original 1978 letter was not opened (the metric is taken from his 1978 talk, arXiv:0912.4922).
