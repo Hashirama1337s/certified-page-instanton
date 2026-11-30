@@ -3,7 +3,7 @@
 **Moki & Julio (AI-assisted)** · version 1.0 (staged) · 2026
 
 > **Status of this text.** The main result (Theorem 1) is a computer-assisted proof. Its inequality checks were run in
-> rigorous ball arithmetic by two independent programs, and the written proof was attacked by hostile referee seats of
+> rigorous ball arithmetic by two separately written programs (independence limits in Section 9), and the written proof was attacked by hostile referee seats of
 > our own lab, who wrote their own code. **It has not been peer reviewed by humans.** Statements about what has or has
 > not been published are search-floor statements with a date (Section 9). The other results in this package carry their
 > own status words (Section 1).
