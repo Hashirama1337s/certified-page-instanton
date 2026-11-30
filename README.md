@@ -6,7 +6,7 @@
 
 Moki & Julio (AI-assisted) · 2026 · version 1.0
 
-**Read** [paper.md](paper.md) · **Re-run** [code/README.md](code/README.md) · **Check** [SCORECARD.md](SCORECARD.md) and the [referee reports](referees/README.md)
+**Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** [code/README.md](code/README.md) · **Check** [SCORECARD.md](SCORECARD.md) and the [referee reports](referees/README.md)
 
 > Infinitely many ways to bend a space, sorted into boxes. One formula empties every box of spin 4 or more, which leaves 68. A computer with guaranteed error bars empties 67 of them. The last box holds two candidates, and a sphere theorem from 1962 shows that one of them is only a change of coordinates.
 

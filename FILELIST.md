@@ -6,7 +6,7 @@ Moki & Julio (AI-assisted) · version 1.0 (staged)
 
 Every file in this package: what it is for, where it came from in the working folder of the lab (paths relative to the project folder), and whether it was changed on the way ("yes": see PATCHES.md), copied byte for byte ("no"), or written or assembled for this release ("new"). `MANIFEST.sha256` holds the checksum of every file listed here.
 
-396 files listed here (329 copied from the working folder, 67 new), plus `MANIFEST.sha256` itself.
+398 files listed here (329 copied from the working folder, 69 new), plus `MANIFEST.sha256` itself.
 
 Folders: `paper.md`, `README.md` and `SCORECARD.md` are the documents to read. `proofs/` holds the proof notes, `referees/` the reports of the checking seats and their programs, `bars/` the sealed tests (each written and hashed before its run) with their scoring scripts, `code/` the programs, `certificates/` the outputs of the certificate runs, `results/` the scored result files, `lean/` four Lean 4 files (two checks and their controls that must fail), `figures/` the figures and their script, `notes/` the prior-art summary, `tools/` the checking tools.
 
@@ -311,6 +311,7 @@ Folders: `paper.md`, `README.md` and `SCORECARD.md` are the documents to read. `
 | `lean/SatLevel2Teeth.lean` | Lean control that must fail | `lean project: k3lean/SatLevel2Teeth.lean` | no |
 | `notes/PRIOR-ART.md` | the prior-art search: what was found, what was opened, how the claims are worded | written for this release | new |
 | `paper.md` | the technical write-up of every result | written for this release | new |
+| `paper.pdf` | the paper typeset as a PDF (title page, maths, figures); made from the Markdown by tools/make_pdf.py | new | new |
 | `proofs/KILLING-EIGENTENSORS.md` | statements and hand proofs for the symmetry-built eigentensors | release/paper-v2.md (lab draft of 2026-11-11), edited: see PATCHES.md | new |
 | `proofs/PROOF-PAGE.md` | the lab proof note of the count (the paper follows it) | `vectors/v11_proof/PROOF-PAGE.md` | no |
 | `proofs/PROOF-SAT-FIXES.md` | the referee's fixes to PROOF-SAT.md | written for this release | new |
@@ -402,6 +403,7 @@ Folders: `paper.md`, `README.md` and `SCORECARD.md` are the documents to read. `
 | `tools/check_numbers.py` | checks every printed number of the main results against the shipped result files | written for this release | new |
 | `tools/check_pins.py` | verifies pins, path patches and the manifest (release kit, unchanged) | lab release kit | new |
 | `tools/make_manifest.py` | writes MANIFEST.sha256 (release kit, unchanged) | lab release kit | new |
+| `tools/make_pdf.py` | typesets the paper as paper.pdf (Markdown, KaTeX, print to PDF) | new | new |
 | `tools/path_patch.json` | the placeholder table and the list of path-patched files | written for this release | new |
 | `tools/pathpatch.py` | the reversible path substitution (the file shipped in our exact-channel-ceilings release) | earlier release | new |
 | `tools/pins.json` | sha256 of the lab file behind every copied file | written for this release | new |
