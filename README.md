@@ -1,6 +1,6 @@
 # The Page instanton has exactly one unstable direction
 
-**A curved four-dimensional space found by Don Page in 1978, one of the special shapes that enter the quantum sum over universes with a positive cosmological constant, is proved to have exactly one way to slide downhill. Earlier work proved "at least one" and computed "exactly one"; the missing half, that there is no second, is proved here, with two separately written certificates (the second covers the four hardest cells; limits on their independence below) that anyone can re-run in minutes.**
+**A curved four-dimensional space that Don Page found in 1978 is proved to have exactly one way to slide downhill. Earlier work had proved "at least one" and computed "exactly one"; we prove that there is no second.**
 
 ![The Page instanton: A curved space found in 1978 has just one way to roll downhill. Exactly one, unstable direction, every sector counted.](brand/header.svg)
 
@@ -12,7 +12,36 @@ Moki & Julio (AI-assisted) · 2026 · version 1.0
 
 > Infinitely many ways to bend a space, sorted into boxes. One formula empties every box of spin 4 or more, which leaves 68. A computer with guaranteed error bars empties 67 of them. The last box holds two candidates, and a sphere theorem from 1962 shows that one of them is only a change of coordinates.
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | Page's 1978 space has exactly one unstable direction, counted over every sector. |
+| **How sure we are** | Proved. Two separately written certificates agree on the four hardest cases, though they are not fully independent. Not yet reviewed by a human expert. |
+| **Still open** | The same count for the next space of this kind, the Chen-LeBrun-Weber metric. |
+
 ## In plain words
+
+**The question.** To understand the quantum behaviour of a universe whose empty space pushes outward, physicists add up contributions from every possible closed four-dimensional shape. A few balance points dominate the sum, and in 1978 Don Page found a lumpy one. In how many ways can it be bent so that it slides downhill?
+
+**The analogy.** Think of a marble resting on a horse's saddle. Forward and back the leather rises; to the sides it falls away. Page's shape is a saddle too, but with infinitely many directions to nudge. We sort the nudges into boxes by symmetry, and check every box.
+
+**The surprise.** One formula empties all but 68 boxes. A computer with guaranteed error bars empties 67 more. The last box holds two candidates. A theorem about spheres from 1962 shows that the deeper one is real, and a formula shows that the other is a fake: it only relabels the coordinates.
+
+**What nobody knew.** Computers have said "one" since 1983, and "at least one" was proved in 2011. As far as our dated search found, nobody had proved "at most one".
+
+**Where we are.** Proved, with the finite arithmetic steps also checked in Lean. Of twenty sealed tests, 9 held and 11 failed, and the failures stay on the page.
+
+**Why it matters.** In a formula published by Shi and Turiaci, this count decides whether Page's shape adds a positive, negative or imaginary amount to the sum. With exactly one, the amount is real and positive.
+
+**Magic-trick line.** Infinitely many ways to bend a space, a finite list of checks, and one impostor caught by a 1962 theorem.
+
+**Ceiling line.** This settles one shape. For the next one, only "at least two" is proved.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
+**The claim in full.** A curved four-dimensional space found by Don Page in 1978, one of the special shapes that enter the quantum sum over universes with a positive cosmological constant, is proved to have exactly one way to slide downhill. Earlier work proved "at least one" and computed "exactly one"; the missing half, that there is no second, is proved here, with two separately written certificates (the second covers the four hardest cells; limits on their independence below) that anyone can re-run in minutes.
 
 **The question.** To work out the quantum behaviour of a universe like ours, whose empty space carries a built-in outward push (a positive cosmological constant), physicists add up contributions from every possible closed four-dimensional shape. A few balance points, called saddles, dominate that sum. In 1978 Don Page found a lumpy one. So: **in how many ways can Page's shape be bent so that it slides downhill?**
 
@@ -29,6 +58,8 @@ Moki & Julio (AI-assisted) · 2026 · version 1.0
 **Magic-trick line.** Infinitely many ways to bend a space, a finite list of checks with guaranteed error bars, and a 1962 theorem about spheres that unmasks the one impostor: exactly one way down.
 
 **Ceiling line.** One shape. The next one, the Chen-LeBrun-Weber metric, is still open (numerical work finds two downhill directions; the proved bound is "at least two"). The two certificates are not fully independent, and the proof is not yet reviewed by a human expert.
+
+</details>
 
 If you want to build on this, re-run the main certificate yourself (about 6 minutes, under 1 GB of memory): `python tools/replay.py lowcells` ends with `PASS`.
 
