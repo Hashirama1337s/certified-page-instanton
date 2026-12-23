@@ -2,6 +2,8 @@
 
 **A curved four-dimensional space found by Don Page in 1978, one of the special shapes that enter the quantum sum over universes with a positive cosmological constant, is proved to have exactly one way to slide downhill. Earlier work proved "at least one" and computed "exactly one"; the missing half, that there is no second, is proved here, with two separately written certificates (the second covers the four hardest cells; limits on their independence below) that anyone can re-run in minutes.**
 
+![The Page instanton: A curved space found in 1978 has just one way to roll downhill. Exactly one, unstable direction, every sector counted.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.24638248](brand/doi.svg)](https://doi.org/10.5281/zenodo.24638248) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio (AI-assisted) · 2026 · version 1.0
