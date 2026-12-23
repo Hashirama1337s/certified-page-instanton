@@ -607,7 +607,12 @@ to 2026-11-28). The public summary is [notes/PRIOR-ART.md](notes/PRIOR-ART.md).
   bound.
 - **Methods.** The Riccati-Picone comparison and Lehmann-Maehly bounds are classical. Computer-assisted work on
   toric Einstein metrics exists (Buttsworth, Hadden, Heyes, Platt and Wiseman, arXiv:2609.32655; abstract read). Lemma
-  S's bound is Hall-Murphy (arXiv:1206.5489).
+  S's bound is Hall-Murphy (arXiv:1206.5489). The nearest relative of our strategy is Naff and Ozuch
+  (arXiv:2509.05470, September 2025), which we missed in the first version. For the blowdown Ricci shrinker, also a
+  $`U(2)`$-symmetric space, they split tensors by harmonics, bound the high frequencies and settle the low blocks by
+  Barta's technique, a positive comparison function; they find exactly nine nonnegative eigentensors, all accounted for
+  by the Ricci tensor and gauge transformations. Their space is noncompact and their operator weighted, so neither
+  count implies the other, but the plan of the proof was in print before ours. (Added 2026-12-23.)
 - **Downstream use.** Anninos, Baracco, Brian and Denef (JHEP 01 (2026) 141, p. 11) already use that the Page metric
   has one negative tensor mode, citing the numerical work; Theorem 1 puts that input on a proved footing.
 - **The master equation.** Section 6: Liu's Section S8 is credited for a different slip and for flagging the
@@ -692,6 +697,7 @@ Each entry says what we opened. "Opened" means the full text was read at the pla
 21. Buttsworth, Hadden, Heyes, Platt, Wiseman, "The Kähler-Einstein metric on the third Del Pezzo surface", arXiv:2609.32655. Abstract only.
 22. Standard facts not opened: Peter-Weyl for $`SU(2)`$ (Bröcker and tom Dieck, GTM 98, Ch. III); elliptic regularity and spectral theory (Besse, *Einstein Manifolds*, 1987, Appendix); M. Berger and D. Ebin, J. Differential Geom. 3 (1969) 379-392.
 23. For Section 7: the sources opened and not opened are listed in [proofs/KILLING-EIGENTENSORS.md](proofs/KILLING-EIGENTENSORS.md), Section 8, and in [referees/REFEREE-SAT-1.md](referees/REFEREE-SAT-1.md) (Semmelmann and Weingart, arXiv:2012.07328, Section 2; Volkov and Wipf, arXiv:hep-th/0003081, eqs. (4.14), (4.22)).
+24. K. Naff, T. Ozuch, "Linear stability of the blowdown Ricci shrinker in 4D", arXiv:2509.05470. Opened: abstract, Sections 1.3-1.4, the remark on Barta's trick. Added 2026-12-23.
 
 ---
 
