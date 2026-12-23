@@ -5,7 +5,7 @@ Moki & Julio (AI-assisted)
 ## In plain words
 
 These are the reports of the lab's own checking seats, shipped as they were written (two short passages were removed
-for privacy, see [../PATCHES.md](../PATCHES.md)). A referee seat is told to attack a result and writes its own code. A
+for privacy, see [../PATCHES.md](../PATCHES.md)). A referee seat is told to look hard for errors in a result and writes its own code. A
 blind seat re-derives a result from a written specification without opening the first seat's files. **None of this is
 human peer review.** The reports are records of their date: several list "blocks release" items that were closed
 afterwards, and the table says where.

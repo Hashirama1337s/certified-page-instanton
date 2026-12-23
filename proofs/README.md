@@ -18,7 +18,7 @@ line, can be followed. Where a note was later corrected, the corrections are in 
 | `lab-notes/PROOF-K-FIXES.md`, `PROOF-H-FIXES.md`, `PROOF-P-FIXES.md` | The fixes the two referees per note asked for | Lab copies. `PROOF-P-FIXES.md` corrects the framing of `PROOF-P.md` (its Lemma B is a gauge identity). |
 
 Words used in these notes: a *seat* is one independent worker of the lab (a proof seat writes a proof, a referee seat
-attacks it with its own code, a blind seat re-derives a result without seeing the first seat's work); the *lead* is
+tests it with its own code, a blind seat re-derives a result without seeing the first seat's work); the *lead* is
 the seat that coordinates and scores sealed tests; a *bar* is a test written and hashed before its run.
 
 ---

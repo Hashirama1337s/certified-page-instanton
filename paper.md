@@ -3,7 +3,7 @@
 **Moki & Julio (AI-assisted)** · version 1.0 (staged) · 2026
 
 > **Status of this text.** The main result (Theorem 1) is a computer-assisted proof. Its inequality checks were run in
-> rigorous ball arithmetic by two separately written programs (independence limits in Section 9), and the written proof was attacked by hostile referee seats of
+> rigorous ball arithmetic by two separately written programs (independence limits in Section 9), and the written proof was tested by strict referee seats of
 > our own lab, who wrote their own code. **It has not been peer reviewed by humans.** Statements about what has or has
 > not been published are search-floor statements with a date (Section 9). The other results in this package carry their
 > own status words (Section 1).
@@ -640,7 +640,7 @@ to 2026-11-28). The public summary is [notes/PRIOR-ART.md](notes/PRIOR-ART.md).
   integer selection steps of the saturation map. The interval certificates, the cell decomposition and the analytic
   lemmas are not formalised.
 
-## 11. How we would attack the next level
+## 11. How we would take the next step
 
 **The next count: Chen-LeBrun-Weber, where numerical work finds two.** The Page proof leans on $`U(2)`$ symmetry: it
 turns the problem into ordinary differential systems. The Chen-LeBrun-Weber metric has only a torus of symmetries,
@@ -664,7 +664,7 @@ Open collaboration, inbound only: if you take any of this further, we would be g
 
 ## Open doors
 
-- **The same count for the other toric saddles.** Numerical work finds 2 downhill directions for the Chen-LeBrun-Weber metric and 3 for the Kähler-Einstein metric on the third del Pezzo surface; only lower bounds are proved. *Status:* open according to Liu 2026 (Zenodo 23598158, main text p. 3: the upper bound is the open statement). *Start here:* "How we would attack the next level" (README, and paper.md Section 11); paper.md Section 4 for the certificate method; `code/lowcells/cert_core.py`, `code/blind/lehmann.py`. *Ceiling:* a second rigorous count, and the first for a metric that has no formula.
+- **The same count for the other toric saddles.** Numerical work finds 2 downhill directions for the Chen-LeBrun-Weber metric and 3 for the Kähler-Einstein metric on the third del Pezzo surface; only lower bounds are proved. *Status:* open according to Liu 2026 (Zenodo 23598158, main text p. 3: the upper bound is the open statement). *Start here:* "How we would take the next step" (README, and paper.md Section 11); paper.md Section 4 for the certificate method; `code/lowcells/cert_core.py`, `code/blind/lehmann.py`. *Ceiling:* a second rigorous count, and the first for a metric that has no formula.
 - **Who introduced which slip.** The printed equation needs two edits, and one of them alone reproduces the 1983 range. *Status:* UNTESTED observation from this work (Young's paper, Phys. Rev. D 28, 2436, was not opened). *Start here:* paper.md Section 6 and `referees/REFEREE-M.md`, item 5: read the printed $`F`$ and $`D`$ of the 1983 paper. *Ceiling:* one page settles a piece of history; no new mathematics.
 - **The 60-versus-90 tension on $`S^2\times S^2`$.** Do the symmetries together with the two area forms build every pattern of that level, and with exactly which ingredients? *Status:* UNTESTED observation from this work (unsealed; two seats disagree). *Start here:* `results/saturation/posthoc_kahler2.json`, `code/saturation/posthoc_kahler2.py`, `referees/BLIND-SAT-1.md`. *Ceiling:* an exact description of that level, or a located error in one of the two builds.
 - **One recipe with a Kähler form.** Is there a single fixed formula in symmetries and a parallel 2-form that gives patterns at $`2n\Lambda`$ on every Einstein space carrying them? *Status:* UNTESTED observation from this work (proposed by the saturation referee; not attempted). *Start here:* `referees/REFEREE-SAT-1.md`, last two sections; test on a Kähler-Einstein space that is not a product. *Ceiling:* a second general theorem in this family.

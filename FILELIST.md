@@ -30,7 +30,7 @@ Folders: `paper.md`, `README.md` and `SCORECARD.md` are the documents to read. `
 | `bars/BAR-D1.md` | sealed bar (a Weyl scalar of the Chen-LeBrun-Weber negative modes) | `vectors/v13_clw/BAR-D1.md` | no |
 | `bars/BAR-D1b.md` | sealed bar (the same at higher resolution) | `vectors/v13_clw/BAR-D1b.md` | no |
 | `bars/BAR-H5.md` | sealed bar (hidden-symmetry family) | `vectors/v14_hidden/BAR-H5.md` | no |
-| `bars/BAR-K.md` | sealed bar (hidden-symmetry hunt) | `vectors/v7_symmetry/BAR-K.md` | no |
+| `bars/BAR-K.md` | sealed bar (hidden-symmetry search) | `vectors/v7_symmetry/BAR-K.md` | no |
 | `bars/BAR-K8.md` | sealed bar (the 8 Lambda pair of the Chen-LeBrun-Weber metric) | `vectors/v13_clw/BAR-K8.md` | no |
 | `bars/BAR-L.md` | sealed bar (low cells) | `vectors/v9_lowcells/BAR-L.md` | no |
 | `bars/BAR-L3.md` | sealed bar (index of the torus-invariant sector by a second, two-dimensional method; its programs are not shipped) | `team2/BAR-L3.md` | yes (path placeholders) |
@@ -39,8 +39,8 @@ Folders: `paper.md`, `README.md` and `SCORECARD.md` are the documents to read. `
 | `bars/BAR-P1.md` | sealed bar (partner modes) | `vectors/v15_partners/BAR-P1.md` | no |
 | `bars/BAR-P2.md` | sealed bar (partner modes) | `vectors/v15_partners/BAR-P2.md` | no |
 | `bars/BAR-P3.md` | sealed bar (partner modes) | `vectors/v15_partners/BAR-P3.md` | no |
-| `bars/BAR-S6.md` | sealed bar (hidden-symmetry hunt) | `vectors/v7_symmetry/BAR-S6.md` | no |
-| `bars/BAR-S7.md` | sealed bar (hidden-symmetry hunt) | `vectors/v7_symmetry/BAR-S7.md` | no |
+| `bars/BAR-S6.md` | sealed bar (hidden-symmetry search) | `vectors/v7_symmetry/BAR-S6.md` | no |
+| `bars/BAR-S7.md` | sealed bar (hidden-symmetry search) | `vectors/v7_symmetry/BAR-S7.md` | no |
 | `bars/BAR-SAT-amend1.md` | sealed bar, amendment, scorer or seal record (saturation) | `vectors/v18_saturation/BAR-SAT-amend1.md` | yes (path placeholders) |
 | `bars/BAR-SAT.md` | sealed bar, amendment, scorer or seal record (saturation) | `vectors/v18_saturation/BAR-SAT.md` | yes (path placeholders) |
 | `bars/BAR-T.md` | sealed bar (tail) | `vectors/v8_tail/BAR-T.md` | no |
@@ -326,18 +326,18 @@ Folders: `paper.md`, `README.md` and `SCORECARD.md` are the documents to read. `
 | `referees/BLIND-SAT-1.md` | blind replication report (saturation) | `vectors/v18_saturation/BLIND-SAT-1.md` | yes (path placeholders) |
 | `referees/LEAD-NOTES-M.md` | wording corrections that apply to RESULT-M.md | `vectors/v6_master/LEAD-NOTES-M.md` | no |
 | `referees/README.md` | what each referee report judged, and what was closed afterwards | written for this release | new |
-| `referees/REFEREE-H1.md` | hostile referee report (Killing eigentensors) | `vectors/v14_hidden/REFEREE-H1.md` | no |
-| `referees/REFEREE-H2.md` | hostile referee report (Killing eigentensors) | `vectors/v14_hidden/REFEREE-H2.md` | no |
-| `referees/REFEREE-K1.md` | hostile referee report (Killing eigentensors) | `vectors/v14_hidden/REFEREE-K1.md` | no |
-| `referees/REFEREE-K2.md` | hostile referee report (Killing eigentensors) | `vectors/v14_hidden/REFEREE-K2.md` | no |
-| `referees/REFEREE-L.md` | hostile referee report on the low-cell certificate | `vectors/v9_lowcells/REFEREE-L.md` | no |
-| `referees/REFEREE-M.md` | hostile referee report on the master-equation diagnosis | `vectors/v6_master/REFEREE-M.md` | no |
-| `referees/REFEREE-P1.md` | hostile referee report (Killing triples) | `vectors/v15_partners/REFEREE-P1.md` | no |
-| `referees/REFEREE-P2.md` | hostile referee report (Killing triples) | `vectors/v15_partners/REFEREE-P2.md` | no |
-| `referees/REFEREE-PROOF.md` | second hostile referee report, on the whole proof | `vectors/v11_proof/REFEREE-PROOF.md` | no |
+| `referees/REFEREE-H1.md` | strict referee report (Killing eigentensors) | `vectors/v14_hidden/REFEREE-H1.md` | no |
+| `referees/REFEREE-H2.md` | strict referee report (Killing eigentensors) | `vectors/v14_hidden/REFEREE-H2.md` | no |
+| `referees/REFEREE-K1.md` | strict referee report (Killing eigentensors) | `vectors/v14_hidden/REFEREE-K1.md` | no |
+| `referees/REFEREE-K2.md` | strict referee report (Killing eigentensors) | `vectors/v14_hidden/REFEREE-K2.md` | no |
+| `referees/REFEREE-L.md` | strict referee report on the low-cell certificate | `vectors/v9_lowcells/REFEREE-L.md` | no |
+| `referees/REFEREE-M.md` | strict referee report on the master-equation diagnosis | `vectors/v6_master/REFEREE-M.md` | no |
+| `referees/REFEREE-P1.md` | strict referee report (Killing triples) | `vectors/v15_partners/REFEREE-P1.md` | no |
+| `referees/REFEREE-P2.md` | strict referee report (Killing triples) | `vectors/v15_partners/REFEREE-P2.md` | no |
+| `referees/REFEREE-PROOF.md` | second strict referee report, on the whole proof | `vectors/v11_proof/REFEREE-PROOF.md` | no |
 | `referees/REFEREE-RELEASE-1.md` | release referee, round 1, on the staged package before the fixes | `release-2026-11/REFEREE-RELEASE-1.md` | yes (path placeholders) |
-| `referees/REFEREE-SAT-1.md` | hostile referee report on PROOF-SAT | `vectors/v18_saturation/REFEREE-SAT-1.md` | yes (path placeholders) |
-| `referees/REFEREE-T.md` | hostile referee report on the tail certificate | `vectors/v8_tail/REFEREE-T.md` | no |
+| `referees/REFEREE-SAT-1.md` | strict referee report on PROOF-SAT | `vectors/v18_saturation/REFEREE-SAT-1.md` | yes (path placeholders) |
+| `referees/REFEREE-T.md` | strict referee report on the tail certificate | `vectors/v8_tail/REFEREE-T.md` | no |
 | `referees/RESULT-BL.md` | the blind seat's report | `vectors/v10_blindcert/RESULT-BL.md` | yes (redacted) |
 | `referees/RESULT-L.md` | the first seat's report on the low cells | `vectors/v9_lowcells/RESULT-L.md` | no |
 | `referees/RESULT-M.md` | the seat's report on the master equation (read with LEAD-NOTES-M.md) | `vectors/v6_master/RESULT-M.md` | yes (redacted) |
